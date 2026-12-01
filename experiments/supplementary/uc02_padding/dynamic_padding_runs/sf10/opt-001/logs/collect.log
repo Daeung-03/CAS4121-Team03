@@ -1,0 +1,12 @@
+
+##### 2026-11-30T13:07:16.261+00:00 cwd=/home/ung0704/tpcx-ai-team3/kit
+##### /home/ung0704/tpcx-ai-team3/kit/lib/python-venv/bin/python /home/ung0704/tpcx-ai-team3/benchmark/collect_metrics.py --run-dir /home/ung0704/tpcx-ai-team3/results/uc02/sf10/opt-001
+resource rows=3 spark apps=0 internal timers=0
+
+##### exit=0 wall=0.358s
+
+##### 2026-11-30T15:59:38.851+00:00 cwd=/home/ung0704/tpcx-ai-team3/kit
+##### /home/ung0704/tpcx-ai-team3/kit/lib/python-venv/bin/python /home/ung0704/tpcx-ai-team3/benchmark/collect_metrics.py --run-dir /home/ung0704/tpcx-ai-team3/results/uc02/sf10/opt-001
+resource rows=8 spark apps=4 internal timers=9
+
+##### exit=0 wall=0.201s

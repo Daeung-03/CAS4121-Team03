@@ -1,0 +1,1 @@
+Copied from HDFS /user/ung0704/m3/sf3/uc10/run-001/model on 2026-12-02 (hdfs dfs -get, read-only). Original stays in HDFS.

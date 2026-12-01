@@ -1,0 +1,133 @@
+Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+26/11/30 09:00:54 INFO CoarseGrainedExecutorBackend: Started daemon with process name: 37986@daeung0704
+26/11/30 09:00:54 INFO SignalUtils: Registering signal handler for TERM
+26/11/30 09:00:54 INFO SignalUtils: Registering signal handler for HUP
+26/11/30 09:00:54 INFO SignalUtils: Registering signal handler for INT
+26/11/30 09:00:55 WARN Utils: Your hostname, daeung0704 resolves to a loopback address: 127.0.1.1; using 192.168.64.2 instead (on interface enp0s1)
+26/11/30 09:00:55 WARN Utils: Set SPARK_LOCAL_IP if you need to bind to another address
+26/11/30 09:00:55 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+26/11/30 09:00:55 INFO SecurityManager: Changing view acls to: ung0704
+26/11/30 09:00:55 INFO SecurityManager: Changing modify acls to: ung0704
+26/11/30 09:00:55 INFO SecurityManager: Changing view acls groups to: 
+26/11/30 09:00:55 INFO SecurityManager: Changing modify acls groups to: 
+26/11/30 09:00:55 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: ung0704; groups with view permissions: EMPTY; users with modify permissions: ung0704; groups with modify permissions: EMPTY
+26/11/30 09:00:55 INFO TransportClientFactory: Successfully created connection to /192.168.64.2:37467 after 31 ms (0 ms spent in bootstraps)
+26/11/30 09:00:55 INFO SecurityManager: Changing view acls to: ung0704
+26/11/30 09:00:55 INFO SecurityManager: Changing modify acls to: ung0704
+26/11/30 09:00:55 INFO SecurityManager: Changing view acls groups to: 
+26/11/30 09:00:55 INFO SecurityManager: Changing modify acls groups to: 
+26/11/30 09:00:55 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: ung0704; groups with view permissions: EMPTY; users with modify permissions: ung0704; groups with modify permissions: EMPTY
+26/11/30 09:00:55 INFO TransportClientFactory: Successfully created connection to /192.168.64.2:37467 after 0 ms (0 ms spent in bootstraps)
+26/11/30 09:00:55 INFO DiskBlockManager: Created local directory at /home/ung0704/tpcx-ai-team3/data/yarn/local/usercache/ung0704/appcache/application_1796014892364_0018/blockmgr-cb9fd199-5a1b-49d7-91cb-101080c37e2e
+26/11/30 09:00:55 INFO MemoryStore: MemoryStore started with capacity 3.0 GiB
+26/11/30 09:00:55 INFO YarnCoarseGrainedExecutorBackend: Connecting to driver: spark://CoarseGrainedScheduler@192.168.64.2:37467
+26/11/30 09:00:55 INFO ResourceUtils: ==============================================================
+26/11/30 09:00:55 INFO ResourceUtils: No custom resources configured for spark.executor.
+26/11/30 09:00:55 INFO ResourceUtils: ==============================================================
+26/11/30 09:00:55 INFO YarnCoarseGrainedExecutorBackend: Successfully registered with driver
+26/11/30 09:00:55 INFO Executor: Starting executor ID 1 on host daeung0704
+26/11/30 09:00:55 INFO Executor: OS info Linux, 5.15.0-203-generic, aarch64
+26/11/30 09:00:55 INFO Executor: Java version 1.8.0_504
+26/11/30 09:00:55 INFO Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port 43511.
+26/11/30 09:00:55 INFO NettyBlockTransferService: Server created on daeung0704:43511
+26/11/30 09:00:55 INFO BlockManager: Using org.apache.spark.storage.RandomBlockReplicationPolicy for block replication policy
+26/11/30 09:00:55 INFO BlockManagerMaster: Registering BlockManager BlockManagerId(1, daeung0704, 43511, None)
+26/11/30 09:00:55 INFO BlockManagerMaster: Registered BlockManager BlockManagerId(1, daeung0704, 43511, None)
+26/11/30 09:00:55 INFO BlockManager: Initialized BlockManager: BlockManagerId(1, daeung0704, 43511, None)
+26/11/30 09:00:55 INFO Executor: Starting executor with user classpath (userClassPathFirst = false): 'file:/home/ung0704/tpcx-ai-team3/data/yarn/local/usercache/ung0704/appcache/application_1796014892364_0018/container_1796014892364_0018_01_000002/__app__.jar,file:/home/ung0704/tpcx-ai-team3/data/yarn/local/usercache/ung0704/appcache/application_1796014892364_0018/container_1796014892364_0018_01_000002/config-1.4.2.jar,file:/home/ung0704/tpcx-ai-team3/data/yarn/local/usercache/ung0704/appcache/application_1796014892364_0018/container_1796014892364_0018_01_000002/threeten-extra-0.9.jar,file:/home/ung0704/tpcx-ai-team3/data/yarn/local/usercache/ung0704/appcache/application_1796014892364_0018/container_1796014892364_0018_01_000002/akka-actor_2.12-2.5.32.jar,file:/home/ung0704/tpcx-ai-team3/data/yarn/local/usercache/ung0704/appcache/application_1796014892364_0018/container_1796014892364_0018_01_000002/scallop_2.12-4.1.0.jar,file:/home/ung0704/tpcx-ai-team3/data/yarn/local/usercache/ung0704/appcache/application_1796014892364_0018/container_1796014892364_0018_01_000002/sparkts_2.12-0.4.1.jar,file:/home/ung0704/tpcx-ai-team3/data/yarn/local/usercache/ung0704/appcache/application_1796014892364_0018/container_1796014892364_0018_01_000002/xgboost4j-spark_2.12-1.5.0.jar,file:/home/ung0704/tpcx-ai-team3/data/yarn/local/usercache/ung0704/appcache/application_1796014892364_0018/container_1796014892364_0018_01_000002/xgboost4j_2.12-1.5.0.jar,file:/home/ung0704/tpcx-ai-team3/data/yarn/local/usercache/ung0704/appcache/application_1796014892364_0018/container_1796014892364_0018_01_000002/__app__.jar,file:/home/ung0704/tpcx-ai-team3/data/yarn/local/usercache/ung0704/appcache/application_1796014892364_0018/container_1796014892364_0018_01_000002/xgboost4j_2.12-1.5.0.jar,file:/home/ung0704/tpcx-ai-team3/data/yarn/local/usercache/ung0704/appcache/application_1796014892364_0018/container_1796014892364_0018_01_000002/akka-actor_2.12-2.5.32.jar,file:/home/ung0704/tpcx-ai-team3/data/yarn/local/usercache/ung0704/appcache/application_1796014892364_0018/container_1796014892364_0018_01_000002/xgboost4j-spark_2.12-1.5.0.jar,file:/home/ung0704/tpcx-ai-team3/data/yarn/local/usercache/ung0704/appcache/application_1796014892364_0018/container_1796014892364_0018_01_000002/config-1.4.2.jar,file:/home/ung0704/tpcx-ai-team3/data/yarn/local/usercache/ung0704/appcache/application_1796014892364_0018/container_1796014892364_0018_01_000002/threeten-extra-0.9.jar,file:/home/ung0704/tpcx-ai-team3/data/yarn/local/usercache/ung0704/appcache/application_1796014892364_0018/container_1796014892364_0018_01_000002/scallop_2.12-4.1.0.jar,file:/home/ung0704/tpcx-ai-team3/data/yarn/local/usercache/ung0704/appcache/application_1796014892364_0018/container_1796014892364_0018_01_000002/sparkts_2.12-0.4.1.jar'
+26/11/30 09:00:55 INFO Executor: Created or updated repl class loader org.apache.spark.util.MutableURLClassLoader@7931000 for default.
+26/11/30 09:00:55 INFO Executor: Fetching spark://192.168.64.2:37467/jars/workload-assembly_2.12-0.1.jar with timestamp 1796029246571
+26/11/30 09:00:55 INFO TransportClientFactory: Successfully created connection to /192.168.64.2:37467 after 1 ms (0 ms spent in bootstraps)
+26/11/30 09:00:55 INFO Utils: Fetching spark://192.168.64.2:37467/jars/workload-assembly_2.12-0.1.jar to /home/ung0704/tpcx-ai-team3/data/yarn/local/usercache/ung0704/appcache/application_1796014892364_0018/spark-fe6bf073-174f-43ac-b9c2-89c98974e5e5/fetchFileTemp881417693677013930.tmp
+26/11/30 09:00:55 INFO Utils: Copying /home/ung0704/tpcx-ai-team3/data/yarn/local/usercache/ung0704/appcache/application_1796014892364_0018/spark-fe6bf073-174f-43ac-b9c2-89c98974e5e5/-9981292321796029246571_cache to /home/ung0704/tpcx-ai-team3/data/yarn/local/usercache/ung0704/appcache/application_1796014892364_0018/container_1796014892364_0018_01_000002/./workload-assembly_2.12-0.1.jar
+26/11/30 09:00:55 INFO Executor: Adding file:/home/ung0704/tpcx-ai-team3/data/yarn/local/usercache/ung0704/appcache/application_1796014892364_0018/container_1796014892364_0018_01_000002/./workload-assembly_2.12-0.1.jar to class loader default
+26/11/30 09:00:57 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 0
+26/11/30 09:00:57 INFO Executor: Running task 0.0 in stage 0.0 (TID 0)
+26/11/30 09:00:57 INFO TorrentBroadcast: Started reading broadcast variable 1 with 1 pieces (estimated total size 4.0 MiB)
+26/11/30 09:00:57 INFO TransportClientFactory: Successfully created connection to /192.168.64.2:34463 after 1 ms (0 ms spent in bootstraps)
+26/11/30 09:00:57 INFO MemoryStore: Block broadcast_1_piece0 stored as bytes in memory (estimated size 2.9 KiB, free 3.0 GiB)
+26/11/30 09:00:57 INFO TorrentBroadcast: Reading broadcast variable 1 took 70 ms
+26/11/30 09:00:58 INFO MemoryStore: Block broadcast_1 stored as values in memory (estimated size 5.0 KiB, free 3.0 GiB)
+26/11/30 09:00:58 INFO HadoopRDD: Input split: hdfs://localhost:9000/user/ung0704/m3/sf3/uc10/res-c1-001/model/uc10.spark.model/metadata/part-00000:0+598
+26/11/30 09:00:58 INFO TorrentBroadcast: Started reading broadcast variable 0 with 1 pieces (estimated total size 4.0 MiB)
+26/11/30 09:00:58 INFO MemoryStore: Block broadcast_0_piece0 stored as bytes in memory (estimated size 33.2 KiB, free 3.0 GiB)
+26/11/30 09:00:58 INFO TorrentBroadcast: Reading broadcast variable 0 took 7 ms
+26/11/30 09:00:58 INFO MemoryStore: Block broadcast_0 stored as values in memory (estimated size 516.0 KiB, free 3.0 GiB)
+26/11/30 09:00:58 INFO Executor: Finished task 0.0 in stage 0.0 (TID 0). 1624 bytes result sent to driver
+26/11/30 09:00:58 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 1
+26/11/30 09:00:58 INFO Executor: Running task 0.0 in stage 1.0 (TID 1)
+26/11/30 09:00:58 INFO TorrentBroadcast: Started reading broadcast variable 2 with 1 pieces (estimated total size 4.0 MiB)
+26/11/30 09:00:58 INFO MemoryStore: Block broadcast_2_piece0 stored as bytes in memory (estimated size 39.0 KiB, free 3.0 GiB)
+26/11/30 09:00:58 INFO TorrentBroadcast: Reading broadcast variable 2 took 9 ms
+26/11/30 09:00:58 INFO MemoryStore: Block broadcast_2 stored as values in memory (estimated size 106.8 KiB, free 3.0 GiB)
+26/11/30 09:00:58 INFO Executor: Finished task 0.0 in stage 1.0 (TID 1). 2444 bytes result sent to driver
+26/11/30 09:00:59 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 2
+26/11/30 09:00:59 INFO Executor: Running task 0.0 in stage 2.0 (TID 2)
+26/11/30 09:00:59 INFO TorrentBroadcast: Started reading broadcast variable 4 with 1 pieces (estimated total size 4.0 MiB)
+26/11/30 09:00:59 INFO MemoryStore: Block broadcast_4_piece0 stored as bytes in memory (estimated size 8.7 KiB, free 3.0 GiB)
+26/11/30 09:00:59 INFO TorrentBroadcast: Reading broadcast variable 4 took 11 ms
+26/11/30 09:00:59 INFO MemoryStore: Block broadcast_4 stored as values in memory (estimated size 25.8 KiB, free 3.0 GiB)
+26/11/30 09:00:59 INFO CodeGenerator: Code generated in 201.95154 ms
+26/11/30 09:00:59 INFO FileScanRDD: Reading File path: hdfs://localhost:9000/user/ung0704/m3/sf3/uc10/res-c1-001/model/uc10.spark.model/data/part-00000-153de08d-9471-4f49-8ee6-303088120ae6-c000.snappy.parquet, range: 0-4557, partition values: [empty row]
+26/11/30 09:00:59 INFO TorrentBroadcast: Started reading broadcast variable 3 with 1 pieces (estimated total size 4.0 MiB)
+26/11/30 09:00:59 INFO MemoryStore: Block broadcast_3_piece0 stored as bytes in memory (estimated size 37.6 KiB, free 3.0 GiB)
+26/11/30 09:00:59 INFO TorrentBroadcast: Reading broadcast variable 3 took 7 ms
+26/11/30 09:00:59 INFO MemoryStore: Block broadcast_3 stored as values in memory (estimated size 539.0 KiB, free 3.0 GiB)
+26/11/30 09:01:00 INFO CodecPool: Got brand-new decompressor [.snappy]
+26/11/30 09:01:00 INFO Executor: Finished task 0.0 in stage 2.0 (TID 2). 1895 bytes result sent to driver
+26/11/30 09:01:00 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 3
+26/11/30 09:01:00 INFO Executor: Running task 0.0 in stage 3.0 (TID 3)
+26/11/30 09:01:00 INFO TorrentBroadcast: Started reading broadcast variable 6 with 1 pieces (estimated total size 4.0 MiB)
+26/11/30 09:01:00 INFO MemoryStore: Block broadcast_6_piece0 stored as bytes in memory (estimated size 7.6 KiB, free 3.0 GiB)
+26/11/30 09:01:00 INFO TorrentBroadcast: Reading broadcast variable 6 took 10 ms
+26/11/30 09:01:00 INFO MemoryStore: Block broadcast_6 stored as values in memory (estimated size 15.5 KiB, free 3.0 GiB)
+26/11/30 09:01:00 INFO CodeGenerator: Code generated in 7.004901 ms
+26/11/30 09:01:00 INFO FileScanRDD: Reading File path: hdfs://localhost:9000/user/ung0704/m3/sf3/uc10/data/serving/financial_account.csv, range: 0-19512, partition values: [empty row]
+26/11/30 09:01:00 INFO CodeGenerator: Code generated in 10.939648 ms
+26/11/30 09:01:00 INFO TorrentBroadcast: Started reading broadcast variable 5 with 1 pieces (estimated total size 4.0 MiB)
+26/11/30 09:01:00 INFO MemoryStore: Block broadcast_5_piece0 stored as bytes in memory (estimated size 36.2 KiB, free 3.0 GiB)
+26/11/30 09:01:00 INFO TorrentBroadcast: Reading broadcast variable 5 took 8 ms
+26/11/30 09:01:00 INFO MemoryStore: Block broadcast_5 stored as values in memory (estimated size 532.1 KiB, free 3.0 GiB)
+26/11/30 09:01:00 INFO CodeGenerator: Code generated in 3.549535 ms
+26/11/30 09:01:01 INFO Executor: Finished task 0.0 in stage 3.0 (TID 3). 23943 bytes result sent to driver
+26/11/30 09:01:01 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 4
+26/11/30 09:01:01 INFO Executor: Running task 0.0 in stage 4.0 (TID 4)
+26/11/30 09:01:01 INFO TorrentBroadcast: Started reading broadcast variable 9 with 1 pieces (estimated total size 4.0 MiB)
+26/11/30 09:01:01 INFO MemoryStore: Block broadcast_9_piece0 stored as bytes in memory (estimated size 98.7 KiB, free 3.0 GiB)
+26/11/30 09:01:01 INFO TorrentBroadcast: Reading broadcast variable 9 took 10 ms
+26/11/30 09:01:01 INFO MemoryStore: Block broadcast_9 stored as values in memory (estimated size 263.3 KiB, free 3.0 GiB)
+26/11/30 09:01:01 INFO CodeGenerator: Code generated in 32.173395 ms
+26/11/30 09:01:01 INFO TorrentBroadcast: Started reading broadcast variable 7 with 1 pieces (estimated total size 4.0 MiB)
+26/11/30 09:01:01 INFO MemoryStore: Block broadcast_7_piece0 stored as bytes in memory (estimated size 37.7 KiB, free 3.0 GiB)
+26/11/30 09:01:01 INFO TorrentBroadcast: Reading broadcast variable 7 took 8 ms
+26/11/30 09:01:01 INFO MemoryStore: Block broadcast_7 stored as values in memory (estimated size 64.1 MiB, free 3.0 GiB)
+26/11/30 09:01:01 INFO FileOutputCommitter: File Output Committer Algorithm version is 1
+26/11/30 09:01:01 INFO FileOutputCommitter: FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+26/11/30 09:01:01 INFO SQLHadoopMapReduceCommitProtocol: Using output committer class org.apache.hadoop.mapreduce.lib.output.FileOutputCommitter
+26/11/30 09:01:01 INFO FileScanRDD: Reading File path: hdfs://localhost:9000/user/ung0704/m3/sf3/uc10/data/serving/financial_transactions.csv, range: 0-59833923, partition values: [empty row]
+26/11/30 09:01:01 INFO CodeGenerator: Code generated in 5.404595 ms
+26/11/30 09:01:01 INFO TorrentBroadcast: Started reading broadcast variable 8 with 1 pieces (estimated total size 4.0 MiB)
+26/11/30 09:01:01 INFO MemoryStore: Block broadcast_8_piece0 stored as bytes in memory (estimated size 36.2 KiB, free 3.0 GiB)
+26/11/30 09:01:01 INFO TorrentBroadcast: Reading broadcast variable 8 took 5 ms
+26/11/30 09:01:01 INFO MemoryStore: Block broadcast_8 stored as values in memory (estimated size 532.1 KiB, free 3.0 GiB)
+26/11/30 09:01:01 INFO CodeGenerator: Code generated in 2.792152 ms
+26/11/30 09:01:02 INFO CodeGenerator: Code generated in 8.272456 ms
+26/11/30 09:01:02 WARN InstanceBuilder: Failed to load implementation from:dev.ludovic.netlib.blas.JNIBLAS
+26/11/30 09:01:02 INFO CodeGenerator: Code generated in 4.391084 ms
+26/11/30 09:01:04 INFO FileOutputCommitter: Saved output of task 'attempt_202611300901015437599751079505043_0004_m_000000_4' to hdfs://localhost:9000/user/ung0704/m3/sf3/uc10/res-c1-001/output/SERVING_1/predictions.csv/_temporary/0/task_202611300901015437599751079505043_0004_m_000000
+26/11/30 09:01:04 INFO SparkHadoopMapRedUtil: attempt_202611300901015437599751079505043_0004_m_000000_4: Committed. Elapsed time: 7 ms.
+26/11/30 09:01:04 INFO Executor: Finished task 0.0 in stage 4.0 (TID 4). 2768 bytes result sent to driver
+26/11/30 09:01:04 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 5
+26/11/30 09:01:04 INFO Executor: Running task 1.0 in stage 4.0 (TID 5)
+26/11/30 09:01:04 INFO FileOutputCommitter: File Output Committer Algorithm version is 1
+26/11/30 09:01:04 INFO FileOutputCommitter: FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+26/11/30 09:01:04 INFO SQLHadoopMapReduceCommitProtocol: Using output committer class org.apache.hadoop.mapreduce.lib.output.FileOutputCommitter
+26/11/30 09:01:04 INFO FileScanRDD: Reading File path: hdfs://localhost:9000/user/ung0704/m3/sf3/uc10/data/serving/financial_transactions.csv, range: 59833923-115473543, partition values: [empty row]
+26/11/30 09:01:07 INFO FileOutputCommitter: Saved output of task 'attempt_202611300901015437599751079505043_0004_m_000001_5' to hdfs://localhost:9000/user/ung0704/m3/sf3/uc10/res-c1-001/output/SERVING_1/predictions.csv/_temporary/0/task_202611300901015437599751079505043_0004_m_000001
+26/11/30 09:01:07 INFO SparkHadoopMapRedUtil: attempt_202611300901015437599751079505043_0004_m_000001_5: Committed. Elapsed time: 6 ms.
+26/11/30 09:01:07 INFO Executor: Finished task 1.0 in stage 4.0 (TID 5). 2725 bytes result sent to driver
+26/11/30 09:01:07 INFO YarnCoarseGrainedExecutorBackend: Driver commanded a shutdown
+26/11/30 09:01:07 INFO MemoryStore: MemoryStore cleared
+26/11/30 09:01:07 INFO BlockManager: BlockManager stopped
+26/11/30 09:01:07 INFO ShutdownHookManager: Shutdown hook called
+26/11/30 09:01:07 INFO ShutdownHookManager: Deleting directory /home/ung0704/tpcx-ai-team3/data/yarn/local/usercache/ung0704/appcache/application_1796014892364_0018/spark-fe6bf073-174f-43ac-b9c2-89c98974e5e5

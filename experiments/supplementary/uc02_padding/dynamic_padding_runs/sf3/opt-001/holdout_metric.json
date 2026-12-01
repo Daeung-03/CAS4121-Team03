@@ -1,0 +1,9 @@
+{
+  "metric": "word_error_rate",
+  "value": 0.46153846153846156,
+  "threshold": 0.5,
+  "larger_is_better": false,
+  "threshold_met": true,
+  "labels": "/home/ung0704/tpcx-ai-team3/kit/output/m3/holdout/uc02-holdout-m3/CONVERSATION_AUDIO_labels.csv",
+  "predictions": "/home/ung0704/tpcx-ai-team3/results/uc02/sf3/opt-001/predictions/holdout_predictions.csv"
+}

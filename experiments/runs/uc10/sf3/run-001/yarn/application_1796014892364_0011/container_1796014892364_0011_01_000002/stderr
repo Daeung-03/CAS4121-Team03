@@ -1,0 +1,1221 @@
+Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+26/11/30 08:51:23 INFO CoarseGrainedExecutorBackend: Started daemon with process name: 32389@daeung0704
+26/11/30 08:51:23 INFO SignalUtils: Registering signal handler for TERM
+26/11/30 08:51:23 INFO SignalUtils: Registering signal handler for HUP
+26/11/30 08:51:23 INFO SignalUtils: Registering signal handler for INT
+26/11/30 08:51:23 WARN Utils: Your hostname, daeung0704 resolves to a loopback address: 127.0.1.1; using 192.168.64.2 instead (on interface enp0s1)
+26/11/30 08:51:23 WARN Utils: Set SPARK_LOCAL_IP if you need to bind to another address
+26/11/30 08:51:23 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+26/11/30 08:51:23 INFO SecurityManager: Changing view acls to: ung0704
+26/11/30 08:51:23 INFO SecurityManager: Changing modify acls to: ung0704
+26/11/30 08:51:23 INFO SecurityManager: Changing view acls groups to: 
+26/11/30 08:51:23 INFO SecurityManager: Changing modify acls groups to: 
+26/11/30 08:51:23 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: ung0704; groups with view permissions: EMPTY; users with modify permissions: ung0704; groups with modify permissions: EMPTY
+26/11/30 08:51:24 INFO TransportClientFactory: Successfully created connection to /192.168.64.2:37009 after 28 ms (0 ms spent in bootstraps)
+26/11/30 08:51:24 INFO SecurityManager: Changing view acls to: ung0704
+26/11/30 08:51:24 INFO SecurityManager: Changing modify acls to: ung0704
+26/11/30 08:51:24 INFO SecurityManager: Changing view acls groups to: 
+26/11/30 08:51:24 INFO SecurityManager: Changing modify acls groups to: 
+26/11/30 08:51:24 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: ung0704; groups with view permissions: EMPTY; users with modify permissions: ung0704; groups with modify permissions: EMPTY
+26/11/30 08:51:24 INFO TransportClientFactory: Successfully created connection to /192.168.64.2:37009 after 0 ms (0 ms spent in bootstraps)
+26/11/30 08:51:24 INFO DiskBlockManager: Created local directory at /home/ung0704/tpcx-ai-team3/data/yarn/local/usercache/ung0704/appcache/application_1796014892364_0011/blockmgr-c35921d6-3e02-4f74-8e3b-40dac90b9af7
+26/11/30 08:51:24 INFO MemoryStore: MemoryStore started with capacity 3.0 GiB
+26/11/30 08:51:24 INFO YarnCoarseGrainedExecutorBackend: Connecting to driver: spark://CoarseGrainedScheduler@192.168.64.2:37009
+26/11/30 08:51:24 INFO ResourceUtils: ==============================================================
+26/11/30 08:51:24 INFO ResourceUtils: No custom resources configured for spark.executor.
+26/11/30 08:51:24 INFO ResourceUtils: ==============================================================
+26/11/30 08:51:24 INFO YarnCoarseGrainedExecutorBackend: Successfully registered with driver
+26/11/30 08:51:24 INFO Executor: Starting executor ID 1 on host daeung0704
+26/11/30 08:51:24 INFO Executor: OS info Linux, 5.15.0-203-generic, aarch64
+26/11/30 08:51:24 INFO Executor: Java version 1.8.0_504
+26/11/30 08:51:24 INFO Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port 33681.
+26/11/30 08:51:24 INFO NettyBlockTransferService: Server created on daeung0704:33681
+26/11/30 08:51:24 INFO BlockManager: Using org.apache.spark.storage.RandomBlockReplicationPolicy for block replication policy
+26/11/30 08:51:24 INFO BlockManagerMaster: Registering BlockManager BlockManagerId(1, daeung0704, 33681, None)
+26/11/30 08:51:24 INFO BlockManagerMaster: Registered BlockManager BlockManagerId(1, daeung0704, 33681, None)
+26/11/30 08:51:24 INFO BlockManager: Initialized BlockManager: BlockManagerId(1, daeung0704, 33681, None)
+26/11/30 08:51:24 INFO Executor: Starting executor with user classpath (userClassPathFirst = false): 'file:/home/ung0704/tpcx-ai-team3/data/yarn/local/usercache/ung0704/appcache/application_1796014892364_0011/container_1796014892364_0011_01_000002/__app__.jar,file:/home/ung0704/tpcx-ai-team3/data/yarn/local/usercache/ung0704/appcache/application_1796014892364_0011/container_1796014892364_0011_01_000002/config-1.4.2.jar,file:/home/ung0704/tpcx-ai-team3/data/yarn/local/usercache/ung0704/appcache/application_1796014892364_0011/container_1796014892364_0011_01_000002/threeten-extra-0.9.jar,file:/home/ung0704/tpcx-ai-team3/data/yarn/local/usercache/ung0704/appcache/application_1796014892364_0011/container_1796014892364_0011_01_000002/akka-actor_2.12-2.5.32.jar,file:/home/ung0704/tpcx-ai-team3/data/yarn/local/usercache/ung0704/appcache/application_1796014892364_0011/container_1796014892364_0011_01_000002/scallop_2.12-4.1.0.jar,file:/home/ung0704/tpcx-ai-team3/data/yarn/local/usercache/ung0704/appcache/application_1796014892364_0011/container_1796014892364_0011_01_000002/sparkts_2.12-0.4.1.jar,file:/home/ung0704/tpcx-ai-team3/data/yarn/local/usercache/ung0704/appcache/application_1796014892364_0011/container_1796014892364_0011_01_000002/xgboost4j-spark_2.12-1.5.0.jar,file:/home/ung0704/tpcx-ai-team3/data/yarn/local/usercache/ung0704/appcache/application_1796014892364_0011/container_1796014892364_0011_01_000002/xgboost4j_2.12-1.5.0.jar,file:/home/ung0704/tpcx-ai-team3/data/yarn/local/usercache/ung0704/appcache/application_1796014892364_0011/container_1796014892364_0011_01_000002/scallop_2.12-4.1.0.jar,file:/home/ung0704/tpcx-ai-team3/data/yarn/local/usercache/ung0704/appcache/application_1796014892364_0011/container_1796014892364_0011_01_000002/xgboost4j_2.12-1.5.0.jar,file:/home/ung0704/tpcx-ai-team3/data/yarn/local/usercache/ung0704/appcache/application_1796014892364_0011/container_1796014892364_0011_01_000002/__app__.jar,file:/home/ung0704/tpcx-ai-team3/data/yarn/local/usercache/ung0704/appcache/application_1796014892364_0011/container_1796014892364_0011_01_000002/sparkts_2.12-0.4.1.jar,file:/home/ung0704/tpcx-ai-team3/data/yarn/local/usercache/ung0704/appcache/application_1796014892364_0011/container_1796014892364_0011_01_000002/akka-actor_2.12-2.5.32.jar,file:/home/ung0704/tpcx-ai-team3/data/yarn/local/usercache/ung0704/appcache/application_1796014892364_0011/container_1796014892364_0011_01_000002/config-1.4.2.jar,file:/home/ung0704/tpcx-ai-team3/data/yarn/local/usercache/ung0704/appcache/application_1796014892364_0011/container_1796014892364_0011_01_000002/threeten-extra-0.9.jar,file:/home/ung0704/tpcx-ai-team3/data/yarn/local/usercache/ung0704/appcache/application_1796014892364_0011/container_1796014892364_0011_01_000002/xgboost4j-spark_2.12-1.5.0.jar'
+26/11/30 08:51:24 INFO Executor: Created or updated repl class loader org.apache.spark.util.MutableURLClassLoader@13e54f71 for default.
+26/11/30 08:51:24 INFO Executor: Fetching spark://192.168.64.2:37009/jars/workload-assembly_2.12-0.1.jar with timestamp 1796028672719
+26/11/30 08:51:24 INFO TransportClientFactory: Successfully created connection to /192.168.64.2:37009 after 1 ms (0 ms spent in bootstraps)
+26/11/30 08:51:24 INFO Utils: Fetching spark://192.168.64.2:37009/jars/workload-assembly_2.12-0.1.jar to /home/ung0704/tpcx-ai-team3/data/yarn/local/usercache/ung0704/appcache/application_1796014892364_0011/spark-f16ac425-7c6c-4748-95b0-ca70f4a9ad39/fetchFileTemp285743480732977138.tmp
+26/11/30 08:51:24 INFO Utils: Copying /home/ung0704/tpcx-ai-team3/data/yarn/local/usercache/ung0704/appcache/application_1796014892364_0011/spark-f16ac425-7c6c-4748-95b0-ca70f4a9ad39/21452472201796028672719_cache to /home/ung0704/tpcx-ai-team3/data/yarn/local/usercache/ung0704/appcache/application_1796014892364_0011/container_1796014892364_0011_01_000002/./workload-assembly_2.12-0.1.jar
+26/11/30 08:51:24 INFO Executor: Adding file:/home/ung0704/tpcx-ai-team3/data/yarn/local/usercache/ung0704/appcache/application_1796014892364_0011/container_1796014892364_0011_01_000002/./workload-assembly_2.12-0.1.jar to class loader default
+26/11/30 08:51:27 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 0
+26/11/30 08:51:27 INFO Executor: Running task 0.0 in stage 0.0 (TID 0)
+26/11/30 08:51:27 INFO TorrentBroadcast: Started reading broadcast variable 1 with 1 pieces (estimated total size 4.0 MiB)
+26/11/30 08:51:27 INFO TransportClientFactory: Successfully created connection to /192.168.64.2:33219 after 1 ms (0 ms spent in bootstraps)
+26/11/30 08:51:27 INFO MemoryStore: Block broadcast_1_piece0 stored as bytes in memory (estimated size 7.6 KiB, free 3.0 GiB)
+26/11/30 08:51:27 INFO TorrentBroadcast: Reading broadcast variable 1 took 82 ms
+26/11/30 08:51:27 INFO MemoryStore: Block broadcast_1 stored as values in memory (estimated size 15.5 KiB, free 3.0 GiB)
+26/11/30 08:51:28 INFO CodeGenerator: Code generated in 177.111667 ms
+26/11/30 08:51:28 INFO FileScanRDD: Reading File path: hdfs://localhost:9000/user/ung0704/m3/sf3/uc10/data/training/financial_account.csv, range: 0-208803, partition values: [empty row]
+26/11/30 08:51:28 INFO CodeGenerator: Code generated in 10.932502 ms
+26/11/30 08:51:28 INFO TorrentBroadcast: Started reading broadcast variable 0 with 1 pieces (estimated total size 4.0 MiB)
+26/11/30 08:51:28 INFO MemoryStore: Block broadcast_0_piece0 stored as bytes in memory (estimated size 36.2 KiB, free 3.0 GiB)
+26/11/30 08:51:28 INFO TorrentBroadcast: Reading broadcast variable 0 took 11 ms
+26/11/30 08:51:28 INFO MemoryStore: Block broadcast_0 stored as values in memory (estimated size 532.1 KiB, free 3.0 GiB)
+26/11/30 08:51:28 INFO CodeGenerator: Code generated in 3.659945 ms
+26/11/30 08:51:29 INFO Executor: Finished task 0.0 in stage 0.0 (TID 0). 235592 bytes result sent to driver
+26/11/30 08:51:29 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 1
+26/11/30 08:51:29 INFO Executor: Running task 0.0 in stage 1.0 (TID 1)
+26/11/30 08:51:29 INFO TorrentBroadcast: Started reading broadcast variable 5 with 1 pieces (estimated total size 4.0 MiB)
+26/11/30 08:51:29 INFO MemoryStore: Block broadcast_5_piece0 stored as bytes in memory (estimated size 7.6 KiB, free 3.0 GiB)
+26/11/30 08:51:29 INFO TorrentBroadcast: Reading broadcast variable 5 took 7 ms
+26/11/30 08:51:29 INFO MemoryStore: Block broadcast_5 stored as values in memory (estimated size 15.5 KiB, free 3.0 GiB)
+26/11/30 08:51:29 INFO FileScanRDD: Reading File path: hdfs://localhost:9000/user/ung0704/m3/sf3/uc10/data/training/financial_account.csv, range: 0-208803, partition values: [empty row]
+26/11/30 08:51:29 INFO TorrentBroadcast: Started reading broadcast variable 4 with 1 pieces (estimated total size 4.0 MiB)
+26/11/30 08:51:29 INFO MemoryStore: Block broadcast_4_piece0 stored as bytes in memory (estimated size 36.2 KiB, free 3.0 GiB)
+26/11/30 08:51:29 INFO TorrentBroadcast: Reading broadcast variable 4 took 7 ms
+26/11/30 08:51:29 INFO MemoryStore: Block broadcast_4 stored as values in memory (estimated size 532.1 KiB, free 3.0 GiB)
+26/11/30 08:51:29 INFO Executor: Finished task 0.0 in stage 1.0 (TID 1). 235506 bytes result sent to driver
+26/11/30 08:51:30 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 2
+26/11/30 08:51:30 INFO Executor: Running task 0.0 in stage 2.0 (TID 2)
+26/11/30 08:51:30 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 3
+26/11/30 08:51:30 INFO Executor: Running task 1.0 in stage 2.0 (TID 3)
+26/11/30 08:51:30 INFO TorrentBroadcast: Started reading broadcast variable 8 with 1 pieces (estimated total size 4.0 MiB)
+26/11/30 08:51:30 INFO MemoryStore: Block broadcast_8_piece0 stored as bytes in memory (estimated size 36.2 KiB, free 3.0 GiB)
+26/11/30 08:51:30 INFO TorrentBroadcast: Reading broadcast variable 8 took 7 ms
+26/11/30 08:51:30 INFO MemoryStore: Block broadcast_8 stored as values in memory (estimated size 88.8 KiB, free 3.0 GiB)
+26/11/30 08:51:30 INFO CodeGenerator: Code generated in 90.767039 ms
+26/11/30 08:51:30 INFO TorrentBroadcast: Started reading broadcast variable 6 with 1 pieces (estimated total size 4.0 MiB)
+26/11/30 08:51:30 INFO MemoryStore: Block broadcast_6_piece0 stored as bytes in memory (estimated size 385.4 KiB, free 3.0 GiB)
+26/11/30 08:51:30 INFO TorrentBroadcast: Reading broadcast variable 6 took 11 ms
+26/11/30 08:51:30 INFO MemoryStore: Block broadcast_6 stored as values in memory (estimated size 64.5 MiB, free 3.0 GiB)
+26/11/30 08:51:31 INFO CodeGenerator: Code generated in 10.252121 ms
+26/11/30 08:51:31 INFO FileScanRDD: Reading File path: hdfs://localhost:9000/user/ung0704/m3/sf3/uc10/data/training/financial_transactions.csv, range: 0-134217728, partition values: [empty row]
+26/11/30 08:51:31 INFO FileScanRDD: Reading File path: hdfs://localhost:9000/user/ung0704/m3/sf3/uc10/data/training/financial_transactions.csv, range: 134217728-268435456, partition values: [empty row]
+26/11/30 08:51:31 INFO CodeGenerator: Code generated in 5.742712 ms
+26/11/30 08:51:31 INFO TorrentBroadcast: Started reading broadcast variable 7 with 1 pieces (estimated total size 4.0 MiB)
+26/11/30 08:51:31 INFO MemoryStore: Block broadcast_7_piece0 stored as bytes in memory (estimated size 36.2 KiB, free 3.0 GiB)
+26/11/30 08:51:31 INFO TorrentBroadcast: Reading broadcast variable 7 took 7 ms
+26/11/30 08:51:31 INFO MemoryStore: Block broadcast_7 stored as values in memory (estimated size 532.1 KiB, free 3.0 GiB)
+26/11/30 08:51:31 INFO CodeGenerator: Code generated in 3.233275 ms
+26/11/30 08:51:31 INFO CodeGenerator: Code generated in 9.347823 ms
+26/11/30 08:51:31 INFO CodeGenerator: Code generated in 4.006239 ms
+26/11/30 08:51:35 INFO Executor: Finished task 0.0 in stage 2.0 (TID 2). 2666 bytes result sent to driver
+26/11/30 08:51:35 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 4
+26/11/30 08:51:35 INFO Executor: Running task 2.0 in stage 2.0 (TID 4)
+26/11/30 08:51:35 INFO FileScanRDD: Reading File path: hdfs://localhost:9000/user/ung0704/m3/sf3/uc10/data/training/financial_transactions.csv, range: 268435456-402653184, partition values: [empty row]
+26/11/30 08:51:35 INFO Executor: Finished task 1.0 in stage 2.0 (TID 3). 2666 bytes result sent to driver
+26/11/30 08:51:35 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 5
+26/11/30 08:51:35 INFO Executor: Running task 3.0 in stage 2.0 (TID 5)
+26/11/30 08:51:35 INFO FileScanRDD: Reading File path: hdfs://localhost:9000/user/ung0704/m3/sf3/uc10/data/training/financial_transactions.csv, range: 402653184-536870912, partition values: [empty row]
+26/11/30 08:51:39 INFO Executor: Finished task 2.0 in stage 2.0 (TID 4). 2666 bytes result sent to driver
+26/11/30 08:51:39 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 6
+26/11/30 08:51:39 INFO Executor: Running task 4.0 in stage 2.0 (TID 6)
+26/11/30 08:51:39 INFO FileScanRDD: Reading File path: hdfs://localhost:9000/user/ung0704/m3/sf3/uc10/data/training/financial_transactions.csv, range: 536870912-671088640, partition values: [empty row]
+26/11/30 08:51:39 INFO Executor: Finished task 3.0 in stage 2.0 (TID 5). 2666 bytes result sent to driver
+26/11/30 08:51:39 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 7
+26/11/30 08:51:39 INFO Executor: Running task 5.0 in stage 2.0 (TID 7)
+26/11/30 08:51:39 INFO FileScanRDD: Reading File path: hdfs://localhost:9000/user/ung0704/m3/sf3/uc10/data/training/financial_transactions.csv, range: 671088640-805306368, partition values: [empty row]
+26/11/30 08:51:43 INFO Executor: Finished task 4.0 in stage 2.0 (TID 6). 2666 bytes result sent to driver
+26/11/30 08:51:43 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 8
+26/11/30 08:51:43 INFO Executor: Running task 6.0 in stage 2.0 (TID 8)
+26/11/30 08:51:43 INFO FileScanRDD: Reading File path: hdfs://localhost:9000/user/ung0704/m3/sf3/uc10/data/training/financial_transactions.csv, range: 805306368-939524096, partition values: [empty row]
+26/11/30 08:51:43 INFO Executor: Finished task 5.0 in stage 2.0 (TID 7). 2666 bytes result sent to driver
+26/11/30 08:51:43 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 9
+26/11/30 08:51:43 INFO Executor: Running task 7.0 in stage 2.0 (TID 9)
+26/11/30 08:51:43 INFO FileScanRDD: Reading File path: hdfs://localhost:9000/user/ung0704/m3/sf3/uc10/data/training/financial_transactions.csv, range: 939524096-1073741824, partition values: [empty row]
+26/11/30 08:51:46 INFO Executor: Finished task 6.0 in stage 2.0 (TID 8). 2666 bytes result sent to driver
+26/11/30 08:51:46 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 10
+26/11/30 08:51:46 INFO Executor: Running task 8.0 in stage 2.0 (TID 10)
+26/11/30 08:51:46 INFO FileScanRDD: Reading File path: hdfs://localhost:9000/user/ung0704/m3/sf3/uc10/data/training/financial_transactions.csv, range: 1073741824-1206879950, partition values: [empty row]
+26/11/30 08:51:46 INFO Executor: Finished task 7.0 in stage 2.0 (TID 9). 2666 bytes result sent to driver
+26/11/30 08:51:49 INFO Executor: Finished task 8.0 in stage 2.0 (TID 10). 2666 bytes result sent to driver
+26/11/30 08:51:49 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 11
+26/11/30 08:51:49 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 12
+26/11/30 08:51:49 INFO Executor: Running task 0.0 in stage 3.0 (TID 11)
+26/11/30 08:51:49 INFO Executor: Running task 1.0 in stage 3.0 (TID 12)
+26/11/30 08:51:49 INFO MapOutputTrackerWorker: Updating epoch to 1 and clearing cache
+26/11/30 08:51:49 INFO TorrentBroadcast: Started reading broadcast variable 9 with 1 pieces (estimated total size 4.0 MiB)
+26/11/30 08:51:49 INFO MemoryStore: Block broadcast_9_piece0 stored as bytes in memory (estimated size 36.9 KiB, free 3.0 GiB)
+26/11/30 08:51:49 INFO TorrentBroadcast: Reading broadcast variable 9 took 9 ms
+26/11/30 08:51:49 INFO MemoryStore: Block broadcast_9 stored as values in memory (estimated size 90.0 KiB, free 3.0 GiB)
+26/11/30 08:51:49 INFO MapOutputTrackerWorker: Don't have map outputs for shuffle 0, fetching them
+26/11/30 08:51:49 INFO MapOutputTrackerWorker: Don't have map outputs for shuffle 0, fetching them
+26/11/30 08:51:49 INFO MapOutputTrackerWorker: Doing the fetch; tracker endpoint = NettyRpcEndpointRef(spark://MapOutputTracker@192.168.64.2:37009)
+26/11/30 08:51:49 INFO MapOutputTrackerWorker: Got the map output locations
+26/11/30 08:51:49 INFO ShuffleBlockFetcherIterator: Getting 3 (3.1 KiB) non-empty blocks including 3 (3.1 KiB) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/11/30 08:51:49 INFO ShuffleBlockFetcherIterator: Getting 3 (3.1 KiB) non-empty blocks including 3 (3.1 KiB) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/11/30 08:51:49 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 6 ms
+26/11/30 08:51:49 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 7 ms
+26/11/30 08:51:49 INFO Executor: Finished task 0.0 in stage 3.0 (TID 11). 4496 bytes result sent to driver
+26/11/30 08:51:49 INFO Executor: Finished task 1.0 in stage 3.0 (TID 12). 4496 bytes result sent to driver
+26/11/30 08:51:49 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 13
+26/11/30 08:51:49 INFO Executor: Running task 2.0 in stage 3.0 (TID 13)
+26/11/30 08:51:49 INFO ShuffleBlockFetcherIterator: Getting 3 (3.1 KiB) non-empty blocks including 3 (3.1 KiB) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/11/30 08:51:49 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/11/30 08:51:49 INFO Executor: Finished task 2.0 in stage 3.0 (TID 13). 4496 bytes result sent to driver
+26/11/30 08:51:50 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 14
+26/11/30 08:51:50 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 15
+26/11/30 08:51:50 INFO Executor: Running task 0.0 in stage 4.0 (TID 14)
+26/11/30 08:51:50 INFO Executor: Running task 1.0 in stage 4.0 (TID 15)
+26/11/30 08:51:50 INFO TorrentBroadcast: Started reading broadcast variable 13 with 1 pieces (estimated total size 4.0 MiB)
+26/11/30 08:51:50 INFO MemoryStore: Block broadcast_13_piece0 stored as bytes in memory (estimated size 36.6 KiB, free 3.0 GiB)
+26/11/30 08:51:50 INFO TorrentBroadcast: Reading broadcast variable 13 took 4 ms
+26/11/30 08:51:50 INFO MemoryStore: Block broadcast_13 stored as values in memory (estimated size 89.4 KiB, free 3.0 GiB)
+26/11/30 08:51:50 INFO TorrentBroadcast: Started reading broadcast variable 10 with 1 pieces (estimated total size 4.0 MiB)
+26/11/30 08:51:50 INFO MemoryStore: Block broadcast_10_piece0 stored as bytes in memory (estimated size 85.0 B, free 3.0 GiB)
+26/11/30 08:51:50 INFO TorrentBroadcast: Reading broadcast variable 10 took 3 ms
+26/11/30 08:51:50 INFO MemoryStore: Block broadcast_10 stored as values in memory (estimated size 56.0 B, free 3.0 GiB)
+26/11/30 08:51:50 INFO FileScanRDD: Reading File path: hdfs://localhost:9000/user/ung0704/m3/sf3/uc10/data/training/financial_transactions.csv, range: 134217728-268435456, partition values: [empty row]
+26/11/30 08:51:50 INFO FileScanRDD: Reading File path: hdfs://localhost:9000/user/ung0704/m3/sf3/uc10/data/training/financial_transactions.csv, range: 0-134217728, partition values: [empty row]
+26/11/30 08:51:55 INFO MemoryStore: Block rdd_26_1 stored as values in memory (estimated size 42.4 MiB, free 2.9 GiB)
+26/11/30 08:51:55 INFO MemoryStore: Block rdd_26_0 stored as values in memory (estimated size 42.4 MiB, free 2.9 GiB)
+26/11/30 08:51:55 INFO TorrentBroadcast: Started reading broadcast variable 12 with 1 pieces (estimated total size 4.0 MiB)
+26/11/30 08:51:55 INFO MemoryStore: Block broadcast_12_piece0 stored as bytes in memory (estimated size 153.0 B, free 2.9 GiB)
+26/11/30 08:51:55 INFO TorrentBroadcast: Reading broadcast variable 12 took 5 ms
+26/11/30 08:51:55 INFO MemoryStore: Block broadcast_12 stored as values in memory (estimated size 80.0 B, free 2.9 GiB)
+26/11/30 08:51:55 WARN InstanceBuilder: Failed to load implementation from:dev.ludovic.netlib.blas.JNIBLAS
+26/11/30 08:51:55 INFO TorrentBroadcast: Started reading broadcast variable 11 with 1 pieces (estimated total size 4.0 MiB)
+26/11/30 08:51:55 INFO MemoryStore: Block broadcast_11_piece0 stored as bytes in memory (estimated size 85.0 B, free 2.9 GiB)
+26/11/30 08:51:55 INFO TorrentBroadcast: Reading broadcast variable 11 took 4 ms
+26/11/30 08:51:55 INFO MemoryStore: Block broadcast_11 stored as values in memory (estimated size 56.0 B, free 2.9 GiB)
+26/11/30 08:51:55 INFO Executor: Finished task 0.0 in stage 4.0 (TID 14). 2666 bytes result sent to driver
+26/11/30 08:51:55 INFO Executor: Finished task 1.0 in stage 4.0 (TID 15). 2666 bytes result sent to driver
+26/11/30 08:51:55 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 16
+26/11/30 08:51:55 INFO Executor: Running task 2.0 in stage 4.0 (TID 16)
+26/11/30 08:51:55 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 17
+26/11/30 08:51:55 INFO Executor: Running task 3.0 in stage 4.0 (TID 17)
+26/11/30 08:51:55 INFO FileScanRDD: Reading File path: hdfs://localhost:9000/user/ung0704/m3/sf3/uc10/data/training/financial_transactions.csv, range: 268435456-402653184, partition values: [empty row]
+26/11/30 08:51:55 INFO FileScanRDD: Reading File path: hdfs://localhost:9000/user/ung0704/m3/sf3/uc10/data/training/financial_transactions.csv, range: 402653184-536870912, partition values: [empty row]
+26/11/30 08:51:59 INFO MemoryStore: Block rdd_26_3 stored as values in memory (estimated size 42.4 MiB, free 2.8 GiB)
+26/11/30 08:51:59 INFO MemoryStore: Block rdd_26_2 stored as values in memory (estimated size 42.4 MiB, free 2.8 GiB)
+26/11/30 08:51:59 INFO Executor: Finished task 3.0 in stage 4.0 (TID 17). 2666 bytes result sent to driver
+26/11/30 08:51:59 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 18
+26/11/30 08:51:59 INFO Executor: Running task 4.0 in stage 4.0 (TID 18)
+26/11/30 08:51:59 INFO FileScanRDD: Reading File path: hdfs://localhost:9000/user/ung0704/m3/sf3/uc10/data/training/financial_transactions.csv, range: 536870912-671088640, partition values: [empty row]
+26/11/30 08:51:59 INFO Executor: Finished task 2.0 in stage 4.0 (TID 16). 2666 bytes result sent to driver
+26/11/30 08:51:59 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 19
+26/11/30 08:51:59 INFO Executor: Running task 5.0 in stage 4.0 (TID 19)
+26/11/30 08:51:59 INFO FileScanRDD: Reading File path: hdfs://localhost:9000/user/ung0704/m3/sf3/uc10/data/training/financial_transactions.csv, range: 671088640-805306368, partition values: [empty row]
+26/11/30 08:52:04 INFO MemoryStore: Block rdd_26_5 stored as values in memory (estimated size 42.4 MiB, free 2.8 GiB)
+26/11/30 08:52:04 INFO MemoryStore: Block rdd_26_4 stored as values in memory (estimated size 42.4 MiB, free 2.7 GiB)
+26/11/30 08:52:04 INFO Executor: Finished task 5.0 in stage 4.0 (TID 19). 2666 bytes result sent to driver
+26/11/30 08:52:04 INFO Executor: Finished task 4.0 in stage 4.0 (TID 18). 2666 bytes result sent to driver
+26/11/30 08:52:04 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 20
+26/11/30 08:52:04 INFO Executor: Running task 6.0 in stage 4.0 (TID 20)
+26/11/30 08:52:04 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 21
+26/11/30 08:52:04 INFO Executor: Running task 7.0 in stage 4.0 (TID 21)
+26/11/30 08:52:04 INFO FileScanRDD: Reading File path: hdfs://localhost:9000/user/ung0704/m3/sf3/uc10/data/training/financial_transactions.csv, range: 805306368-939524096, partition values: [empty row]
+26/11/30 08:52:04 INFO FileScanRDD: Reading File path: hdfs://localhost:9000/user/ung0704/m3/sf3/uc10/data/training/financial_transactions.csv, range: 939524096-1073741824, partition values: [empty row]
+26/11/30 08:52:08 INFO MemoryStore: Block rdd_26_6 stored as values in memory (estimated size 42.4 MiB, free 2.7 GiB)
+26/11/30 08:52:08 INFO MemoryStore: Block rdd_26_7 stored as values in memory (estimated size 42.4 MiB, free 2.6 GiB)
+26/11/30 08:52:08 INFO Executor: Finished task 6.0 in stage 4.0 (TID 20). 2666 bytes result sent to driver
+26/11/30 08:52:08 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 22
+26/11/30 08:52:08 INFO Executor: Finished task 7.0 in stage 4.0 (TID 21). 2666 bytes result sent to driver
+26/11/30 08:52:08 INFO Executor: Running task 8.0 in stage 4.0 (TID 22)
+26/11/30 08:52:08 INFO FileScanRDD: Reading File path: hdfs://localhost:9000/user/ung0704/m3/sf3/uc10/data/training/financial_transactions.csv, range: 1073741824-1206879950, partition values: [empty row]
+26/11/30 08:52:11 INFO MemoryStore: Block rdd_26_8 stored as values in memory (estimated size 42.1 MiB, free 2.6 GiB)
+26/11/30 08:52:11 INFO Executor: Finished task 8.0 in stage 4.0 (TID 22). 2666 bytes result sent to driver
+26/11/30 08:52:11 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 23
+26/11/30 08:52:11 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 24
+26/11/30 08:52:11 INFO Executor: Running task 1.0 in stage 5.0 (TID 24)
+26/11/30 08:52:11 INFO MapOutputTrackerWorker: Updating epoch to 2 and clearing cache
+26/11/30 08:52:11 INFO TorrentBroadcast: Started reading broadcast variable 14 with 1 pieces (estimated total size 4.0 MiB)
+26/11/30 08:52:11 INFO Executor: Running task 0.0 in stage 5.0 (TID 23)
+26/11/30 08:52:11 INFO MemoryStore: Block broadcast_14_piece0 stored as bytes in memory (estimated size 37.2 KiB, free 2.6 GiB)
+26/11/30 08:52:11 INFO TorrentBroadcast: Reading broadcast variable 14 took 3 ms
+26/11/30 08:52:11 INFO MemoryStore: Block broadcast_14 stored as values in memory (estimated size 90.6 KiB, free 2.6 GiB)
+26/11/30 08:52:11 INFO MapOutputTrackerWorker: Don't have map outputs for shuffle 1, fetching them
+26/11/30 08:52:11 INFO MapOutputTrackerWorker: Doing the fetch; tracker endpoint = NettyRpcEndpointRef(spark://MapOutputTracker@192.168.64.2:37009)
+26/11/30 08:52:11 INFO MapOutputTrackerWorker: Got the map output locations
+26/11/30 08:52:11 INFO ShuffleBlockFetcherIterator: Getting 3 (2.8 KiB) non-empty blocks including 3 (2.8 KiB) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/11/30 08:52:11 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/11/30 08:52:11 INFO Executor: Finished task 0.0 in stage 5.0 (TID 23). 4090 bytes result sent to driver
+26/11/30 08:52:11 INFO ShuffleBlockFetcherIterator: Getting 3 (2.8 KiB) non-empty blocks including 3 (2.8 KiB) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/11/30 08:52:11 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/11/30 08:52:11 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 25
+26/11/30 08:52:11 INFO Executor: Running task 2.0 in stage 5.0 (TID 25)
+26/11/30 08:52:11 INFO Executor: Finished task 1.0 in stage 5.0 (TID 24). 4090 bytes result sent to driver
+26/11/30 08:52:11 INFO ShuffleBlockFetcherIterator: Getting 3 (2.8 KiB) non-empty blocks including 3 (2.8 KiB) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/11/30 08:52:11 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/11/30 08:52:11 INFO Executor: Finished task 2.0 in stage 5.0 (TID 25). 4090 bytes result sent to driver
+26/11/30 08:52:11 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 26
+26/11/30 08:52:11 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 27
+26/11/30 08:52:11 INFO Executor: Running task 0.0 in stage 6.0 (TID 26)
+26/11/30 08:52:11 INFO TorrentBroadcast: Started reading broadcast variable 16 with 1 pieces (estimated total size 4.0 MiB)
+26/11/30 08:52:11 INFO Executor: Running task 1.0 in stage 6.0 (TID 27)
+26/11/30 08:52:11 INFO MemoryStore: Block broadcast_16_piece0 stored as bytes in memory (estimated size 36.6 KiB, free 2.6 GiB)
+26/11/30 08:52:11 INFO TorrentBroadcast: Reading broadcast variable 16 took 4 ms
+26/11/30 08:52:11 INFO MemoryStore: Block broadcast_16 stored as values in memory (estimated size 89.4 KiB, free 2.6 GiB)
+26/11/30 08:52:11 INFO BlockManager: Found block rdd_26_0 locally
+26/11/30 08:52:11 INFO TorrentBroadcast: Started reading broadcast variable 15 with 1 pieces (estimated total size 4.0 MiB)
+26/11/30 08:52:11 INFO BlockManager: Found block rdd_26_1 locally
+26/11/30 08:52:11 INFO MemoryStore: Block broadcast_15_piece0 stored as bytes in memory (estimated size 162.0 B, free 2.6 GiB)
+26/11/30 08:52:11 INFO TorrentBroadcast: Reading broadcast variable 15 took 4 ms
+26/11/30 08:52:11 INFO MemoryStore: Block broadcast_15 stored as values in memory (estimated size 80.0 B, free 2.6 GiB)
+26/11/30 08:52:12 INFO Executor: Finished task 1.0 in stage 6.0 (TID 27). 2623 bytes result sent to driver
+26/11/30 08:52:12 INFO Executor: Finished task 0.0 in stage 6.0 (TID 26). 2623 bytes result sent to driver
+26/11/30 08:52:12 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 28
+26/11/30 08:52:12 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 29
+26/11/30 08:52:12 INFO Executor: Running task 3.0 in stage 6.0 (TID 29)
+26/11/30 08:52:12 INFO Executor: Running task 2.0 in stage 6.0 (TID 28)
+26/11/30 08:52:12 INFO BlockManager: Found block rdd_26_3 locally
+26/11/30 08:52:12 INFO BlockManager: Found block rdd_26_2 locally
+26/11/30 08:52:12 INFO Executor: Finished task 3.0 in stage 6.0 (TID 29). 2623 bytes result sent to driver
+26/11/30 08:52:12 INFO Executor: Finished task 2.0 in stage 6.0 (TID 28). 2623 bytes result sent to driver
+26/11/30 08:52:12 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 30
+26/11/30 08:52:12 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 31
+26/11/30 08:52:12 INFO Executor: Running task 4.0 in stage 6.0 (TID 30)
+26/11/30 08:52:12 INFO Executor: Running task 5.0 in stage 6.0 (TID 31)
+26/11/30 08:52:12 INFO BlockManager: Found block rdd_26_4 locally
+26/11/30 08:52:12 INFO BlockManager: Found block rdd_26_5 locally
+26/11/30 08:52:12 INFO Executor: Finished task 4.0 in stage 6.0 (TID 30). 2623 bytes result sent to driver
+26/11/30 08:52:12 INFO Executor: Finished task 5.0 in stage 6.0 (TID 31). 2623 bytes result sent to driver
+26/11/30 08:52:12 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 32
+26/11/30 08:52:12 INFO Executor: Running task 6.0 in stage 6.0 (TID 32)
+26/11/30 08:52:12 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 33
+26/11/30 08:52:12 INFO Executor: Running task 7.0 in stage 6.0 (TID 33)
+26/11/30 08:52:12 INFO BlockManager: Found block rdd_26_7 locally
+26/11/30 08:52:12 INFO BlockManager: Found block rdd_26_6 locally
+26/11/30 08:52:12 INFO Executor: Finished task 7.0 in stage 6.0 (TID 33). 2623 bytes result sent to driver
+26/11/30 08:52:12 INFO Executor: Finished task 6.0 in stage 6.0 (TID 32). 2623 bytes result sent to driver
+26/11/30 08:52:12 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 34
+26/11/30 08:52:12 INFO Executor: Running task 8.0 in stage 6.0 (TID 34)
+26/11/30 08:52:12 INFO BlockManager: Found block rdd_26_8 locally
+26/11/30 08:52:12 INFO Executor: Finished task 8.0 in stage 6.0 (TID 34). 2623 bytes result sent to driver
+26/11/30 08:52:12 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 35
+26/11/30 08:52:12 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 36
+26/11/30 08:52:12 INFO Executor: Running task 0.0 in stage 7.0 (TID 35)
+26/11/30 08:52:12 INFO Executor: Running task 1.0 in stage 7.0 (TID 36)
+26/11/30 08:52:12 INFO MapOutputTrackerWorker: Updating epoch to 3 and clearing cache
+26/11/30 08:52:12 INFO TorrentBroadcast: Started reading broadcast variable 17 with 1 pieces (estimated total size 4.0 MiB)
+26/11/30 08:52:12 INFO MemoryStore: Block broadcast_17_piece0 stored as bytes in memory (estimated size 37.2 KiB, free 2.6 GiB)
+26/11/30 08:52:12 INFO TorrentBroadcast: Reading broadcast variable 17 took 3 ms
+26/11/30 08:52:12 INFO MemoryStore: Block broadcast_17 stored as values in memory (estimated size 90.6 KiB, free 2.6 GiB)
+26/11/30 08:52:12 INFO MapOutputTrackerWorker: Don't have map outputs for shuffle 2, fetching them
+26/11/30 08:52:12 INFO MapOutputTrackerWorker: Don't have map outputs for shuffle 2, fetching them
+26/11/30 08:52:12 INFO MapOutputTrackerWorker: Doing the fetch; tracker endpoint = NettyRpcEndpointRef(spark://MapOutputTracker@192.168.64.2:37009)
+26/11/30 08:52:12 INFO MapOutputTrackerWorker: Got the map output locations
+26/11/30 08:52:12 INFO ShuffleBlockFetcherIterator: Getting 3 (2.8 KiB) non-empty blocks including 3 (2.8 KiB) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/11/30 08:52:12 INFO ShuffleBlockFetcherIterator: Getting 3 (2.8 KiB) non-empty blocks including 3 (2.8 KiB) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/11/30 08:52:12 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/11/30 08:52:12 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/11/30 08:52:12 INFO Executor: Finished task 1.0 in stage 7.0 (TID 36). 4090 bytes result sent to driver
+26/11/30 08:52:12 INFO Executor: Finished task 0.0 in stage 7.0 (TID 35). 4090 bytes result sent to driver
+26/11/30 08:52:12 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 37
+26/11/30 08:52:12 INFO Executor: Running task 2.0 in stage 7.0 (TID 37)
+26/11/30 08:52:12 INFO ShuffleBlockFetcherIterator: Getting 3 (2.8 KiB) non-empty blocks including 3 (2.8 KiB) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/11/30 08:52:12 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/11/30 08:52:12 INFO Executor: Finished task 2.0 in stage 7.0 (TID 37). 4090 bytes result sent to driver
+26/11/30 08:52:12 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 38
+26/11/30 08:52:12 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 39
+26/11/30 08:52:12 INFO Executor: Running task 0.0 in stage 8.0 (TID 38)
+26/11/30 08:52:12 INFO Executor: Running task 1.0 in stage 8.0 (TID 39)
+26/11/30 08:52:12 INFO TorrentBroadcast: Started reading broadcast variable 19 with 1 pieces (estimated total size 4.0 MiB)
+26/11/30 08:52:12 INFO MemoryStore: Block broadcast_19_piece0 stored as bytes in memory (estimated size 36.6 KiB, free 2.6 GiB)
+26/11/30 08:52:12 INFO TorrentBroadcast: Reading broadcast variable 19 took 3 ms
+26/11/30 08:52:12 INFO MemoryStore: Block broadcast_19 stored as values in memory (estimated size 89.4 KiB, free 2.6 GiB)
+26/11/30 08:52:12 INFO BlockManager: Found block rdd_26_1 locally
+26/11/30 08:52:12 INFO BlockManager: Found block rdd_26_0 locally
+26/11/30 08:52:12 INFO TorrentBroadcast: Started reading broadcast variable 18 with 1 pieces (estimated total size 4.0 MiB)
+26/11/30 08:52:12 INFO MemoryStore: Block broadcast_18_piece0 stored as bytes in memory (estimated size 162.0 B, free 2.6 GiB)
+26/11/30 08:52:12 INFO TorrentBroadcast: Reading broadcast variable 18 took 5 ms
+26/11/30 08:52:12 INFO MemoryStore: Block broadcast_18 stored as values in memory (estimated size 80.0 B, free 2.6 GiB)
+26/11/30 08:52:12 INFO Executor: Finished task 1.0 in stage 8.0 (TID 39). 2623 bytes result sent to driver
+26/11/30 08:52:12 INFO Executor: Finished task 0.0 in stage 8.0 (TID 38). 2623 bytes result sent to driver
+26/11/30 08:52:12 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 40
+26/11/30 08:52:12 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 41
+26/11/30 08:52:12 INFO Executor: Running task 2.0 in stage 8.0 (TID 40)
+26/11/30 08:52:12 INFO Executor: Running task 3.0 in stage 8.0 (TID 41)
+26/11/30 08:52:12 INFO BlockManager: Found block rdd_26_3 locally
+26/11/30 08:52:12 INFO BlockManager: Found block rdd_26_2 locally
+26/11/30 08:52:12 INFO Executor: Finished task 3.0 in stage 8.0 (TID 41). 2623 bytes result sent to driver
+26/11/30 08:52:12 INFO Executor: Finished task 2.0 in stage 8.0 (TID 40). 2623 bytes result sent to driver
+26/11/30 08:52:12 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 42
+26/11/30 08:52:12 INFO Executor: Running task 4.0 in stage 8.0 (TID 42)
+26/11/30 08:52:12 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 43
+26/11/30 08:52:12 INFO Executor: Running task 5.0 in stage 8.0 (TID 43)
+26/11/30 08:52:12 INFO BlockManager: Found block rdd_26_5 locally
+26/11/30 08:52:12 INFO BlockManager: Found block rdd_26_4 locally
+26/11/30 08:52:12 INFO Executor: Finished task 4.0 in stage 8.0 (TID 42). 2623 bytes result sent to driver
+26/11/30 08:52:12 INFO Executor: Finished task 5.0 in stage 8.0 (TID 43). 2623 bytes result sent to driver
+26/11/30 08:52:12 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 44
+26/11/30 08:52:12 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 45
+26/11/30 08:52:12 INFO Executor: Running task 6.0 in stage 8.0 (TID 44)
+26/11/30 08:52:12 INFO Executor: Running task 7.0 in stage 8.0 (TID 45)
+26/11/30 08:52:12 INFO BlockManager: Found block rdd_26_7 locally
+26/11/30 08:52:12 INFO BlockManager: Found block rdd_26_6 locally
+26/11/30 08:52:12 INFO Executor: Finished task 7.0 in stage 8.0 (TID 45). 2623 bytes result sent to driver
+26/11/30 08:52:12 INFO Executor: Finished task 6.0 in stage 8.0 (TID 44). 2623 bytes result sent to driver
+26/11/30 08:52:12 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 46
+26/11/30 08:52:12 INFO Executor: Running task 8.0 in stage 8.0 (TID 46)
+26/11/30 08:52:12 INFO BlockManager: Found block rdd_26_8 locally
+26/11/30 08:52:13 INFO Executor: Finished task 8.0 in stage 8.0 (TID 46). 2623 bytes result sent to driver
+26/11/30 08:52:13 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 47
+26/11/30 08:52:13 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 48
+26/11/30 08:52:13 INFO Executor: Running task 0.0 in stage 9.0 (TID 47)
+26/11/30 08:52:13 INFO Executor: Running task 1.0 in stage 9.0 (TID 48)
+26/11/30 08:52:13 INFO MapOutputTrackerWorker: Updating epoch to 4 and clearing cache
+26/11/30 08:52:13 INFO TorrentBroadcast: Started reading broadcast variable 20 with 1 pieces (estimated total size 4.0 MiB)
+26/11/30 08:52:13 INFO MemoryStore: Block broadcast_20_piece0 stored as bytes in memory (estimated size 37.2 KiB, free 2.6 GiB)
+26/11/30 08:52:13 INFO TorrentBroadcast: Reading broadcast variable 20 took 2 ms
+26/11/30 08:52:13 INFO MemoryStore: Block broadcast_20 stored as values in memory (estimated size 90.6 KiB, free 2.6 GiB)
+26/11/30 08:52:13 INFO MapOutputTrackerWorker: Don't have map outputs for shuffle 3, fetching them
+26/11/30 08:52:13 INFO MapOutputTrackerWorker: Don't have map outputs for shuffle 3, fetching them
+26/11/30 08:52:13 INFO MapOutputTrackerWorker: Doing the fetch; tracker endpoint = NettyRpcEndpointRef(spark://MapOutputTracker@192.168.64.2:37009)
+26/11/30 08:52:13 INFO MapOutputTrackerWorker: Got the map output locations
+26/11/30 08:52:13 INFO ShuffleBlockFetcherIterator: Getting 3 (2.8 KiB) non-empty blocks including 3 (2.8 KiB) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/11/30 08:52:13 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/11/30 08:52:13 INFO ShuffleBlockFetcherIterator: Getting 3 (2.8 KiB) non-empty blocks including 3 (2.8 KiB) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/11/30 08:52:13 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/11/30 08:52:13 INFO Executor: Finished task 1.0 in stage 9.0 (TID 48). 4090 bytes result sent to driver
+26/11/30 08:52:13 INFO Executor: Finished task 0.0 in stage 9.0 (TID 47). 4090 bytes result sent to driver
+26/11/30 08:52:13 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 49
+26/11/30 08:52:13 INFO Executor: Running task 2.0 in stage 9.0 (TID 49)
+26/11/30 08:52:13 INFO ShuffleBlockFetcherIterator: Getting 3 (2.8 KiB) non-empty blocks including 3 (2.8 KiB) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/11/30 08:52:13 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/11/30 08:52:13 INFO Executor: Finished task 2.0 in stage 9.0 (TID 49). 4090 bytes result sent to driver
+26/11/30 08:52:13 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 50
+26/11/30 08:52:13 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 51
+26/11/30 08:52:13 INFO Executor: Running task 0.0 in stage 10.0 (TID 50)
+26/11/30 08:52:13 INFO Executor: Running task 1.0 in stage 10.0 (TID 51)
+26/11/30 08:52:13 INFO TorrentBroadcast: Started reading broadcast variable 22 with 1 pieces (estimated total size 4.0 MiB)
+26/11/30 08:52:13 INFO MemoryStore: Block broadcast_22_piece0 stored as bytes in memory (estimated size 36.6 KiB, free 2.6 GiB)
+26/11/30 08:52:13 INFO TorrentBroadcast: Reading broadcast variable 22 took 5 ms
+26/11/30 08:52:13 INFO MemoryStore: Block broadcast_22 stored as values in memory (estimated size 89.4 KiB, free 2.6 GiB)
+26/11/30 08:52:13 INFO BlockManager: Found block rdd_26_1 locally
+26/11/30 08:52:13 INFO BlockManager: Found block rdd_26_0 locally
+26/11/30 08:52:13 INFO TorrentBroadcast: Started reading broadcast variable 21 with 1 pieces (estimated total size 4.0 MiB)
+26/11/30 08:52:13 INFO MemoryStore: Block broadcast_21_piece0 stored as bytes in memory (estimated size 162.0 B, free 2.6 GiB)
+26/11/30 08:52:13 INFO TorrentBroadcast: Reading broadcast variable 21 took 3 ms
+26/11/30 08:52:13 INFO MemoryStore: Block broadcast_21 stored as values in memory (estimated size 80.0 B, free 2.6 GiB)
+26/11/30 08:52:13 INFO Executor: Finished task 0.0 in stage 10.0 (TID 50). 2623 bytes result sent to driver
+26/11/30 08:52:13 INFO Executor: Finished task 1.0 in stage 10.0 (TID 51). 2623 bytes result sent to driver
+26/11/30 08:52:13 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 52
+26/11/30 08:52:13 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 53
+26/11/30 08:52:13 INFO Executor: Running task 2.0 in stage 10.0 (TID 52)
+26/11/30 08:52:13 INFO Executor: Running task 3.0 in stage 10.0 (TID 53)
+26/11/30 08:52:13 INFO BlockManager: Found block rdd_26_2 locally
+26/11/30 08:52:13 INFO BlockManager: Found block rdd_26_3 locally
+26/11/30 08:52:13 INFO Executor: Finished task 3.0 in stage 10.0 (TID 53). 2623 bytes result sent to driver
+26/11/30 08:52:13 INFO Executor: Finished task 2.0 in stage 10.0 (TID 52). 2623 bytes result sent to driver
+26/11/30 08:52:13 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 54
+26/11/30 08:52:13 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 55
+26/11/30 08:52:13 INFO Executor: Running task 5.0 in stage 10.0 (TID 55)
+26/11/30 08:52:13 INFO Executor: Running task 4.0 in stage 10.0 (TID 54)
+26/11/30 08:52:13 INFO BlockManager: Found block rdd_26_4 locally
+26/11/30 08:52:13 INFO BlockManager: Found block rdd_26_5 locally
+26/11/30 08:52:13 INFO Executor: Finished task 4.0 in stage 10.0 (TID 54). 2623 bytes result sent to driver
+26/11/30 08:52:13 INFO Executor: Finished task 5.0 in stage 10.0 (TID 55). 2623 bytes result sent to driver
+26/11/30 08:52:13 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 56
+26/11/30 08:52:13 INFO Executor: Running task 6.0 in stage 10.0 (TID 56)
+26/11/30 08:52:13 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 57
+26/11/30 08:52:13 INFO Executor: Running task 7.0 in stage 10.0 (TID 57)
+26/11/30 08:52:13 INFO BlockManager: Found block rdd_26_6 locally
+26/11/30 08:52:13 INFO BlockManager: Found block rdd_26_7 locally
+26/11/30 08:52:13 INFO Executor: Finished task 6.0 in stage 10.0 (TID 56). 2623 bytes result sent to driver
+26/11/30 08:52:13 INFO Executor: Finished task 7.0 in stage 10.0 (TID 57). 2623 bytes result sent to driver
+26/11/30 08:52:13 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 58
+26/11/30 08:52:13 INFO Executor: Running task 8.0 in stage 10.0 (TID 58)
+26/11/30 08:52:13 INFO BlockManager: Found block rdd_26_8 locally
+26/11/30 08:52:13 INFO Executor: Finished task 8.0 in stage 10.0 (TID 58). 2623 bytes result sent to driver
+26/11/30 08:52:13 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 59
+26/11/30 08:52:13 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 60
+26/11/30 08:52:13 INFO Executor: Running task 0.0 in stage 11.0 (TID 59)
+26/11/30 08:52:13 INFO Executor: Running task 1.0 in stage 11.0 (TID 60)
+26/11/30 08:52:13 INFO MapOutputTrackerWorker: Updating epoch to 5 and clearing cache
+26/11/30 08:52:13 INFO TorrentBroadcast: Started reading broadcast variable 23 with 1 pieces (estimated total size 4.0 MiB)
+26/11/30 08:52:13 INFO MemoryStore: Block broadcast_23_piece0 stored as bytes in memory (estimated size 37.2 KiB, free 2.6 GiB)
+26/11/30 08:52:13 INFO TorrentBroadcast: Reading broadcast variable 23 took 3 ms
+26/11/30 08:52:13 INFO MemoryStore: Block broadcast_23 stored as values in memory (estimated size 90.6 KiB, free 2.6 GiB)
+26/11/30 08:52:13 INFO MapOutputTrackerWorker: Don't have map outputs for shuffle 4, fetching them
+26/11/30 08:52:13 INFO MapOutputTrackerWorker: Don't have map outputs for shuffle 4, fetching them
+26/11/30 08:52:13 INFO MapOutputTrackerWorker: Doing the fetch; tracker endpoint = NettyRpcEndpointRef(spark://MapOutputTracker@192.168.64.2:37009)
+26/11/30 08:52:13 INFO MapOutputTrackerWorker: Got the map output locations
+26/11/30 08:52:13 INFO ShuffleBlockFetcherIterator: Getting 3 (2.8 KiB) non-empty blocks including 3 (2.8 KiB) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/11/30 08:52:13 INFO ShuffleBlockFetcherIterator: Getting 3 (2.8 KiB) non-empty blocks including 3 (2.8 KiB) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/11/30 08:52:13 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/11/30 08:52:13 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/11/30 08:52:13 INFO Executor: Finished task 1.0 in stage 11.0 (TID 60). 4090 bytes result sent to driver
+26/11/30 08:52:13 INFO Executor: Finished task 0.0 in stage 11.0 (TID 59). 4090 bytes result sent to driver
+26/11/30 08:52:13 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 61
+26/11/30 08:52:13 INFO Executor: Running task 2.0 in stage 11.0 (TID 61)
+26/11/30 08:52:13 INFO ShuffleBlockFetcherIterator: Getting 3 (2.8 KiB) non-empty blocks including 3 (2.8 KiB) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/11/30 08:52:13 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/11/30 08:52:13 INFO Executor: Finished task 2.0 in stage 11.0 (TID 61). 4090 bytes result sent to driver
+26/11/30 08:52:13 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 62
+26/11/30 08:52:13 INFO Executor: Running task 0.0 in stage 12.0 (TID 62)
+26/11/30 08:52:13 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 63
+26/11/30 08:52:13 INFO Executor: Running task 1.0 in stage 12.0 (TID 63)
+26/11/30 08:52:13 INFO TorrentBroadcast: Started reading broadcast variable 25 with 1 pieces (estimated total size 4.0 MiB)
+26/11/30 08:52:13 INFO MemoryStore: Block broadcast_25_piece0 stored as bytes in memory (estimated size 36.6 KiB, free 2.6 GiB)
+26/11/30 08:52:13 INFO TorrentBroadcast: Reading broadcast variable 25 took 4 ms
+26/11/30 08:52:13 INFO MemoryStore: Block broadcast_25 stored as values in memory (estimated size 89.4 KiB, free 2.6 GiB)
+26/11/30 08:52:13 INFO BlockManager: Found block rdd_26_1 locally
+26/11/30 08:52:13 INFO TorrentBroadcast: Started reading broadcast variable 24 with 1 pieces (estimated total size 4.0 MiB)
+26/11/30 08:52:13 INFO BlockManager: Found block rdd_26_0 locally
+26/11/30 08:52:13 INFO MemoryStore: Block broadcast_24_piece0 stored as bytes in memory (estimated size 162.0 B, free 2.6 GiB)
+26/11/30 08:52:13 INFO TorrentBroadcast: Reading broadcast variable 24 took 8 ms
+26/11/30 08:52:13 INFO MemoryStore: Block broadcast_24 stored as values in memory (estimated size 80.0 B, free 2.6 GiB)
+26/11/30 08:52:13 INFO Executor: Finished task 0.0 in stage 12.0 (TID 62). 2623 bytes result sent to driver
+26/11/30 08:52:13 INFO Executor: Finished task 1.0 in stage 12.0 (TID 63). 2623 bytes result sent to driver
+26/11/30 08:52:13 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 64
+26/11/30 08:52:13 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 65
+26/11/30 08:52:13 INFO Executor: Running task 2.0 in stage 12.0 (TID 64)
+26/11/30 08:52:13 INFO Executor: Running task 3.0 in stage 12.0 (TID 65)
+26/11/30 08:52:13 INFO BlockManager: Found block rdd_26_2 locally
+26/11/30 08:52:13 INFO BlockManager: Found block rdd_26_3 locally
+26/11/30 08:52:14 INFO Executor: Finished task 2.0 in stage 12.0 (TID 64). 2623 bytes result sent to driver
+26/11/30 08:52:14 INFO Executor: Finished task 3.0 in stage 12.0 (TID 65). 2623 bytes result sent to driver
+26/11/30 08:52:14 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 66
+26/11/30 08:52:14 INFO Executor: Running task 4.0 in stage 12.0 (TID 66)
+26/11/30 08:52:14 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 67
+26/11/30 08:52:14 INFO Executor: Running task 5.0 in stage 12.0 (TID 67)
+26/11/30 08:52:14 INFO BlockManager: Found block rdd_26_5 locally
+26/11/30 08:52:14 INFO BlockManager: Found block rdd_26_4 locally
+26/11/30 08:52:14 INFO Executor: Finished task 4.0 in stage 12.0 (TID 66). 2623 bytes result sent to driver
+26/11/30 08:52:14 INFO Executor: Finished task 5.0 in stage 12.0 (TID 67). 2623 bytes result sent to driver
+26/11/30 08:52:14 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 68
+26/11/30 08:52:14 INFO Executor: Running task 6.0 in stage 12.0 (TID 68)
+26/11/30 08:52:14 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 69
+26/11/30 08:52:14 INFO Executor: Running task 7.0 in stage 12.0 (TID 69)
+26/11/30 08:52:14 INFO BlockManager: Found block rdd_26_6 locally
+26/11/30 08:52:14 INFO BlockManager: Found block rdd_26_7 locally
+26/11/30 08:52:14 INFO Executor: Finished task 7.0 in stage 12.0 (TID 69). 2623 bytes result sent to driver
+26/11/30 08:52:14 INFO Executor: Finished task 6.0 in stage 12.0 (TID 68). 2623 bytes result sent to driver
+26/11/30 08:52:14 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 70
+26/11/30 08:52:14 INFO Executor: Running task 8.0 in stage 12.0 (TID 70)
+26/11/30 08:52:14 INFO BlockManager: Found block rdd_26_8 locally
+26/11/30 08:52:14 INFO Executor: Finished task 8.0 in stage 12.0 (TID 70). 2623 bytes result sent to driver
+26/11/30 08:52:14 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 71
+26/11/30 08:52:14 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 72
+26/11/30 08:52:14 INFO Executor: Running task 0.0 in stage 13.0 (TID 71)
+26/11/30 08:52:14 INFO Executor: Running task 1.0 in stage 13.0 (TID 72)
+26/11/30 08:52:14 INFO MapOutputTrackerWorker: Updating epoch to 6 and clearing cache
+26/11/30 08:52:14 INFO TorrentBroadcast: Started reading broadcast variable 26 with 1 pieces (estimated total size 4.0 MiB)
+26/11/30 08:52:14 INFO MemoryStore: Block broadcast_26_piece0 stored as bytes in memory (estimated size 37.2 KiB, free 2.6 GiB)
+26/11/30 08:52:14 INFO TorrentBroadcast: Reading broadcast variable 26 took 3 ms
+26/11/30 08:52:14 INFO MemoryStore: Block broadcast_26 stored as values in memory (estimated size 90.6 KiB, free 2.6 GiB)
+26/11/30 08:52:14 INFO MapOutputTrackerWorker: Don't have map outputs for shuffle 5, fetching them
+26/11/30 08:52:14 INFO MapOutputTrackerWorker: Don't have map outputs for shuffle 5, fetching them
+26/11/30 08:52:14 INFO MapOutputTrackerWorker: Doing the fetch; tracker endpoint = NettyRpcEndpointRef(spark://MapOutputTracker@192.168.64.2:37009)
+26/11/30 08:52:14 INFO MapOutputTrackerWorker: Got the map output locations
+26/11/30 08:52:14 INFO ShuffleBlockFetcherIterator: Getting 3 (2.8 KiB) non-empty blocks including 3 (2.8 KiB) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/11/30 08:52:14 INFO ShuffleBlockFetcherIterator: Getting 3 (2.8 KiB) non-empty blocks including 3 (2.8 KiB) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/11/30 08:52:14 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/11/30 08:52:14 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/11/30 08:52:14 INFO Executor: Finished task 0.0 in stage 13.0 (TID 71). 4090 bytes result sent to driver
+26/11/30 08:52:14 INFO Executor: Finished task 1.0 in stage 13.0 (TID 72). 4090 bytes result sent to driver
+26/11/30 08:52:14 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 73
+26/11/30 08:52:14 INFO Executor: Running task 2.0 in stage 13.0 (TID 73)
+26/11/30 08:52:14 INFO ShuffleBlockFetcherIterator: Getting 3 (2.8 KiB) non-empty blocks including 3 (2.8 KiB) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/11/30 08:52:14 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/11/30 08:52:14 INFO Executor: Finished task 2.0 in stage 13.0 (TID 73). 4090 bytes result sent to driver
+26/11/30 08:52:14 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 74
+26/11/30 08:52:14 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 75
+26/11/30 08:52:14 INFO Executor: Running task 1.0 in stage 14.0 (TID 75)
+26/11/30 08:52:14 INFO Executor: Running task 0.0 in stage 14.0 (TID 74)
+26/11/30 08:52:14 INFO TorrentBroadcast: Started reading broadcast variable 28 with 1 pieces (estimated total size 4.0 MiB)
+26/11/30 08:52:14 INFO MemoryStore: Block broadcast_28_piece0 stored as bytes in memory (estimated size 36.6 KiB, free 2.6 GiB)
+26/11/30 08:52:14 INFO TorrentBroadcast: Reading broadcast variable 28 took 3 ms
+26/11/30 08:52:14 INFO MemoryStore: Block broadcast_28 stored as values in memory (estimated size 89.4 KiB, free 2.6 GiB)
+26/11/30 08:52:14 INFO BlockManager: Found block rdd_26_0 locally
+26/11/30 08:52:14 INFO BlockManager: Found block rdd_26_1 locally
+26/11/30 08:52:14 INFO TorrentBroadcast: Started reading broadcast variable 27 with 1 pieces (estimated total size 4.0 MiB)
+26/11/30 08:52:14 INFO MemoryStore: Block broadcast_27_piece0 stored as bytes in memory (estimated size 162.0 B, free 2.6 GiB)
+26/11/30 08:52:14 INFO TorrentBroadcast: Reading broadcast variable 27 took 2 ms
+26/11/30 08:52:14 INFO MemoryStore: Block broadcast_27 stored as values in memory (estimated size 80.0 B, free 2.6 GiB)
+26/11/30 08:52:14 INFO Executor: Finished task 0.0 in stage 14.0 (TID 74). 2623 bytes result sent to driver
+26/11/30 08:52:14 INFO Executor: Finished task 1.0 in stage 14.0 (TID 75). 2623 bytes result sent to driver
+26/11/30 08:52:14 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 76
+26/11/30 08:52:14 INFO Executor: Running task 2.0 in stage 14.0 (TID 76)
+26/11/30 08:52:14 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 77
+26/11/30 08:52:14 INFO Executor: Running task 3.0 in stage 14.0 (TID 77)
+26/11/30 08:52:14 INFO BlockManager: Found block rdd_26_2 locally
+26/11/30 08:52:14 INFO BlockManager: Found block rdd_26_3 locally
+26/11/30 08:52:14 INFO Executor: Finished task 2.0 in stage 14.0 (TID 76). 2623 bytes result sent to driver
+26/11/30 08:52:14 INFO Executor: Finished task 3.0 in stage 14.0 (TID 77). 2623 bytes result sent to driver
+26/11/30 08:52:14 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 78
+26/11/30 08:52:14 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 79
+26/11/30 08:52:14 INFO Executor: Running task 4.0 in stage 14.0 (TID 78)
+26/11/30 08:52:14 INFO Executor: Running task 5.0 in stage 14.0 (TID 79)
+26/11/30 08:52:14 INFO BlockManager: Found block rdd_26_4 locally
+26/11/30 08:52:14 INFO BlockManager: Found block rdd_26_5 locally
+26/11/30 08:52:14 INFO Executor: Finished task 4.0 in stage 14.0 (TID 78). 2623 bytes result sent to driver
+26/11/30 08:52:14 INFO Executor: Finished task 5.0 in stage 14.0 (TID 79). 2623 bytes result sent to driver
+26/11/30 08:52:14 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 80
+26/11/30 08:52:14 INFO Executor: Running task 6.0 in stage 14.0 (TID 80)
+26/11/30 08:52:14 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 81
+26/11/30 08:52:14 INFO Executor: Running task 7.0 in stage 14.0 (TID 81)
+26/11/30 08:52:14 INFO BlockManager: Found block rdd_26_6 locally
+26/11/30 08:52:14 INFO BlockManager: Found block rdd_26_7 locally
+26/11/30 08:52:14 INFO Executor: Finished task 6.0 in stage 14.0 (TID 80). 2623 bytes result sent to driver
+26/11/30 08:52:14 INFO Executor: Finished task 7.0 in stage 14.0 (TID 81). 2623 bytes result sent to driver
+26/11/30 08:52:14 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 82
+26/11/30 08:52:14 INFO Executor: Running task 8.0 in stage 14.0 (TID 82)
+26/11/30 08:52:14 INFO BlockManager: Found block rdd_26_8 locally
+26/11/30 08:52:15 INFO Executor: Finished task 8.0 in stage 14.0 (TID 82). 2623 bytes result sent to driver
+26/11/30 08:52:15 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 83
+26/11/30 08:52:15 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 84
+26/11/30 08:52:15 INFO Executor: Running task 0.0 in stage 15.0 (TID 83)
+26/11/30 08:52:15 INFO Executor: Running task 1.0 in stage 15.0 (TID 84)
+26/11/30 08:52:15 INFO MapOutputTrackerWorker: Updating epoch to 7 and clearing cache
+26/11/30 08:52:15 INFO TorrentBroadcast: Started reading broadcast variable 29 with 1 pieces (estimated total size 4.0 MiB)
+26/11/30 08:52:15 INFO MemoryStore: Block broadcast_29_piece0 stored as bytes in memory (estimated size 37.2 KiB, free 2.6 GiB)
+26/11/30 08:52:15 INFO TorrentBroadcast: Reading broadcast variable 29 took 3 ms
+26/11/30 08:52:15 INFO MemoryStore: Block broadcast_29 stored as values in memory (estimated size 90.6 KiB, free 2.6 GiB)
+26/11/30 08:52:15 INFO MapOutputTrackerWorker: Don't have map outputs for shuffle 6, fetching them
+26/11/30 08:52:15 INFO MapOutputTrackerWorker: Don't have map outputs for shuffle 6, fetching them
+26/11/30 08:52:15 INFO MapOutputTrackerWorker: Doing the fetch; tracker endpoint = NettyRpcEndpointRef(spark://MapOutputTracker@192.168.64.2:37009)
+26/11/30 08:52:15 INFO MapOutputTrackerWorker: Got the map output locations
+26/11/30 08:52:15 INFO ShuffleBlockFetcherIterator: Getting 3 (2.8 KiB) non-empty blocks including 3 (2.8 KiB) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/11/30 08:52:15 INFO ShuffleBlockFetcherIterator: Getting 3 (2.8 KiB) non-empty blocks including 3 (2.8 KiB) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/11/30 08:52:15 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/11/30 08:52:15 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/11/30 08:52:15 INFO Executor: Finished task 0.0 in stage 15.0 (TID 83). 4090 bytes result sent to driver
+26/11/30 08:52:15 INFO Executor: Finished task 1.0 in stage 15.0 (TID 84). 4090 bytes result sent to driver
+26/11/30 08:52:15 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 85
+26/11/30 08:52:15 INFO Executor: Running task 2.0 in stage 15.0 (TID 85)
+26/11/30 08:52:15 INFO ShuffleBlockFetcherIterator: Getting 3 (2.8 KiB) non-empty blocks including 3 (2.8 KiB) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/11/30 08:52:15 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/11/30 08:52:15 INFO Executor: Finished task 2.0 in stage 15.0 (TID 85). 4090 bytes result sent to driver
+26/11/30 08:52:15 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 86
+26/11/30 08:52:15 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 87
+26/11/30 08:52:15 INFO Executor: Running task 0.0 in stage 16.0 (TID 86)
+26/11/30 08:52:15 INFO Executor: Running task 1.0 in stage 16.0 (TID 87)
+26/11/30 08:52:15 INFO TorrentBroadcast: Started reading broadcast variable 31 with 1 pieces (estimated total size 4.0 MiB)
+26/11/30 08:52:15 INFO MemoryStore: Block broadcast_31_piece0 stored as bytes in memory (estimated size 36.6 KiB, free 2.6 GiB)
+26/11/30 08:52:15 INFO TorrentBroadcast: Reading broadcast variable 31 took 2 ms
+26/11/30 08:52:15 INFO MemoryStore: Block broadcast_31 stored as values in memory (estimated size 89.4 KiB, free 2.6 GiB)
+26/11/30 08:52:15 INFO BlockManager: Found block rdd_26_0 locally
+26/11/30 08:52:15 INFO BlockManager: Found block rdd_26_1 locally
+26/11/30 08:52:15 INFO TorrentBroadcast: Started reading broadcast variable 30 with 1 pieces (estimated total size 4.0 MiB)
+26/11/30 08:52:15 INFO MemoryStore: Block broadcast_30_piece0 stored as bytes in memory (estimated size 162.0 B, free 2.6 GiB)
+26/11/30 08:52:15 INFO TorrentBroadcast: Reading broadcast variable 30 took 2 ms
+26/11/30 08:52:15 INFO MemoryStore: Block broadcast_30 stored as values in memory (estimated size 80.0 B, free 2.6 GiB)
+26/11/30 08:52:15 INFO Executor: Finished task 0.0 in stage 16.0 (TID 86). 2623 bytes result sent to driver
+26/11/30 08:52:15 INFO Executor: Finished task 1.0 in stage 16.0 (TID 87). 2623 bytes result sent to driver
+26/11/30 08:52:15 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 88
+26/11/30 08:52:15 INFO Executor: Running task 2.0 in stage 16.0 (TID 88)
+26/11/30 08:52:15 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 89
+26/11/30 08:52:15 INFO Executor: Running task 3.0 in stage 16.0 (TID 89)
+26/11/30 08:52:15 INFO BlockManager: Found block rdd_26_2 locally
+26/11/30 08:52:15 INFO BlockManager: Found block rdd_26_3 locally
+26/11/30 08:52:15 INFO Executor: Finished task 3.0 in stage 16.0 (TID 89). 2623 bytes result sent to driver
+26/11/30 08:52:15 INFO Executor: Finished task 2.0 in stage 16.0 (TID 88). 2623 bytes result sent to driver
+26/11/30 08:52:15 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 90
+26/11/30 08:52:15 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 91
+26/11/30 08:52:15 INFO Executor: Running task 4.0 in stage 16.0 (TID 90)
+26/11/30 08:52:15 INFO Executor: Running task 5.0 in stage 16.0 (TID 91)
+26/11/30 08:52:15 INFO BlockManager: Found block rdd_26_5 locally
+26/11/30 08:52:15 INFO BlockManager: Found block rdd_26_4 locally
+26/11/30 08:52:15 INFO Executor: Finished task 4.0 in stage 16.0 (TID 90). 2623 bytes result sent to driver
+26/11/30 08:52:15 INFO Executor: Finished task 5.0 in stage 16.0 (TID 91). 2623 bytes result sent to driver
+26/11/30 08:52:15 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 92
+26/11/30 08:52:15 INFO Executor: Running task 6.0 in stage 16.0 (TID 92)
+26/11/30 08:52:15 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 93
+26/11/30 08:52:15 INFO Executor: Running task 7.0 in stage 16.0 (TID 93)
+26/11/30 08:52:15 INFO BlockManager: Found block rdd_26_7 locally
+26/11/30 08:52:15 INFO BlockManager: Found block rdd_26_6 locally
+26/11/30 08:52:15 INFO Executor: Finished task 7.0 in stage 16.0 (TID 93). 2623 bytes result sent to driver
+26/11/30 08:52:15 INFO Executor: Finished task 6.0 in stage 16.0 (TID 92). 2623 bytes result sent to driver
+26/11/30 08:52:15 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 94
+26/11/30 08:52:15 INFO Executor: Running task 8.0 in stage 16.0 (TID 94)
+26/11/30 08:52:15 INFO BlockManager: Found block rdd_26_8 locally
+26/11/30 08:52:15 INFO Executor: Finished task 8.0 in stage 16.0 (TID 94). 2623 bytes result sent to driver
+26/11/30 08:52:15 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 95
+26/11/30 08:52:15 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 96
+26/11/30 08:52:15 INFO Executor: Running task 0.0 in stage 17.0 (TID 95)
+26/11/30 08:52:15 INFO Executor: Running task 1.0 in stage 17.0 (TID 96)
+26/11/30 08:52:15 INFO MapOutputTrackerWorker: Updating epoch to 8 and clearing cache
+26/11/30 08:52:15 INFO TorrentBroadcast: Started reading broadcast variable 32 with 1 pieces (estimated total size 4.0 MiB)
+26/11/30 08:52:15 INFO MemoryStore: Block broadcast_32_piece0 stored as bytes in memory (estimated size 37.2 KiB, free 2.6 GiB)
+26/11/30 08:52:15 INFO TorrentBroadcast: Reading broadcast variable 32 took 3 ms
+26/11/30 08:52:15 INFO MemoryStore: Block broadcast_32 stored as values in memory (estimated size 90.6 KiB, free 2.6 GiB)
+26/11/30 08:52:15 INFO MapOutputTrackerWorker: Don't have map outputs for shuffle 7, fetching them
+26/11/30 08:52:15 INFO MapOutputTrackerWorker: Don't have map outputs for shuffle 7, fetching them
+26/11/30 08:52:15 INFO MapOutputTrackerWorker: Doing the fetch; tracker endpoint = NettyRpcEndpointRef(spark://MapOutputTracker@192.168.64.2:37009)
+26/11/30 08:52:15 INFO MapOutputTrackerWorker: Got the map output locations
+26/11/30 08:52:15 INFO ShuffleBlockFetcherIterator: Getting 3 (2.8 KiB) non-empty blocks including 3 (2.8 KiB) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/11/30 08:52:15 INFO ShuffleBlockFetcherIterator: Getting 3 (2.8 KiB) non-empty blocks including 3 (2.8 KiB) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/11/30 08:52:15 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/11/30 08:52:15 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/11/30 08:52:15 INFO Executor: Finished task 1.0 in stage 17.0 (TID 96). 4090 bytes result sent to driver
+26/11/30 08:52:15 INFO Executor: Finished task 0.0 in stage 17.0 (TID 95). 4090 bytes result sent to driver
+26/11/30 08:52:15 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 97
+26/11/30 08:52:15 INFO Executor: Running task 2.0 in stage 17.0 (TID 97)
+26/11/30 08:52:15 INFO ShuffleBlockFetcherIterator: Getting 3 (2.8 KiB) non-empty blocks including 3 (2.8 KiB) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/11/30 08:52:15 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/11/30 08:52:15 INFO Executor: Finished task 2.0 in stage 17.0 (TID 97). 4090 bytes result sent to driver
+26/11/30 08:52:15 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 98
+26/11/30 08:52:15 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 99
+26/11/30 08:52:15 INFO Executor: Running task 0.0 in stage 18.0 (TID 98)
+26/11/30 08:52:15 INFO Executor: Running task 1.0 in stage 18.0 (TID 99)
+26/11/30 08:52:15 INFO TorrentBroadcast: Started reading broadcast variable 34 with 1 pieces (estimated total size 4.0 MiB)
+26/11/30 08:52:15 INFO MemoryStore: Block broadcast_34_piece0 stored as bytes in memory (estimated size 36.6 KiB, free 2.6 GiB)
+26/11/30 08:52:15 INFO TorrentBroadcast: Reading broadcast variable 34 took 2 ms
+26/11/30 08:52:15 INFO MemoryStore: Block broadcast_34 stored as values in memory (estimated size 89.4 KiB, free 2.6 GiB)
+26/11/30 08:52:15 INFO BlockManager: Found block rdd_26_0 locally
+26/11/30 08:52:15 INFO BlockManager: Found block rdd_26_1 locally
+26/11/30 08:52:15 INFO TorrentBroadcast: Started reading broadcast variable 33 with 1 pieces (estimated total size 4.0 MiB)
+26/11/30 08:52:15 INFO MemoryStore: Block broadcast_33_piece0 stored as bytes in memory (estimated size 162.0 B, free 2.6 GiB)
+26/11/30 08:52:15 INFO TorrentBroadcast: Reading broadcast variable 33 took 2 ms
+26/11/30 08:52:15 INFO MemoryStore: Block broadcast_33 stored as values in memory (estimated size 80.0 B, free 2.6 GiB)
+26/11/30 08:52:15 INFO Executor: Finished task 1.0 in stage 18.0 (TID 99). 2623 bytes result sent to driver
+26/11/30 08:52:15 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 100
+26/11/30 08:52:15 INFO Executor: Finished task 0.0 in stage 18.0 (TID 98). 2623 bytes result sent to driver
+26/11/30 08:52:15 INFO Executor: Running task 2.0 in stage 18.0 (TID 100)
+26/11/30 08:52:15 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 101
+26/11/30 08:52:15 INFO Executor: Running task 3.0 in stage 18.0 (TID 101)
+26/11/30 08:52:15 INFO BlockManager: Found block rdd_26_2 locally
+26/11/30 08:52:15 INFO BlockManager: Found block rdd_26_3 locally
+26/11/30 08:52:15 INFO Executor: Finished task 2.0 in stage 18.0 (TID 100). 2623 bytes result sent to driver
+26/11/30 08:52:15 INFO Executor: Finished task 3.0 in stage 18.0 (TID 101). 2623 bytes result sent to driver
+26/11/30 08:52:15 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 102
+26/11/30 08:52:15 INFO Executor: Running task 4.0 in stage 18.0 (TID 102)
+26/11/30 08:52:15 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 103
+26/11/30 08:52:15 INFO Executor: Running task 5.0 in stage 18.0 (TID 103)
+26/11/30 08:52:15 INFO BlockManager: Found block rdd_26_4 locally
+26/11/30 08:52:15 INFO BlockManager: Found block rdd_26_5 locally
+26/11/30 08:52:16 INFO Executor: Finished task 4.0 in stage 18.0 (TID 102). 2623 bytes result sent to driver
+26/11/30 08:52:16 INFO Executor: Finished task 5.0 in stage 18.0 (TID 103). 2623 bytes result sent to driver
+26/11/30 08:52:16 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 104
+26/11/30 08:52:16 INFO Executor: Running task 6.0 in stage 18.0 (TID 104)
+26/11/30 08:52:16 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 105
+26/11/30 08:52:16 INFO Executor: Running task 7.0 in stage 18.0 (TID 105)
+26/11/30 08:52:16 INFO BlockManager: Found block rdd_26_7 locally
+26/11/30 08:52:16 INFO BlockManager: Found block rdd_26_6 locally
+26/11/30 08:52:16 INFO Executor: Finished task 7.0 in stage 18.0 (TID 105). 2623 bytes result sent to driver
+26/11/30 08:52:16 INFO Executor: Finished task 6.0 in stage 18.0 (TID 104). 2623 bytes result sent to driver
+26/11/30 08:52:16 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 106
+26/11/30 08:52:16 INFO Executor: Running task 8.0 in stage 18.0 (TID 106)
+26/11/30 08:52:16 INFO BlockManager: Found block rdd_26_8 locally
+26/11/30 08:52:16 INFO Executor: Finished task 8.0 in stage 18.0 (TID 106). 2623 bytes result sent to driver
+26/11/30 08:52:16 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 107
+26/11/30 08:52:16 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 108
+26/11/30 08:52:16 INFO Executor: Running task 0.0 in stage 19.0 (TID 107)
+26/11/30 08:52:16 INFO Executor: Running task 1.0 in stage 19.0 (TID 108)
+26/11/30 08:52:16 INFO MapOutputTrackerWorker: Updating epoch to 9 and clearing cache
+26/11/30 08:52:16 INFO TorrentBroadcast: Started reading broadcast variable 35 with 1 pieces (estimated total size 4.0 MiB)
+26/11/30 08:52:16 INFO MemoryStore: Block broadcast_35_piece0 stored as bytes in memory (estimated size 37.2 KiB, free 2.6 GiB)
+26/11/30 08:52:16 INFO TorrentBroadcast: Reading broadcast variable 35 took 3 ms
+26/11/30 08:52:16 INFO MemoryStore: Block broadcast_35 stored as values in memory (estimated size 90.6 KiB, free 2.6 GiB)
+26/11/30 08:52:16 INFO MapOutputTrackerWorker: Don't have map outputs for shuffle 8, fetching them
+26/11/30 08:52:16 INFO MapOutputTrackerWorker: Don't have map outputs for shuffle 8, fetching them
+26/11/30 08:52:16 INFO MapOutputTrackerWorker: Doing the fetch; tracker endpoint = NettyRpcEndpointRef(spark://MapOutputTracker@192.168.64.2:37009)
+26/11/30 08:52:16 INFO MapOutputTrackerWorker: Got the map output locations
+26/11/30 08:52:16 INFO ShuffleBlockFetcherIterator: Getting 3 (2.8 KiB) non-empty blocks including 3 (2.8 KiB) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/11/30 08:52:16 INFO ShuffleBlockFetcherIterator: Getting 3 (2.8 KiB) non-empty blocks including 3 (2.8 KiB) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/11/30 08:52:16 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/11/30 08:52:16 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/11/30 08:52:16 INFO Executor: Finished task 0.0 in stage 19.0 (TID 107). 4090 bytes result sent to driver
+26/11/30 08:52:16 INFO Executor: Finished task 1.0 in stage 19.0 (TID 108). 4090 bytes result sent to driver
+26/11/30 08:52:16 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 109
+26/11/30 08:52:16 INFO Executor: Running task 2.0 in stage 19.0 (TID 109)
+26/11/30 08:52:16 INFO ShuffleBlockFetcherIterator: Getting 3 (2.8 KiB) non-empty blocks including 3 (2.8 KiB) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/11/30 08:52:16 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/11/30 08:52:16 INFO Executor: Finished task 2.0 in stage 19.0 (TID 109). 4090 bytes result sent to driver
+26/11/30 08:52:16 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 110
+26/11/30 08:52:16 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 111
+26/11/30 08:52:16 INFO Executor: Running task 0.0 in stage 20.0 (TID 110)
+26/11/30 08:52:16 INFO Executor: Running task 1.0 in stage 20.0 (TID 111)
+26/11/30 08:52:16 INFO TorrentBroadcast: Started reading broadcast variable 37 with 1 pieces (estimated total size 4.0 MiB)
+26/11/30 08:52:16 INFO MemoryStore: Block broadcast_37_piece0 stored as bytes in memory (estimated size 36.6 KiB, free 2.6 GiB)
+26/11/30 08:52:16 INFO TorrentBroadcast: Reading broadcast variable 37 took 2 ms
+26/11/30 08:52:16 INFO MemoryStore: Block broadcast_37 stored as values in memory (estimated size 89.4 KiB, free 2.6 GiB)
+26/11/30 08:52:16 INFO BlockManager: Found block rdd_26_1 locally
+26/11/30 08:52:16 INFO BlockManager: Found block rdd_26_0 locally
+26/11/30 08:52:16 INFO TorrentBroadcast: Started reading broadcast variable 36 with 1 pieces (estimated total size 4.0 MiB)
+26/11/30 08:52:16 INFO MemoryStore: Block broadcast_36_piece0 stored as bytes in memory (estimated size 162.0 B, free 2.6 GiB)
+26/11/30 08:52:16 INFO TorrentBroadcast: Reading broadcast variable 36 took 5 ms
+26/11/30 08:52:16 INFO MemoryStore: Block broadcast_36 stored as values in memory (estimated size 80.0 B, free 2.6 GiB)
+26/11/30 08:52:16 INFO Executor: Finished task 1.0 in stage 20.0 (TID 111). 2623 bytes result sent to driver
+26/11/30 08:52:16 INFO Executor: Finished task 0.0 in stage 20.0 (TID 110). 2623 bytes result sent to driver
+26/11/30 08:52:16 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 112
+26/11/30 08:52:16 INFO Executor: Running task 2.0 in stage 20.0 (TID 112)
+26/11/30 08:52:16 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 113
+26/11/30 08:52:16 INFO Executor: Running task 3.0 in stage 20.0 (TID 113)
+26/11/30 08:52:16 INFO BlockManager: Found block rdd_26_2 locally
+26/11/30 08:52:16 INFO BlockManager: Found block rdd_26_3 locally
+26/11/30 08:52:16 INFO Executor: Finished task 2.0 in stage 20.0 (TID 112). 2623 bytes result sent to driver
+26/11/30 08:52:16 INFO Executor: Finished task 3.0 in stage 20.0 (TID 113). 2623 bytes result sent to driver
+26/11/30 08:52:16 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 114
+26/11/30 08:52:16 INFO Executor: Running task 4.0 in stage 20.0 (TID 114)
+26/11/30 08:52:16 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 115
+26/11/30 08:52:16 INFO Executor: Running task 5.0 in stage 20.0 (TID 115)
+26/11/30 08:52:16 INFO BlockManager: Found block rdd_26_4 locally
+26/11/30 08:52:16 INFO BlockManager: Found block rdd_26_5 locally
+26/11/30 08:52:16 INFO Executor: Finished task 5.0 in stage 20.0 (TID 115). 2623 bytes result sent to driver
+26/11/30 08:52:16 INFO Executor: Finished task 4.0 in stage 20.0 (TID 114). 2623 bytes result sent to driver
+26/11/30 08:52:16 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 116
+26/11/30 08:52:16 INFO Executor: Running task 6.0 in stage 20.0 (TID 116)
+26/11/30 08:52:16 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 117
+26/11/30 08:52:16 INFO Executor: Running task 7.0 in stage 20.0 (TID 117)
+26/11/30 08:52:16 INFO BlockManager: Found block rdd_26_6 locally
+26/11/30 08:52:16 INFO BlockManager: Found block rdd_26_7 locally
+26/11/30 08:52:16 INFO Executor: Finished task 6.0 in stage 20.0 (TID 116). 2623 bytes result sent to driver
+26/11/30 08:52:16 INFO Executor: Finished task 7.0 in stage 20.0 (TID 117). 2623 bytes result sent to driver
+26/11/30 08:52:16 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 118
+26/11/30 08:52:16 INFO Executor: Running task 8.0 in stage 20.0 (TID 118)
+26/11/30 08:52:16 INFO BlockManager: Found block rdd_26_8 locally
+26/11/30 08:52:16 INFO Executor: Finished task 8.0 in stage 20.0 (TID 118). 2623 bytes result sent to driver
+26/11/30 08:52:16 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 119
+26/11/30 08:52:16 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 120
+26/11/30 08:52:16 INFO Executor: Running task 0.0 in stage 21.0 (TID 119)
+26/11/30 08:52:16 INFO Executor: Running task 1.0 in stage 21.0 (TID 120)
+26/11/30 08:52:16 INFO MapOutputTrackerWorker: Updating epoch to 10 and clearing cache
+26/11/30 08:52:16 INFO TorrentBroadcast: Started reading broadcast variable 38 with 1 pieces (estimated total size 4.0 MiB)
+26/11/30 08:52:16 INFO MemoryStore: Block broadcast_38_piece0 stored as bytes in memory (estimated size 37.2 KiB, free 2.6 GiB)
+26/11/30 08:52:16 INFO TorrentBroadcast: Reading broadcast variable 38 took 2 ms
+26/11/30 08:52:16 INFO MemoryStore: Block broadcast_38 stored as values in memory (estimated size 90.6 KiB, free 2.6 GiB)
+26/11/30 08:52:16 INFO MapOutputTrackerWorker: Don't have map outputs for shuffle 9, fetching them
+26/11/30 08:52:16 INFO MapOutputTrackerWorker: Don't have map outputs for shuffle 9, fetching them
+26/11/30 08:52:16 INFO MapOutputTrackerWorker: Doing the fetch; tracker endpoint = NettyRpcEndpointRef(spark://MapOutputTracker@192.168.64.2:37009)
+26/11/30 08:52:16 INFO MapOutputTrackerWorker: Got the map output locations
+26/11/30 08:52:16 INFO ShuffleBlockFetcherIterator: Getting 3 (2.8 KiB) non-empty blocks including 3 (2.8 KiB) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/11/30 08:52:16 INFO ShuffleBlockFetcherIterator: Getting 3 (2.8 KiB) non-empty blocks including 3 (2.8 KiB) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/11/30 08:52:16 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/11/30 08:52:16 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/11/30 08:52:16 INFO Executor: Finished task 1.0 in stage 21.0 (TID 120). 4090 bytes result sent to driver
+26/11/30 08:52:16 INFO Executor: Finished task 0.0 in stage 21.0 (TID 119). 4090 bytes result sent to driver
+26/11/30 08:52:16 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 121
+26/11/30 08:52:16 INFO Executor: Running task 2.0 in stage 21.0 (TID 121)
+26/11/30 08:52:16 INFO ShuffleBlockFetcherIterator: Getting 3 (2.8 KiB) non-empty blocks including 3 (2.8 KiB) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/11/30 08:52:16 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/11/30 08:52:16 INFO Executor: Finished task 2.0 in stage 21.0 (TID 121). 4090 bytes result sent to driver
+26/11/30 08:52:16 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 122
+26/11/30 08:52:16 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 123
+26/11/30 08:52:16 INFO Executor: Running task 0.0 in stage 22.0 (TID 122)
+26/11/30 08:52:16 INFO Executor: Running task 1.0 in stage 22.0 (TID 123)
+26/11/30 08:52:16 INFO TorrentBroadcast: Started reading broadcast variable 40 with 1 pieces (estimated total size 4.0 MiB)
+26/11/30 08:52:16 INFO MemoryStore: Block broadcast_40_piece0 stored as bytes in memory (estimated size 36.6 KiB, free 2.6 GiB)
+26/11/30 08:52:16 INFO TorrentBroadcast: Reading broadcast variable 40 took 2 ms
+26/11/30 08:52:16 INFO MemoryStore: Block broadcast_40 stored as values in memory (estimated size 89.4 KiB, free 2.6 GiB)
+26/11/30 08:52:16 INFO BlockManager: Found block rdd_26_1 locally
+26/11/30 08:52:16 INFO BlockManager: Found block rdd_26_0 locally
+26/11/30 08:52:16 INFO TorrentBroadcast: Started reading broadcast variable 39 with 1 pieces (estimated total size 4.0 MiB)
+26/11/30 08:52:16 INFO MemoryStore: Block broadcast_39_piece0 stored as bytes in memory (estimated size 162.0 B, free 2.6 GiB)
+26/11/30 08:52:16 INFO TorrentBroadcast: Reading broadcast variable 39 took 2 ms
+26/11/30 08:52:16 INFO MemoryStore: Block broadcast_39 stored as values in memory (estimated size 80.0 B, free 2.6 GiB)
+26/11/30 08:52:16 INFO Executor: Finished task 0.0 in stage 22.0 (TID 122). 2623 bytes result sent to driver
+26/11/30 08:52:16 INFO Executor: Finished task 1.0 in stage 22.0 (TID 123). 2623 bytes result sent to driver
+26/11/30 08:52:16 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 124
+26/11/30 08:52:16 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 125
+26/11/30 08:52:16 INFO Executor: Running task 3.0 in stage 22.0 (TID 125)
+26/11/30 08:52:16 INFO Executor: Running task 2.0 in stage 22.0 (TID 124)
+26/11/30 08:52:16 INFO BlockManager: Found block rdd_26_3 locally
+26/11/30 08:52:16 INFO BlockManager: Found block rdd_26_2 locally
+26/11/30 08:52:17 INFO Executor: Finished task 3.0 in stage 22.0 (TID 125). 2623 bytes result sent to driver
+26/11/30 08:52:17 INFO Executor: Finished task 2.0 in stage 22.0 (TID 124). 2623 bytes result sent to driver
+26/11/30 08:52:17 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 126
+26/11/30 08:52:17 INFO Executor: Running task 4.0 in stage 22.0 (TID 126)
+26/11/30 08:52:17 INFO BlockManager: Found block rdd_26_4 locally
+26/11/30 08:52:17 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 127
+26/11/30 08:52:17 INFO Executor: Running task 5.0 in stage 22.0 (TID 127)
+26/11/30 08:52:17 INFO BlockManager: Found block rdd_26_5 locally
+26/11/30 08:52:17 INFO Executor: Finished task 4.0 in stage 22.0 (TID 126). 2623 bytes result sent to driver
+26/11/30 08:52:17 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 128
+26/11/30 08:52:17 INFO Executor: Running task 6.0 in stage 22.0 (TID 128)
+26/11/30 08:52:17 INFO BlockManager: Found block rdd_26_6 locally
+26/11/30 08:52:17 INFO Executor: Finished task 5.0 in stage 22.0 (TID 127). 2623 bytes result sent to driver
+26/11/30 08:52:17 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 129
+26/11/30 08:52:17 INFO Executor: Running task 7.0 in stage 22.0 (TID 129)
+26/11/30 08:52:17 INFO BlockManager: Found block rdd_26_7 locally
+26/11/30 08:52:17 INFO Executor: Finished task 6.0 in stage 22.0 (TID 128). 2623 bytes result sent to driver
+26/11/30 08:52:17 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 130
+26/11/30 08:52:17 INFO Executor: Running task 8.0 in stage 22.0 (TID 130)
+26/11/30 08:52:17 INFO Executor: Finished task 7.0 in stage 22.0 (TID 129). 2623 bytes result sent to driver
+26/11/30 08:52:17 INFO BlockManager: Found block rdd_26_8 locally
+26/11/30 08:52:17 INFO Executor: Finished task 8.0 in stage 22.0 (TID 130). 2623 bytes result sent to driver
+26/11/30 08:52:17 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 131
+26/11/30 08:52:17 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 132
+26/11/30 08:52:17 INFO Executor: Running task 0.0 in stage 23.0 (TID 131)
+26/11/30 08:52:17 INFO Executor: Running task 1.0 in stage 23.0 (TID 132)
+26/11/30 08:52:17 INFO MapOutputTrackerWorker: Updating epoch to 11 and clearing cache
+26/11/30 08:52:17 INFO TorrentBroadcast: Started reading broadcast variable 41 with 1 pieces (estimated total size 4.0 MiB)
+26/11/30 08:52:17 INFO MemoryStore: Block broadcast_41_piece0 stored as bytes in memory (estimated size 37.2 KiB, free 2.6 GiB)
+26/11/30 08:52:17 INFO TorrentBroadcast: Reading broadcast variable 41 took 2 ms
+26/11/30 08:52:17 INFO MemoryStore: Block broadcast_41 stored as values in memory (estimated size 90.6 KiB, free 2.6 GiB)
+26/11/30 08:52:17 INFO MapOutputTrackerWorker: Don't have map outputs for shuffle 10, fetching them
+26/11/30 08:52:17 INFO MapOutputTrackerWorker: Doing the fetch; tracker endpoint = NettyRpcEndpointRef(spark://MapOutputTracker@192.168.64.2:37009)
+26/11/30 08:52:17 INFO MapOutputTrackerWorker: Don't have map outputs for shuffle 10, fetching them
+26/11/30 08:52:17 INFO MapOutputTrackerWorker: Got the map output locations
+26/11/30 08:52:17 INFO ShuffleBlockFetcherIterator: Getting 3 (2.8 KiB) non-empty blocks including 3 (2.8 KiB) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/11/30 08:52:17 INFO ShuffleBlockFetcherIterator: Getting 3 (2.8 KiB) non-empty blocks including 3 (2.8 KiB) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/11/30 08:52:17 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/11/30 08:52:17 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/11/30 08:52:17 INFO Executor: Finished task 0.0 in stage 23.0 (TID 131). 4090 bytes result sent to driver
+26/11/30 08:52:17 INFO Executor: Finished task 1.0 in stage 23.0 (TID 132). 4090 bytes result sent to driver
+26/11/30 08:52:17 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 133
+26/11/30 08:52:17 INFO Executor: Running task 2.0 in stage 23.0 (TID 133)
+26/11/30 08:52:17 INFO ShuffleBlockFetcherIterator: Getting 3 (2.8 KiB) non-empty blocks including 3 (2.8 KiB) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/11/30 08:52:17 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/11/30 08:52:17 INFO Executor: Finished task 2.0 in stage 23.0 (TID 133). 4090 bytes result sent to driver
+26/11/30 08:52:17 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 134
+26/11/30 08:52:17 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 135
+26/11/30 08:52:17 INFO Executor: Running task 0.0 in stage 24.0 (TID 134)
+26/11/30 08:52:17 INFO TorrentBroadcast: Started reading broadcast variable 43 with 1 pieces (estimated total size 4.0 MiB)
+26/11/30 08:52:17 INFO Executor: Running task 1.0 in stage 24.0 (TID 135)
+26/11/30 08:52:17 INFO MemoryStore: Block broadcast_43_piece0 stored as bytes in memory (estimated size 36.6 KiB, free 2.6 GiB)
+26/11/30 08:52:17 INFO TorrentBroadcast: Reading broadcast variable 43 took 8 ms
+26/11/30 08:52:17 INFO MemoryStore: Block broadcast_43 stored as values in memory (estimated size 89.4 KiB, free 2.6 GiB)
+26/11/30 08:52:17 INFO BlockManager: Found block rdd_26_0 locally
+26/11/30 08:52:17 INFO TorrentBroadcast: Started reading broadcast variable 42 with 1 pieces (estimated total size 4.0 MiB)
+26/11/30 08:52:17 INFO BlockManager: Found block rdd_26_1 locally
+26/11/30 08:52:17 INFO MemoryStore: Block broadcast_42_piece0 stored as bytes in memory (estimated size 162.0 B, free 2.6 GiB)
+26/11/30 08:52:17 INFO TorrentBroadcast: Reading broadcast variable 42 took 2 ms
+26/11/30 08:52:17 INFO MemoryStore: Block broadcast_42 stored as values in memory (estimated size 80.0 B, free 2.6 GiB)
+26/11/30 08:52:17 INFO Executor: Finished task 1.0 in stage 24.0 (TID 135). 2666 bytes result sent to driver
+26/11/30 08:52:17 INFO Executor: Finished task 0.0 in stage 24.0 (TID 134). 2666 bytes result sent to driver
+26/11/30 08:52:17 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 136
+26/11/30 08:52:17 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 137
+26/11/30 08:52:17 INFO Executor: Running task 2.0 in stage 24.0 (TID 136)
+26/11/30 08:52:17 INFO Executor: Running task 3.0 in stage 24.0 (TID 137)
+26/11/30 08:52:17 INFO BlockManager: Found block rdd_26_2 locally
+26/11/30 08:52:17 INFO BlockManager: Found block rdd_26_3 locally
+26/11/30 08:52:17 INFO Executor: Finished task 3.0 in stage 24.0 (TID 137). 2623 bytes result sent to driver
+26/11/30 08:52:17 INFO Executor: Finished task 2.0 in stage 24.0 (TID 136). 2623 bytes result sent to driver
+26/11/30 08:52:17 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 138
+26/11/30 08:52:17 INFO Executor: Running task 4.0 in stage 24.0 (TID 138)
+26/11/30 08:52:17 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 139
+26/11/30 08:52:17 INFO Executor: Running task 5.0 in stage 24.0 (TID 139)
+26/11/30 08:52:17 INFO BlockManager: Found block rdd_26_4 locally
+26/11/30 08:52:17 INFO BlockManager: Found block rdd_26_5 locally
+26/11/30 08:52:17 INFO Executor: Finished task 5.0 in stage 24.0 (TID 139). 2623 bytes result sent to driver
+26/11/30 08:52:17 INFO Executor: Finished task 4.0 in stage 24.0 (TID 138). 2623 bytes result sent to driver
+26/11/30 08:52:17 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 140
+26/11/30 08:52:17 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 141
+26/11/30 08:52:17 INFO Executor: Running task 7.0 in stage 24.0 (TID 141)
+26/11/30 08:52:17 INFO Executor: Running task 6.0 in stage 24.0 (TID 140)
+26/11/30 08:52:17 INFO BlockManager: Found block rdd_26_6 locally
+26/11/30 08:52:17 INFO BlockManager: Found block rdd_26_7 locally
+26/11/30 08:52:17 INFO Executor: Finished task 7.0 in stage 24.0 (TID 141). 2623 bytes result sent to driver
+26/11/30 08:52:17 INFO Executor: Finished task 6.0 in stage 24.0 (TID 140). 2623 bytes result sent to driver
+26/11/30 08:52:17 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 142
+26/11/30 08:52:17 INFO Executor: Running task 8.0 in stage 24.0 (TID 142)
+26/11/30 08:52:17 INFO BlockManager: Found block rdd_26_8 locally
+26/11/30 08:52:17 INFO Executor: Finished task 8.0 in stage 24.0 (TID 142). 2623 bytes result sent to driver
+26/11/30 08:52:17 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 143
+26/11/30 08:52:17 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 144
+26/11/30 08:52:17 INFO Executor: Running task 0.0 in stage 25.0 (TID 143)
+26/11/30 08:52:17 INFO Executor: Running task 1.0 in stage 25.0 (TID 144)
+26/11/30 08:52:17 INFO MapOutputTrackerWorker: Updating epoch to 12 and clearing cache
+26/11/30 08:52:17 INFO TorrentBroadcast: Started reading broadcast variable 44 with 1 pieces (estimated total size 4.0 MiB)
+26/11/30 08:52:17 INFO MemoryStore: Block broadcast_44_piece0 stored as bytes in memory (estimated size 37.2 KiB, free 2.6 GiB)
+26/11/30 08:52:17 INFO TorrentBroadcast: Reading broadcast variable 44 took 2 ms
+26/11/30 08:52:17 INFO MemoryStore: Block broadcast_44 stored as values in memory (estimated size 90.6 KiB, free 2.6 GiB)
+26/11/30 08:52:17 INFO MapOutputTrackerWorker: Don't have map outputs for shuffle 11, fetching them
+26/11/30 08:52:17 INFO MapOutputTrackerWorker: Don't have map outputs for shuffle 11, fetching them
+26/11/30 08:52:17 INFO MapOutputTrackerWorker: Doing the fetch; tracker endpoint = NettyRpcEndpointRef(spark://MapOutputTracker@192.168.64.2:37009)
+26/11/30 08:52:17 INFO MapOutputTrackerWorker: Got the map output locations
+26/11/30 08:52:17 INFO ShuffleBlockFetcherIterator: Getting 3 (2.8 KiB) non-empty blocks including 3 (2.8 KiB) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/11/30 08:52:17 INFO ShuffleBlockFetcherIterator: Getting 3 (2.8 KiB) non-empty blocks including 3 (2.8 KiB) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/11/30 08:52:17 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/11/30 08:52:17 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/11/30 08:52:17 INFO Executor: Finished task 1.0 in stage 25.0 (TID 144). 4090 bytes result sent to driver
+26/11/30 08:52:17 INFO Executor: Finished task 0.0 in stage 25.0 (TID 143). 4090 bytes result sent to driver
+26/11/30 08:52:17 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 145
+26/11/30 08:52:17 INFO Executor: Running task 2.0 in stage 25.0 (TID 145)
+26/11/30 08:52:17 INFO ShuffleBlockFetcherIterator: Getting 3 (2.8 KiB) non-empty blocks including 3 (2.8 KiB) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/11/30 08:52:17 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/11/30 08:52:17 INFO Executor: Finished task 2.0 in stage 25.0 (TID 145). 4047 bytes result sent to driver
+26/11/30 08:52:18 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 146
+26/11/30 08:52:18 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 147
+26/11/30 08:52:18 INFO Executor: Running task 0.0 in stage 26.0 (TID 146)
+26/11/30 08:52:18 INFO Executor: Running task 1.0 in stage 26.0 (TID 147)
+26/11/30 08:52:18 INFO TorrentBroadcast: Started reading broadcast variable 46 with 1 pieces (estimated total size 4.0 MiB)
+26/11/30 08:52:18 INFO MemoryStore: Block broadcast_46_piece0 stored as bytes in memory (estimated size 36.6 KiB, free 2.6 GiB)
+26/11/30 08:52:18 INFO TorrentBroadcast: Reading broadcast variable 46 took 2 ms
+26/11/30 08:52:18 INFO MemoryStore: Block broadcast_46 stored as values in memory (estimated size 89.4 KiB, free 2.6 GiB)
+26/11/30 08:52:18 INFO BlockManager: Found block rdd_26_1 locally
+26/11/30 08:52:18 INFO BlockManager: Found block rdd_26_0 locally
+26/11/30 08:52:18 INFO TorrentBroadcast: Started reading broadcast variable 45 with 1 pieces (estimated total size 4.0 MiB)
+26/11/30 08:52:18 INFO MemoryStore: Block broadcast_45_piece0 stored as bytes in memory (estimated size 162.0 B, free 2.6 GiB)
+26/11/30 08:52:18 INFO TorrentBroadcast: Reading broadcast variable 45 took 1 ms
+26/11/30 08:52:18 INFO MemoryStore: Block broadcast_45 stored as values in memory (estimated size 80.0 B, free 2.6 GiB)
+26/11/30 08:52:18 INFO Executor: Finished task 1.0 in stage 26.0 (TID 147). 2623 bytes result sent to driver
+26/11/30 08:52:18 INFO Executor: Finished task 0.0 in stage 26.0 (TID 146). 2623 bytes result sent to driver
+26/11/30 08:52:18 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 148
+26/11/30 08:52:18 INFO Executor: Running task 2.0 in stage 26.0 (TID 148)
+26/11/30 08:52:18 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 149
+26/11/30 08:52:18 INFO Executor: Running task 3.0 in stage 26.0 (TID 149)
+26/11/30 08:52:18 INFO BlockManager: Found block rdd_26_2 locally
+26/11/30 08:52:18 INFO BlockManager: Found block rdd_26_3 locally
+26/11/30 08:52:18 INFO Executor: Finished task 2.0 in stage 26.0 (TID 148). 2623 bytes result sent to driver
+26/11/30 08:52:18 INFO Executor: Finished task 3.0 in stage 26.0 (TID 149). 2623 bytes result sent to driver
+26/11/30 08:52:18 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 150
+26/11/30 08:52:18 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 151
+26/11/30 08:52:18 INFO Executor: Running task 4.0 in stage 26.0 (TID 150)
+26/11/30 08:52:18 INFO Executor: Running task 5.0 in stage 26.0 (TID 151)
+26/11/30 08:52:18 INFO BlockManager: Found block rdd_26_4 locally
+26/11/30 08:52:18 INFO BlockManager: Found block rdd_26_5 locally
+26/11/30 08:52:18 INFO Executor: Finished task 4.0 in stage 26.0 (TID 150). 2623 bytes result sent to driver
+26/11/30 08:52:18 INFO Executor: Finished task 5.0 in stage 26.0 (TID 151). 2623 bytes result sent to driver
+26/11/30 08:52:18 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 152
+26/11/30 08:52:18 INFO Executor: Running task 6.0 in stage 26.0 (TID 152)
+26/11/30 08:52:18 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 153
+26/11/30 08:52:18 INFO Executor: Running task 7.0 in stage 26.0 (TID 153)
+26/11/30 08:52:18 INFO BlockManager: Found block rdd_26_6 locally
+26/11/30 08:52:18 INFO BlockManager: Found block rdd_26_7 locally
+26/11/30 08:52:18 INFO Executor: Finished task 7.0 in stage 26.0 (TID 153). 2623 bytes result sent to driver
+26/11/30 08:52:18 INFO Executor: Finished task 6.0 in stage 26.0 (TID 152). 2623 bytes result sent to driver
+26/11/30 08:52:18 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 154
+26/11/30 08:52:18 INFO Executor: Running task 8.0 in stage 26.0 (TID 154)
+26/11/30 08:52:18 INFO BlockManager: Found block rdd_26_8 locally
+26/11/30 08:52:18 INFO Executor: Finished task 8.0 in stage 26.0 (TID 154). 2623 bytes result sent to driver
+26/11/30 08:52:18 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 155
+26/11/30 08:52:18 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 156
+26/11/30 08:52:18 INFO Executor: Running task 0.0 in stage 27.0 (TID 155)
+26/11/30 08:52:18 INFO Executor: Running task 1.0 in stage 27.0 (TID 156)
+26/11/30 08:52:18 INFO MapOutputTrackerWorker: Updating epoch to 13 and clearing cache
+26/11/30 08:52:18 INFO TorrentBroadcast: Started reading broadcast variable 47 with 1 pieces (estimated total size 4.0 MiB)
+26/11/30 08:52:18 INFO MemoryStore: Block broadcast_47_piece0 stored as bytes in memory (estimated size 37.2 KiB, free 2.6 GiB)
+26/11/30 08:52:18 INFO TorrentBroadcast: Reading broadcast variable 47 took 1 ms
+26/11/30 08:52:18 INFO MemoryStore: Block broadcast_47 stored as values in memory (estimated size 90.6 KiB, free 2.6 GiB)
+26/11/30 08:52:18 INFO MapOutputTrackerWorker: Don't have map outputs for shuffle 12, fetching them
+26/11/30 08:52:18 INFO MapOutputTrackerWorker: Doing the fetch; tracker endpoint = NettyRpcEndpointRef(spark://MapOutputTracker@192.168.64.2:37009)
+26/11/30 08:52:18 INFO MapOutputTrackerWorker: Don't have map outputs for shuffle 12, fetching them
+26/11/30 08:52:18 INFO MapOutputTrackerWorker: Got the map output locations
+26/11/30 08:52:18 INFO ShuffleBlockFetcherIterator: Getting 3 (2.8 KiB) non-empty blocks including 3 (2.8 KiB) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/11/30 08:52:18 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/11/30 08:52:18 INFO ShuffleBlockFetcherIterator: Getting 3 (2.8 KiB) non-empty blocks including 3 (2.8 KiB) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/11/30 08:52:18 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/11/30 08:52:18 INFO Executor: Finished task 0.0 in stage 27.0 (TID 155). 4090 bytes result sent to driver
+26/11/30 08:52:18 INFO Executor: Finished task 1.0 in stage 27.0 (TID 156). 4090 bytes result sent to driver
+26/11/30 08:52:18 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 157
+26/11/30 08:52:18 INFO Executor: Running task 2.0 in stage 27.0 (TID 157)
+26/11/30 08:52:18 INFO ShuffleBlockFetcherIterator: Getting 3 (2.8 KiB) non-empty blocks including 3 (2.8 KiB) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/11/30 08:52:18 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/11/30 08:52:18 INFO Executor: Finished task 2.0 in stage 27.0 (TID 157). 4047 bytes result sent to driver
+26/11/30 08:52:18 INFO BlockManager: Removing RDD 26
+26/11/30 08:52:18 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 158
+26/11/30 08:52:18 INFO Executor: Running task 0.0 in stage 28.0 (TID 158)
+26/11/30 08:52:18 INFO TorrentBroadcast: Started reading broadcast variable 49 with 1 pieces (estimated total size 4.0 MiB)
+26/11/30 08:52:18 INFO MemoryStore: Block broadcast_49_piece0 stored as bytes in memory (estimated size 7.6 KiB, free 3.0 GiB)
+26/11/30 08:52:18 INFO TorrentBroadcast: Reading broadcast variable 49 took 2 ms
+26/11/30 08:52:18 INFO MemoryStore: Block broadcast_49 stored as values in memory (estimated size 15.5 KiB, free 3.0 GiB)
+26/11/30 08:52:18 INFO FileScanRDD: Reading File path: hdfs://localhost:9000/user/ung0704/m3/sf3/uc10/data/training/financial_account.csv, range: 0-208803, partition values: [empty row]
+26/11/30 08:52:18 INFO TorrentBroadcast: Started reading broadcast variable 48 with 1 pieces (estimated total size 4.0 MiB)
+26/11/30 08:52:18 INFO MemoryStore: Block broadcast_48_piece0 stored as bytes in memory (estimated size 36.2 KiB, free 3.0 GiB)
+26/11/30 08:52:18 INFO TorrentBroadcast: Reading broadcast variable 48 took 1 ms
+26/11/30 08:52:18 INFO MemoryStore: Block broadcast_48 stored as values in memory (estimated size 532.1 KiB, free 3.0 GiB)
+26/11/30 08:52:18 INFO Executor: Finished task 0.0 in stage 28.0 (TID 158). 235506 bytes result sent to driver
+26/11/30 08:52:18 INFO BlockManager: Removing RDD 26
+26/11/30 08:52:18 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 159
+26/11/30 08:52:18 INFO Executor: Running task 0.0 in stage 29.0 (TID 159)
+26/11/30 08:52:18 INFO TorrentBroadcast: Started reading broadcast variable 53 with 1 pieces (estimated total size 4.0 MiB)
+26/11/30 08:52:18 INFO MemoryStore: Block broadcast_53_piece0 stored as bytes in memory (estimated size 7.6 KiB, free 3.0 GiB)
+26/11/30 08:52:18 INFO TorrentBroadcast: Reading broadcast variable 53 took 2 ms
+26/11/30 08:52:18 INFO MemoryStore: Block broadcast_53 stored as values in memory (estimated size 15.5 KiB, free 3.0 GiB)
+26/11/30 08:52:18 INFO FileScanRDD: Reading File path: hdfs://localhost:9000/user/ung0704/m3/sf3/uc10/data/training/financial_account.csv, range: 0-208803, partition values: [empty row]
+26/11/30 08:52:18 INFO TorrentBroadcast: Started reading broadcast variable 52 with 1 pieces (estimated total size 4.0 MiB)
+26/11/30 08:52:18 INFO MemoryStore: Block broadcast_52_piece0 stored as bytes in memory (estimated size 36.2 KiB, free 3.0 GiB)
+26/11/30 08:52:18 INFO TorrentBroadcast: Reading broadcast variable 52 took 2 ms
+26/11/30 08:52:18 INFO MemoryStore: Block broadcast_52 stored as values in memory (estimated size 532.1 KiB, free 3.0 GiB)
+26/11/30 08:52:18 INFO Executor: Finished task 0.0 in stage 29.0 (TID 159). 235506 bytes result sent to driver
+26/11/30 08:52:19 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 160
+26/11/30 08:52:19 INFO Executor: Running task 0.0 in stage 30.0 (TID 160)
+26/11/30 08:52:19 INFO TorrentBroadcast: Started reading broadcast variable 56 with 1 pieces (estimated total size 4.0 MiB)
+26/11/30 08:52:19 INFO MemoryStore: Block broadcast_56_piece0 stored as bytes in memory (estimated size 37.3 KiB, free 3.0 GiB)
+26/11/30 08:52:19 INFO TorrentBroadcast: Reading broadcast variable 56 took 2 ms
+26/11/30 08:52:19 INFO MemoryStore: Block broadcast_56 stored as values in memory (estimated size 102.0 KiB, free 3.0 GiB)
+26/11/30 08:52:19 INFO HadoopMapRedCommitProtocol: Using output committer class org.apache.hadoop.mapred.FileOutputCommitter
+26/11/30 08:52:19 INFO FileOutputCommitter: File Output Committer Algorithm version is 1
+26/11/30 08:52:19 INFO FileOutputCommitter: FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+26/11/30 08:52:19 INFO FileOutputCommitter: Saved output of task 'attempt_202611300852191017655618199488603_0099_m_000000_0' to hdfs://localhost:9000/user/ung0704/m3/sf3/uc10/run-001/model/uc10.spark.model/metadata/_temporary/0/task_202611300852191017655618199488603_0099_m_000000
+26/11/30 08:52:19 INFO SparkHadoopMapRedUtil: attempt_202611300852191017655618199488603_0099_m_000000_0: Committed. Elapsed time: 6 ms.
+26/11/30 08:52:19 INFO Executor: Finished task 0.0 in stage 30.0 (TID 160). 1170 bytes result sent to driver
+26/11/30 08:52:19 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 161
+26/11/30 08:52:19 INFO Executor: Running task 0.0 in stage 31.0 (TID 161)
+26/11/30 08:52:19 INFO TorrentBroadcast: Started reading broadcast variable 57 with 1 pieces (estimated total size 4.0 MiB)
+26/11/30 08:52:19 INFO MemoryStore: Block broadcast_57_piece0 stored as bytes in memory (estimated size 5.0 KiB, free 3.0 GiB)
+26/11/30 08:52:19 INFO TorrentBroadcast: Reading broadcast variable 57 took 3 ms
+26/11/30 08:52:19 INFO MemoryStore: Block broadcast_57 stored as values in memory (estimated size 9.3 KiB, free 3.0 GiB)
+26/11/30 08:52:19 INFO Executor: Finished task 0.0 in stage 31.0 (TID 161). 1622 bytes result sent to driver
+26/11/30 08:52:19 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 162
+26/11/30 08:52:19 INFO Executor: Running task 0.0 in stage 33.0 (TID 162)
+26/11/30 08:52:19 INFO MapOutputTrackerWorker: Updating epoch to 14 and clearing cache
+26/11/30 08:52:19 INFO TorrentBroadcast: Started reading broadcast variable 58 with 1 pieces (estimated total size 4.0 MiB)
+26/11/30 08:52:19 INFO MemoryStore: Block broadcast_58_piece0 stored as bytes in memory (estimated size 79.5 KiB, free 3.0 GiB)
+26/11/30 08:52:19 INFO TorrentBroadcast: Reading broadcast variable 58 took 4 ms
+26/11/30 08:52:19 INFO MemoryStore: Block broadcast_58 stored as values in memory (estimated size 219.5 KiB, free 3.0 GiB)
+26/11/30 08:52:19 INFO MapOutputTrackerWorker: Don't have map outputs for shuffle 13, fetching them
+26/11/30 08:52:19 INFO MapOutputTrackerWorker: Doing the fetch; tracker endpoint = NettyRpcEndpointRef(spark://MapOutputTracker@192.168.64.2:37009)
+26/11/30 08:52:19 INFO MapOutputTrackerWorker: Got the map output locations
+26/11/30 08:52:19 INFO ShuffleBlockFetcherIterator: Getting 1 (156.0 B) non-empty blocks including 1 (156.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/11/30 08:52:19 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/11/30 08:52:19 INFO FileOutputCommitter: File Output Committer Algorithm version is 1
+26/11/30 08:52:19 INFO FileOutputCommitter: FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+26/11/30 08:52:19 INFO SQLHadoopMapReduceCommitProtocol: Using user defined output committer class org.apache.parquet.hadoop.ParquetOutputCommitter
+26/11/30 08:52:19 INFO FileOutputCommitter: File Output Committer Algorithm version is 1
+26/11/30 08:52:19 INFO FileOutputCommitter: FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+26/11/30 08:52:19 INFO SQLHadoopMapReduceCommitProtocol: Using output committer class org.apache.parquet.hadoop.ParquetOutputCommitter
+26/11/30 08:52:19 INFO CodecConfig: Compression: SNAPPY
+26/11/30 08:52:19 INFO CodecConfig: Compression: SNAPPY
+26/11/30 08:52:19 INFO ParquetOutputFormat: ParquetRecordWriter [block size: 134217728b, row group padding size: 8388608b, validating: false]
+26/11/30 08:52:19 INFO ParquetWriteSupport: Initialized Parquet WriteSupport with Catalyst schema:
+{
+  "type" : "struct",
+  "fields" : [ {
+    "name" : "numClasses",
+    "type" : "integer",
+    "nullable" : false,
+    "metadata" : { }
+  }, {
+    "name" : "numFeatures",
+    "type" : "integer",
+    "nullable" : false,
+    "metadata" : { }
+  }, {
+    "name" : "interceptVector",
+    "type" : {
+      "type" : "udt",
+      "class" : "org.apache.spark.ml.linalg.VectorUDT",
+      "pyClass" : "pyspark.ml.linalg.VectorUDT",
+      "sqlType" : {
+        "type" : "struct",
+        "fields" : [ {
+          "name" : "type",
+          "type" : "byte",
+          "nullable" : false,
+          "metadata" : { }
+        }, {
+          "name" : "size",
+          "type" : "integer",
+          "nullable" : true,
+          "metadata" : { }
+        }, {
+          "name" : "indices",
+          "type" : {
+            "type" : "array",
+            "elementType" : "integer",
+            "containsNull" : false
+          },
+          "nullable" : true,
+          "metadata" : { }
+        }, {
+          "name" : "values",
+          "type" : {
+            "type" : "array",
+            "elementType" : "double",
+            "containsNull" : false
+          },
+          "nullable" : true,
+          "metadata" : { }
+        } ]
+      }
+    },
+    "nullable" : true,
+    "metadata" : { }
+  }, {
+    "name" : "coefficientMatrix",
+    "type" : {
+      "type" : "udt",
+      "class" : "org.apache.spark.ml.linalg.MatrixUDT",
+      "pyClass" : "pyspark.ml.linalg.MatrixUDT",
+      "sqlType" : {
+        "type" : "struct",
+        "fields" : [ {
+          "name" : "type",
+          "type" : "byte",
+          "nullable" : false,
+          "metadata" : { }
+        }, {
+          "name" : "numRows",
+          "type" : "integer",
+          "nullable" : false,
+          "metadata" : { }
+        }, {
+          "name" : "numCols",
+          "type" : "integer",
+          "nullable" : false,
+          "metadata" : { }
+        }, {
+          "name" : "colPtrs",
+          "type" : {
+            "type" : "array",
+            "elementType" : "integer",
+            "containsNull" : false
+          },
+          "nullable" : true,
+          "metadata" : { }
+        }, {
+          "name" : "rowIndices",
+          "type" : {
+            "type" : "array",
+            "elementType" : "integer",
+            "containsNull" : false
+          },
+          "nullable" : true,
+          "metadata" : { }
+        }, {
+          "name" : "values",
+          "type" : {
+            "type" : "array",
+            "elementType" : "double",
+            "containsNull" : false
+          },
+          "nullable" : true,
+          "metadata" : { }
+        }, {
+          "name" : "isTransposed",
+          "type" : "boolean",
+          "nullable" : false,
+          "metadata" : { }
+        } ]
+      }
+    },
+    "nullable" : true,
+    "metadata" : { }
+  }, {
+    "name" : "isMultinomial",
+    "type" : "boolean",
+    "nullable" : false,
+    "metadata" : { }
+  } ]
+}
+and corresponding Parquet message type:
+message spark_schema {
+  required int32 numClasses;
+  required int32 numFeatures;
+  optional group interceptVector {
+    required int32 type (INTEGER(8,true));
+    optional int32 size;
+    optional group indices (LIST) {
+      repeated group list {
+        required int32 element;
+      }
+    }
+    optional group values (LIST) {
+      repeated group list {
+        required double element;
+      }
+    }
+  }
+  optional group coefficientMatrix {
+    required int32 type (INTEGER(8,true));
+    required int32 numRows;
+    required int32 numCols;
+    optional group colPtrs (LIST) {
+      repeated group list {
+        required int32 element;
+      }
+    }
+    optional group rowIndices (LIST) {
+      repeated group list {
+        required int32 element;
+      }
+    }
+    optional group values (LIST) {
+      repeated group list {
+        required double element;
+      }
+    }
+    required boolean isTransposed;
+  }
+  required boolean isMultinomial;
+}
+
+       
+26/11/30 08:52:19 INFO CodecPool: Got brand-new compressor [.snappy]
+26/11/30 08:52:20 INFO FileOutputCommitter: Saved output of task 'attempt_202611300852195842081078328744747_0033_m_000000_162' to hdfs://localhost:9000/user/ung0704/m3/sf3/uc10/run-001/model/uc10.spark.model/data/_temporary/0/task_202611300852195842081078328744747_0033_m_000000
+26/11/30 08:52:20 INFO SparkHadoopMapRedUtil: attempt_202611300852195842081078328744747_0033_m_000000_162: Committed. Elapsed time: 7 ms.
+26/11/30 08:52:20 INFO Executor: Finished task 0.0 in stage 33.0 (TID 162). 4783 bytes result sent to driver
+26/11/30 08:52:20 INFO YarnCoarseGrainedExecutorBackend: Driver commanded a shutdown
+26/11/30 08:52:20 INFO MemoryStore: MemoryStore cleared
+26/11/30 08:52:20 INFO BlockManager: BlockManager stopped
+26/11/30 08:52:20 INFO ShutdownHookManager: Shutdown hook called
+26/11/30 08:52:20 INFO ShutdownHookManager: Deleting directory /home/ung0704/tpcx-ai-team3/data/yarn/local/usercache/ung0704/appcache/application_1796014892364_0011/spark-f16ac425-7c6c-4748-95b0-ca70f4a9ad39

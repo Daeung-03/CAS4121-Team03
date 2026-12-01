@@ -1,0 +1,17 @@
+
+##### 2026-11-30T13:07:11.931+00:00 cwd=/home/ung0704/tpcx-ai-team3/kit
+##### tools/spark/create_hdfs.sh m3/sf10/uc02/data/scoring
+Creating m3/sf10/uc02/data/scoring...
+
+##### exit=0 wall=1.324s
+
+##### 2026-11-30T13:07:13.255+00:00 cwd=/home/ung0704/tpcx-ai-team3/kit
+##### tools/spark/load_hdfs.sh m3/sf10/uc02/data/scoring /home/ung0704/tpcx-ai-team3/kit/output/m3/sf10/uc02/scoring/CONVERSATION_AUDIO.csv /home/ung0704/tpcx-ai-team3/kit/output/m3/sf10/uc02/scoring/CONVERSATION_AUDIO
+Loading file /home/ung0704/tpcx-ai-team3/kit/output/m3/sf10/uc02/scoring/CONVERSATION_AUDIO.csv to m3/sf10/uc02/data/scoring
+Creating sequence file /home/ung0704/tpcx-ai-team3/kit/output/m3/sf10/uc02/scoring/CONVERSATION_AUDIO.seq from directory /home/ung0704/tpcx-ai-team3/kit/output/m3/sf10/uc02/scoring/CONVERSATION_AUDIO
+2026-11-30 13:07:14,533 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+2026-11-30 13:07:14,602 INFO compress.CodecPool: Got brand-new compressor [.deflate]
+Create sequence file for directory: /home/ung0704/tpcx-ai-team3/kit/output/m3/sf10/uc02/scoring/CONVERSATION_AUDIO
+Loading /home/ung0704/tpcx-ai-team3/kit/output/m3/sf10/uc02/scoring/CONVERSATION_AUDIO.seq to m3/sf10/uc02/data/scoring
+
+##### exit=0 wall=2.686s

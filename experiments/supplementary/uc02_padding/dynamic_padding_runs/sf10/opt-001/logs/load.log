@@ -1,0 +1,40 @@
+
+##### 2026-11-30T13:06:57.133+00:00 cwd=/home/ung0704/tpcx-ai-team3/kit/driver
+##### cd /home/ung0704/tpcx-ai-team3/kit/driver && /home/ung0704/tpcx-ai-team3/kit/lib/python-venv/bin/python -m tpcxai-driver -c /home/ung0704/tpcx-ai-team3/results/uc02/sf10/opt-001/kit-config-uc02-sf10-opt-001.yaml -sf 10 -uc 2 --phase LOADING -v
+tpcxai_home: /home/ung0704/tpcx-ai-team3/kit
+preparing Phase.LOADING (1) for uc 0
+tools/spark/create_hdfs.sh m3/sf10/uc02/data/training
+Creating m3/sf10/uc02/data/training...
+time: 1.396s
+SUCCESS
+preparing Phase.LOADING (1) for uc 0
+tools/spark/create_hdfs.sh m3/sf10/uc02/data/serving
+Creating m3/sf10/uc02/data/serving...
+time: 0.937s
+SUCCESS
+running Phase.LOADING (1) for uc 0
+tools/spark/load_hdfs.sh m3/sf10/uc02/data/training /home/ung0704/tpcx-ai-team3/kit/output/m3/sf10/uc02/training/CONVERSATION_AUDIO.csv /home/ung0704/tpcx-ai-team3/kit/output/m3/sf10/uc02/training/CONVERSATION_AUDIO
+Loading file /home/ung0704/tpcx-ai-team3/kit/output/m3/sf10/uc02/training/CONVERSATION_AUDIO.csv to m3/sf10/uc02/data/training
+Creating sequence file /home/ung0704/tpcx-ai-team3/kit/output/m3/sf10/uc02/training/CONVERSATION_AUDIO.seq from directory /home/ung0704/tpcx-ai-team3/kit/output/m3/sf10/uc02/training/CONVERSATION_AUDIO
+2026-11-30 13:07:01,869 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+2026-11-30 13:07:01,936 INFO compress.CodecPool: Got brand-new compressor [.deflate]
+Create sequence file for directory: /home/ung0704/tpcx-ai-team3/kit/output/m3/sf10/uc02/training/CONVERSATION_AUDIO
+Loading /home/ung0704/tpcx-ai-team3/kit/output/m3/sf10/uc02/training/CONVERSATION_AUDIO.seq to m3/sf10/uc02/data/training
+time: 6.739s
+SUCCESS
+running Phase.LOADING (1) for uc 0
+tools/spark/load_hdfs.sh m3/sf10/uc02/data/serving /home/ung0704/tpcx-ai-team3/kit/output/m3/sf10/uc02/serving/CONVERSATION_AUDIO /home/ung0704/tpcx-ai-team3/kit/output/m3/sf10/uc02/serving/CONVERSATION_AUDIO.csv
+Creating sequence file /home/ung0704/tpcx-ai-team3/kit/output/m3/sf10/uc02/serving/CONVERSATION_AUDIO.seq from directory /home/ung0704/tpcx-ai-team3/kit/output/m3/sf10/uc02/serving/CONVERSATION_AUDIO
+2026-11-30 13:07:07,568 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+2026-11-30 13:07:07,628 INFO compress.CodecPool: Got brand-new compressor [.deflate]
+Create sequence file for directory: /home/ung0704/tpcx-ai-team3/kit/output/m3/sf10/uc02/serving/CONVERSATION_AUDIO
+Loading /home/ung0704/tpcx-ai-team3/kit/output/m3/sf10/uc02/serving/CONVERSATION_AUDIO.seq to m3/sf10/uc02/data/serving
+Loading file /home/ung0704/tpcx-ai-team3/kit/output/m3/sf10/uc02/serving/CONVERSATION_AUDIO.csv to m3/sf10/uc02/data/serving
+time: 2.906s
+SUCCESS
+========== RESULTS ==========
+TLOAD: 9.654
+TLD: 9.654
+Unable to compute AIUCpm@10.0. One or more required phases or values couldn't be executed or computed for this benchmark run.
+
+##### exit=0 wall=14.210s

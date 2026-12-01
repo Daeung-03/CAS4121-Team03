@@ -1,0 +1,6 @@
+run_id,workload,sf,stage,substage,start_iso,end_iso,start_epoch,end_epoch,wall_s,kit_work_s,kit_prep_s,exit_code,status,scope,note
+res-c1-001,uc10,3,training,drop_caches,2026-11-30T08:59:16.287+00:00,2026-11-30T08:59:16.340+00:00,1796029156.288,1796029156.341,0.053,,,0,success,sync + drop_caches=3 before stage (not part of stage time),
+res-c1-001,uc10,3,training,kit_driver_TRAINING,2026-11-30T08:59:16.343+00:00,2026-11-30T09:00:42.088+00:00,1796029156.344,1796029242.088,85.745,81.674,1.527,0,success,Kit Driver TRAINING: spark-submit wall time (load+preprocess+train+model save),
+res-c1-001,uc10,3,serving,drop_caches,2026-11-30T09:00:42.227+00:00,2026-11-30T09:00:42.374+00:00,1796029242.227,1796029242.375,0.147,,,0,success,sync + drop_caches=3 before stage (not part of stage time),
+res-c1-001,uc10,3,serving,kit_driver_SERVING,2026-11-30T09:00:42.376+00:00,2026-11-30T09:01:08.547+00:00,1796029242.376,1796029268.547,26.171,22.292,1.446,0,success,Kit Driver SERVING: spark-submit wall time (load+preprocess+inference+write),
+res-c1-001,uc10,3,serving,download_predictions,2026-11-30T09:01:08.563+00:00,2026-11-30T09:01:10.135+00:00,1796029268.564,1796029270.136,1.572,,,0,success,Kit download command (hdfs cat | awk),

@@ -1,0 +1,9 @@
+{
+  "metric": "word_error_rate",
+  "value": 0.2896551724137931,
+  "threshold": 0.5,
+  "larger_is_better": false,
+  "threshold_met": true,
+  "labels": "/home/ung0704/tpcx-ai-team3/kit/output/m3/sf10/uc02/scoring/CONVERSATION_AUDIO_labels.csv",
+  "predictions": "/home/ung0704/tpcx-ai-team3/results/uc02/sf10/kit-001/predictions/scoring_predictions.csv"
+}

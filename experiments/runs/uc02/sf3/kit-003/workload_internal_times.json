@@ -1,0 +1,58 @@
+{
+  "holdout": [
+    {
+      "timer": "load time",
+      "seconds": 5.015326210999774
+    },
+    {
+      "timer": "pre-process time",
+      "seconds": 0.11627020200103289
+    },
+    {
+      "timer": "serve time",
+      "seconds": 4.538674256000377
+    }
+  ],
+  "scoring": [
+    {
+      "timer": "load time",
+      "seconds": 4.45584571100153
+    },
+    {
+      "timer": "pre-process time",
+      "seconds": 0.1129690859997936
+    },
+    {
+      "timer": "serve time",
+      "seconds": 4.495201196999915
+    }
+  ],
+  "serving": [
+    {
+      "timer": "load time",
+      "seconds": 4.821945411000343
+    },
+    {
+      "timer": "pre-process time",
+      "seconds": 0.10513180899943109
+    },
+    {
+      "timer": "serve time",
+      "seconds": 5.20144702899961
+    }
+  ],
+  "training": [
+    {
+      "timer": "load time",
+      "seconds": 4.156963877999999
+    },
+    {
+      "timer": "pre-process time",
+      "seconds": 14.304266788000007
+    },
+    {
+      "timer": "train time",
+      "seconds": 10765.265667529
+    }
+  ]
+}

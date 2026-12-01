@@ -1,0 +1,102 @@
+Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+26/11/30 15:58:09 INFO SignalUtils: Registering signal handler for TERM
+26/11/30 15:58:09 INFO SignalUtils: Registering signal handler for HUP
+26/11/30 15:58:09 INFO SignalUtils: Registering signal handler for INT
+26/11/30 15:58:09 WARN Utils: Your hostname, daeung0704 resolves to a loopback address: 127.0.1.1; using 192.168.64.2 instead (on interface enp0s1)
+26/11/30 15:58:09 WARN Utils: Set SPARK_LOCAL_IP if you need to bind to another address
+26/11/30 15:58:10 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+26/11/30 15:58:10 INFO ApplicationMaster: ApplicationAttemptId: appattempt_1796041929846_0008_000001
+26/11/30 15:58:10 INFO SecurityManager: Changing view acls to: ung0704
+26/11/30 15:58:10 INFO SecurityManager: Changing modify acls to: ung0704
+26/11/30 15:58:10 INFO SecurityManager: Changing view acls groups to: 
+26/11/30 15:58:10 INFO SecurityManager: Changing modify acls groups to: 
+26/11/30 15:58:10 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: ung0704; groups with view permissions: EMPTY; users with modify permissions: ung0704; groups with modify permissions: EMPTY
+26/11/30 15:58:10 INFO DefaultNoHARMFailoverProxyProvider: Connecting to ResourceManager at localhost/127.0.0.1:8030
+26/11/30 15:58:10 INFO YarnRMClient: Registering the ApplicationMaster
+26/11/30 15:58:10 INFO TransportClientFactory: Successfully created connection to /192.168.64.2:46583 after 26 ms (0 ms spent in bootstraps)
+26/11/30 15:58:10 INFO ApplicationMaster: Preparing Local resources
+26/11/30 15:58:10 INFO ApplicationMaster: 
+===============================================================================
+Default YARN executor launch context:
+  env:
+    CLASSPATH -> {{PWD}}<CPS>{{PWD}}/__spark_conf__<CPS>{{PWD}}/__spark_libs__/*<CPS>{{PWD}}/__spark_conf__/__hadoop_conf__
+    SPARK_YARN_STAGING_DIR -> hdfs://localhost:9000/user/ung0704/.sparkStaging/application_1796041929846_0008
+    SPARK_USER -> ung0704
+    PYTHONPATH -> {{PWD}}/pyspark.zip<CPS>{{PWD}}/py4j-0.10.9.7-src.zip
+    SPARK_PREFER_IPV6 -> false
+    NUMBA_CACHE_DIR -> /tmp
+
+  command:
+    {{JAVA_HOME}}/bin/java \ 
+      -server \ 
+      -Xmx6144m \ 
+      '-Djava.net.preferIPv6Addresses=false' \ 
+      '-XX:+IgnoreUnrecognizedVMOptions' \ 
+      '--add-opens=java.base/java.lang=ALL-UNNAMED' \ 
+      '--add-opens=java.base/java.lang.invoke=ALL-UNNAMED' \ 
+      '--add-opens=java.base/java.lang.reflect=ALL-UNNAMED' \ 
+      '--add-opens=java.base/java.io=ALL-UNNAMED' \ 
+      '--add-opens=java.base/java.net=ALL-UNNAMED' \ 
+      '--add-opens=java.base/java.nio=ALL-UNNAMED' \ 
+      '--add-opens=java.base/java.util=ALL-UNNAMED' \ 
+      '--add-opens=java.base/java.util.concurrent=ALL-UNNAMED' \ 
+      '--add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED' \ 
+      '--add-opens=java.base/jdk.internal.ref=ALL-UNNAMED' \ 
+      '--add-opens=java.base/sun.nio.ch=ALL-UNNAMED' \ 
+      '--add-opens=java.base/sun.nio.cs=ALL-UNNAMED' \ 
+      '--add-opens=java.base/sun.security.action=ALL-UNNAMED' \ 
+      '--add-opens=java.base/sun.util.calendar=ALL-UNNAMED' \ 
+      '--add-opens=java.security.jgss/sun.security.krb5=ALL-UNNAMED' \ 
+      '-Djdk.reflect.useDirectMethodHandle=false' \ 
+      '-Xss128m' \ 
+      -Djava.io.tmpdir={{PWD}}/tmp \ 
+      '-Dspark.rpc.message.maxSize=1024' \ 
+      '-Dspark.driver.port=46583' \ 
+      -Dspark.yarn.app.container.log.dir=<LOG_DIR> \ 
+      -XX:OnOutOfMemoryError='kill %p' \ 
+      org.apache.spark.executor.YarnCoarseGrainedExecutorBackend \ 
+      --driver-url \ 
+      spark://CoarseGrainedScheduler@192.168.64.2:46583 \ 
+      --executor-id \ 
+      <executorId> \ 
+      --hostname \ 
+      <hostname> \ 
+      --cores \ 
+      2 \ 
+      --app-id \ 
+      application_1796041929846_0008 \ 
+      --resourceProfileId \ 
+      0 \ 
+      1><LOG_DIR>/stdout \ 
+      2><LOG_DIR>/stderr
+
+  resources:
+    scallop_2.12-4.1.0.jar -> resource { scheme: "hdfs" host: "localhost" port: 9000 file: "/user/ung0704/.sparkStaging/application_1796041929846_0008/scallop_2.12-4.1.0.jar" } size: 394350 timestamp: 1796054286583 type: FILE visibility: PRIVATE
+    xgboost4j-spark_2.12-1.5.0.jar -> resource { scheme: "hdfs" host: "localhost" port: 9000 file: "/user/ung0704/.sparkStaging/application_1796041929846_0008/xgboost4j-spark_2.12-1.5.0.jar" } size: 274788 timestamp: 1796054287530 type: FILE visibility: PRIVATE
+    xgboost4j_2.12-1.5.0.jar -> resource { scheme: "hdfs" host: "localhost" port: 9000 file: "/user/ung0704/.sparkStaging/application_1796041929846_0008/xgboost4j_2.12-1.5.0.jar" } size: 4624100 timestamp: 1796054287581 type: FILE visibility: PRIVATE
+    sparkts_2.12-0.4.1.jar -> resource { scheme: "hdfs" host: "localhost" port: 9000 file: "/user/ung0704/.sparkStaging/application_1796041929846_0008/sparkts_2.12-0.4.1.jar" } size: 380335 timestamp: 1796054287007 type: FILE visibility: PRIVATE
+    py4j-0.10.9.7-src.zip -> resource { scheme: "hdfs" host: "localhost" port: 9000 file: "/user/ung0704/.sparkStaging/application_1796041929846_0008/py4j-0.10.9.7-src.zip" } size: 42424 timestamp: 1796054287605 type: FILE visibility: PRIVATE
+    __spark_conf__ -> resource { scheme: "hdfs" host: "localhost" port: 9000 file: "/user/ung0704/.sparkStaging/application_1796041929846_0008/__spark_conf__.zip" } size: 276362 timestamp: 1796054288134 type: ARCHIVE visibility: PRIVATE
+    akka-actor_2.12-2.5.32.jar -> resource { scheme: "hdfs" host: "localhost" port: 9000 file: "/user/ung0704/.sparkStaging/application_1796041929846_0008/akka-actor_2.12-2.5.32.jar" } size: 3544520 timestamp: 1796054286173 type: FILE visibility: PRIVATE
+    pyspark.zip -> resource { scheme: "hdfs" host: "localhost" port: 9000 file: "/user/ung0704/.sparkStaging/application_1796041929846_0008/pyspark.zip" } size: 2437297 timestamp: 1796054287596 type: FILE visibility: PRIVATE
+    config-1.4.2.jar -> resource { scheme: "hdfs" host: "localhost" port: 9000 file: "/user/ung0704/.sparkStaging/application_1796041929846_0008/config-1.4.2.jar" } size: 295444 timestamp: 1796054286146 type: FILE visibility: PRIVATE
+    threeten-extra-0.9.jar -> resource { scheme: "hdfs" host: "localhost" port: 9000 file: "/user/ung0704/.sparkStaging/application_1796041929846_0008/threeten-extra-0.9.jar" } size: 131045 timestamp: 1796054286154 type: FILE visibility: PRIVATE
+    __spark_libs__ -> resource { scheme: "hdfs" host: "localhost" port: 9000 file: "/user/ung0704/.sparkStaging/application_1796041929846_0008/__spark_libs__8524761810517810253.zip" } size: 338714690 timestamp: 1796054286112 type: ARCHIVE visibility: PRIVATE
+
+===============================================================================
+26/11/30 15:58:10 INFO ResourceProfile: Default ResourceProfile created, executor resources: Map(memoryOverhead -> name: memoryOverhead, amount: 1024, script: , vendor: , cores -> name: cores, amount: 2, script: , vendor: , memory -> name: memory, amount: 6144, script: , vendor: , offHeap -> name: offHeap, amount: 0, script: , vendor: ), task resources: Map(cpus -> name: cpus, amount: 1.0)
+26/11/30 15:58:10 INFO YarnAllocator: Resource profile 0 doesn't exist, adding it
+26/11/30 15:58:10 INFO Configuration: resource-types.xml not found
+26/11/30 15:58:10 INFO ResourceUtils: Unable to find 'resource-types.xml'.
+26/11/30 15:58:10 INFO YarnAllocator: Will request 1 executor container(s) for  ResourceProfile Id: 0, each with 2 core(s) and 7168 MB memory. with custom resources: <memory:7168, vCores:2>
+26/11/30 15:58:10 INFO YarnAllocator: Submitted 1 unlocalized container requests.
+26/11/30 15:58:10 INFO ApplicationMaster: Started progress reporter thread with (heartbeat : 3000, initial allocation : 200) intervals
+26/11/30 15:58:12 INFO YarnAllocator: Launching container container_1796041929846_0008_01_000002 on host daeung0704 for executor with ID 1 for ResourceProfile Id 0
+26/11/30 15:58:12 INFO YarnAllocator: Received 1 containers from YARN, launching executors on 1 of them.
+26/11/30 15:59:28 INFO ApplicationMaster$AMEndpoint: Driver terminated or disconnected! Shutting down. 192.168.64.2:46583
+26/11/30 15:59:28 INFO ApplicationMaster$AMEndpoint: Driver terminated or disconnected! Shutting down. 192.168.64.2:46583
+26/11/30 15:59:28 INFO ApplicationMaster: Final app status: SUCCEEDED, exitCode: 0
+26/11/30 15:59:28 INFO ApplicationMaster: Unregistering ApplicationMaster with SUCCEEDED
+26/11/30 15:59:28 INFO AMRMClientImpl: Waiting for application to be successfully unregistered.
+26/11/30 15:59:28 INFO ApplicationMaster: Deleting staging directory hdfs://localhost:9000/user/ung0704/.sparkStaging/application_1796041929846_0008
+26/11/30 15:59:28 INFO ShutdownHookManager: Shutdown hook called

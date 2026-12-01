@@ -1,0 +1,144 @@
+{
+  "workload": "uc10",
+  "raw_dir": "/home/ung0704/tpcx-ai-team3/kit/output/m3/sf3/uc10",
+  "training": {
+    "financial_account": {
+      "rows": 14577,
+      "unique_keys": 13876,
+      "duplicate_key_rows": 701,
+      "keys_with_multiplicity_gt1": 678,
+      "max_key_multiplicity": 3,
+      "bytes": 208803
+    },
+    "financial_transactions": {
+      "rows": 15160080,
+      "unique_transaction_ids": 15159988,
+      "duplicate_transaction_id_rows": 92,
+      "expected_join_rows": 16664399,
+      "unmatched_rows_inner_join_drops": 0,
+      "expected_join_expansion_ratio": 1.099228961852444,
+      "rows_by_sender_account_multiplicity": {
+        "1": 13727259,
+        "2": 1361323,
+        "3": 71498
+      },
+      "bytes": 1206879950,
+      "fraud_rows": 749900,
+      "fraud_ratio": 0.049465438177107246
+    },
+    "hdfs_bytes": 1207088753
+  },
+  "serving": {
+    "financial_account": {
+      "rows": 1458,
+      "unique_keys": 1385,
+      "duplicate_key_rows": 73,
+      "keys_with_multiplicity_gt1": 71,
+      "max_key_multiplicity": 3,
+      "bytes": 19512
+    },
+    "financial_transactions": {
+      "rows": 1516320,
+      "unique_transaction_ids": 1516320,
+      "duplicate_transaction_id_rows": 0,
+      "expected_join_rows": 1673075,
+      "unmatched_rows_inner_join_drops": 0,
+      "expected_join_expansion_ratio": 1.1033785744433893,
+      "rows_by_sender_account_multiplicity": {
+        "1": 1365898,
+        "2": 144089,
+        "3": 6333
+      },
+      "bytes": 115473543
+    },
+    "hdfs_bytes": 115493055
+  },
+  "scoring": {
+    "financial_account": {
+      "rows": 1000,
+      "unique_keys": 953,
+      "duplicate_key_rows": 47,
+      "keys_with_multiplicity_gt1": 46,
+      "max_key_multiplicity": 3,
+      "bytes": 13004
+    },
+    "financial_transactions": {
+      "rows": 1040000,
+      "unique_transaction_ids": 1040000,
+      "duplicate_transaction_id_rows": 0,
+      "expected_join_rows": 1140292,
+      "unmatched_rows_inner_join_drops": 0,
+      "expected_join_expansion_ratio": 1.0964346153846154,
+      "rows_by_sender_account_multiplicity": {
+        "1": 942801,
+        "2": 94106,
+        "3": 3093
+      },
+      "bytes": 79445169
+    },
+    "hdfs_bytes": 79458173,
+    "labels": {
+      "rows": 1040000,
+      "fraud_rows": 520203,
+      "fraud_ratio": 0.5001951923076923,
+      "unique_ids": 1040000
+    },
+    "labels_file_bytes": 15484250
+  },
+  "transaction_id_overlap_training_serving": 18,
+  "transaction_id_overlap_training_scoring": 13,
+  "hdfs_model_bytes": 5155,
+  "serving_predictions": {
+    "rows": 1673075,
+    "unique_ids": 1516320,
+    "duplicate_id_rows": 156755,
+    "ids_with_conflicting_predictions": 273,
+    "missing_input_ids": 0,
+    "unexpected_ids": 0,
+    "input_rows": 1516320,
+    "output_input_row_ratio": 1.1033785744433893,
+    "expected_join_rows": 1673075,
+    "actual_equals_expected_join_cardinality": true,
+    "one_to_one": false,
+    "predicted_fraud_ratio": 0.035254247418675194,
+    "bytes": 28256904
+  },
+  "scoring_predictions": {
+    "rows": 1140292,
+    "unique_ids": 1040000,
+    "duplicate_id_rows": 100292,
+    "ids_with_conflicting_predictions": 888,
+    "missing_input_ids": 0,
+    "unexpected_ids": 0,
+    "input_rows": 1040000,
+    "output_input_row_ratio": 1.0964346153846154,
+    "expected_join_rows": 1140292,
+    "actual_equals_expected_join_cardinality": true,
+    "one_to_one": false,
+    "predicted_fraud_ratio": 0.3223814601873906,
+    "bytes": 19258058
+  },
+  "scoring_quality": {
+    "joined_label_prediction_rows": 1140292,
+    "accuracy_recomputed_on_joined_rows": 0.8161172752242408,
+    "accuracy_first_prediction_per_id_diagnostic_only": 0.8158086538461539,
+    "confusion_matrix_tn_fp_fn_tp": [
+      566538,
+      3535,
+      206145,
+      364074
+    ],
+    "precision_fraud": 0.9903838045314451,
+    "recall_fraud": 0.638481004666628,
+    "kit_metric": {
+      "metric": "accuracy_score",
+      "value": 0.8161172752242408,
+      "threshold": 0.7,
+      "larger_is_better": true,
+      "threshold_met": true,
+      "labels": "/home/ung0704/tpcx-ai-team3/kit/output/m3/sf3/uc10/scoring/financial_transactions_labels.csv",
+      "predictions": "/home/ung0704/tpcx-ai-team3/results/uc10/sf3/run-001/predictions/scoring_predictions.csv"
+    }
+  },
+  "interpretation_note": "Kit accuracy is computed by the Kit scoring() inner merge of labels and predictions on transactionID; duplicated prediction rows (from duplicate account keys) are counted multiple times, so the Kit accuracy is not a 1:1 per-transaction accuracy."
+}

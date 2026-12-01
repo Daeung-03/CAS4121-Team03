@@ -1,0 +1,6 @@
+tensorflow 2.15.1
+tensorflow-metal 1.1.0
+keras 2.15.0
+numpy 1.26.4
+pyarrow 16.1.0
+Python 3.11.5

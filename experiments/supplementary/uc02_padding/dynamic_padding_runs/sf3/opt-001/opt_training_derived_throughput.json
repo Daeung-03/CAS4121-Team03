@@ -1,0 +1,19 @@
+{
+  "run": "uc02/sf3/opt-001",
+  "source": "opt_training.json (trainer v1, uc02_opt_train.v1_used_for_sf3_opt-001.py)",
+  "why": "v1 computed samples_per_s_excl_first with one epoch of samples over 25 epochs of step time (recorded 0.132, wrong). Values below are recomputed from the recorded fields; the original file is not modified.",
+  "train_samples_per_epoch": 629,
+  "epochs": 25,
+  "steps_per_epoch": 79,
+  "steps_run": 1975,
+  "train_samples_processed": 15725,
+  "step_s_mean_excl_first_recorded": 2.386,
+  "train_step_seconds_sum_excl_first_derived": 4710.0,
+  "train_samples_per_s_steps_only_excl_first_derived": 3.337,
+  "train_samples_per_s_fit_wall_derived": 3.076,
+  "fit_seconds_recorded": 5111.78,
+  "non_step_seconds_in_fit_derived": 401.8,
+  "non_step_note": "fit wall minus timed training steps (excl. first) = first step (graph build) + 25 validation passes (169 samples each) + tf.data/Keras overhead",
+  "precision_note": "step_s_mean_excl_first was stored rounded to 3 decimals; derived sums carry about +-1 s error",
+  "label": "DERIVED from measured values"
+}

@@ -1,0 +1,5 @@
+rows=798 train=629 val=169 max_timesteps=338 load_s=2.1
+devices: [PhysicalDevice(name='/physical_device:CPU:0', device_type='CPU'), PhysicalDevice(name='/physical_device:GPU:0', device_type='GPU')]
+79/79 - 814s - loss: 67.9226 - val_loss: 51.1967 - 814s/epoch - 10s/step
+history: {'loss': [67.9226], 'val_loss': [51.1967]}
+device=gpu fit_seconds=814.3

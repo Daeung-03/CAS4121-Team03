@@ -1,0 +1,62 @@
+getResouceBaseLocations() missing resource location folder: plugins
+########################################################################################################################
+                                               PDGF v2.6_#486b9c23_b4206
+                                           Parallel Data Generation Framework
+               (c)bankmark UG (haftungsbeschraenkt), Frank M., Danisch M., Rabl T. http://www.bankmark.de
+########################################################################################################################
+                                                  License information
+                                        End user license for ADABench Benchmark
+All rights reserved. bankmark UG (haftungsbeschraenkt). By using this software you have agreed to the terms and
+conditions specified in the PDGF license agreement.
+########################################################################################################################
+for a command overview start with commandline parameter: -help
+or type "help" in the built in shell: PDGF:> 
+
+unknown command: -l
+
+unknown command: -l
+
+set property 'SF' from -notSet- to: 1.0
+Set default output path to:"/m3/data/sf1/uc10/scoring/"
+set property 'SF_TRAINING' from -notSet- to: 0.5
+set property 'MY_SEED' from -notSet- to: 1234.0
+set property 'includeLabels' from -notSet- to: 2.0
+set property 'TTVF' from -notSet- to: 0.10000000149011612
+5:<schema name="predictiveanalytics" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="structure/pdgfSchema.xsd">10:<property name="MY_SEED" type="long"> '4.23456789E9' is overridden by value: '1234.0' .This happens if the property is manually set by the user via command line argument or was already defined in config file in a line before this line..
+5:<schema name="predictiveanalytics" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="structure/pdgfSchema.xsd">11:<property name="TTVF" type="double"> '1.0' is overridden by value: '0.10000000149011612' .This happens if the property is manually set by the user via command line argument or was already defined in config file in a line before this line..
+5:<schema name="predictiveanalytics" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="structure/pdgfSchema.xsd">12:<property name="includeLabels" type="double"> '1.0' is overridden by value: '2.0' .This happens if the property is manually set by the user via command line argument or was already defined in config file in a line before this line..
+Loading generic Plugin:pdgf.generator.FaceImagePlugin
+Loading generic Plugin:pdgf.generator.SpeechPlugin
+5:<schema name="predictiveanalytics" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="structure/pdgfSchema.xsd">21:<property name="SF" type="double"> '1.0' is overridden by value: '1.0' .This happens if the property is manually set by the user via command line argument or was already defined in config file in a line before this line..
+5:<schema name="predictiveanalytics" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="structure/pdgfSchema.xsd">22:<property name="SF_TRAINING" type="double"> '1.0' is overridden by value: '0.5' .This happens if the property is manually set by the user via command line argument or was already defined in config file in a line before this line..
+11:<generation>13:<property name="includeLabels" type="double"> '1.0' is overridden by value: '2.0' .This happens if the property is manually set by the user via command line argument or was already defined in config file in a line before this line..
+Parsing <schema> config file.. successful
+All required configuration files are loaded. You may start the generation process.
+Selected generation mode: Generating only tables: 'financial_account','financial_transactions'
+Initializing system...
+ Worker count was not specified. Detected 4 available processors and start now same amount of workers
+SLF4J: Class path contains multiple SLF4J bindings.
+SLF4J: Found binding in [jar:file:/work/tpcx-ai-v2.0.0/lib/pdgf/extlib/FaceImage.jar!/org/slf4j/impl/StaticLoggerBinder.class]
+SLF4J: Found binding in [jar:file:/work/tpcx-ai-v2.0.0/lib/pdgf/extlib/SpeechPlugin.jar!/org/slf4j/impl/StaticLoggerBinder.class]
+SLF4J: See http://www.slf4j.org/codes.html#multiple_bindings for an explanation.
+SLF4J: Actual binding is of type [org.slf4j.helpers.NOPLoggerFactory]
+Cloning data structures for parallelization...
+Clone time 0H0M3S53ms
+initialized 0H0M13S399ms
+Starting data generation proccess...
+Startuptime: 0H0M16S264ms
+FileChannelProvider is: pdgf.util.io.fileWriter.OutputFileWriter$DefaultFileChannelProvider
+
+generating 1/2 "financial_account"	  rows: 1-1000 of 1000
+finished  1/2 "financial_account"	  in: 0H0M0S69ms total size: 12.8 KiB average speed: 185.6 KiB/s
+
+generating 2/2 "financial_transactions"	  rows: 1-1040000 of 1040000
+finished  2/2 "financial_transactions"	  in: 0H0M6S47ms total size: 90.7 MiB average speed: 15.0 MiB/s
+All work done
+Data generation finished successfully
+Statistics  
+=========
+Overall time	0H0M6S154ms
+Generated	90.7 MiB
+Speed		14.7 MiB/s
+

@@ -1,0 +1,128 @@
+--- kit/driver/config/default-spark3.yaml
++++ config/kit-spark3-base.yaml
+@@ -58,44 +58,46 @@
+ 
+ workload:
+   # global definitions
+-  engine_base : "spark3-submit
++  engine_base : "spark-submit
+     --conf spark.executor.extraJavaOptions='-Xss128m'
+     --conf spark.executorEnv.NUMBA_CACHE_DIR=/tmp
+     --conf spark.kryoserializer.buffer.max=1g
+     --conf spark.rpc.message.maxSize=1024
+     --deploy-mode client
+     --driver-java-options '-Xss128m'
+-    --driver-memory 10g
++    --driver-memory 2g
+     --master yarn"
+     
+   engine_executable: &ENGINE "$engine_base
+     --num-executors 1
+-    --executor-cores 5
+-    --executor-memory 40g
+-    --conf spark.executor.memoryOverhead=4g
+-    --jars '$tpcxai_home/lib/config-1.4.2.jar,$tpcxai_home/lib/threeten-extra-0.9.jar,$tpcxai_home/lib/scala_2.12/*.jar'"
++    --executor-cores 2
++    --executor-memory 6g
++    --conf spark.executor.memoryOverhead=1g
++    --jars '$tpcxai_home/lib/config-1.4.2.jar,$tpcxai_home/lib/threeten-extra-0.9.jar,$tpcxai_home/lib/scala_2.12/akka-actor_2.12-2.5.32.jar,$tpcxai_home/lib/scala_2.12/scallop_2.12-4.1.0.jar,$tpcxai_home/lib/scala_2.12/sparkts_2.12-0.4.1.jar,$tpcxai_home/lib/scala_2.12/xgboost4j-spark_2.12-1.5.0.jar,$tpcxai_home/lib/scala_2.12/xgboost4j_2.12-1.5.0.jar'"
+     
+   engine_executable_dl2: &ENGINE_DL2 "$engine_base
+     --num-executors 1
+     --executor-cores 1
+-    --executor-memory 40g
+-    --conf spark.executor.memoryOverhead=4g
+-    --jars '$tpcxai_home/lib/config-1.4.2.jar,$tpcxai_home/lib/threeten-extra-0.9.jar,$tpcxai_home/lib/scala_2.12/*.jar'"
++    --executor-memory 6g
++    --conf spark.executor.memoryOverhead=1g
++    --conf spark.default.parallelism=1
++    --conf spark.sql.shuffle.partitions=1
++    --jars '$tpcxai_home/lib/config-1.4.2.jar,$tpcxai_home/lib/threeten-extra-0.9.jar,$tpcxai_home/lib/scala_2.12/akka-actor_2.12-2.5.32.jar,$tpcxai_home/lib/scala_2.12/scallop_2.12-4.1.0.jar,$tpcxai_home/lib/scala_2.12/sparkts_2.12-0.4.1.jar,$tpcxai_home/lib/scala_2.12/xgboost4j-spark_2.12-1.5.0.jar,$tpcxai_home/lib/scala_2.12/xgboost4j_2.12-1.5.0.jar'"
+     
+   engine_executable_dl5: &ENGINE_DL5 "$engine_base
+     --num-executors 1
+     --executor-cores 1
+-    --executor-memory 40g
+-    --conf spark.executor.memoryOverhead=4g
+-    --jars '$tpcxai_home/lib/config-1.4.2.jar,$tpcxai_home/lib/threeten-extra-0.9.jar,$tpcxai_home/lib/scala_2.12/*.jar'"
++    --executor-memory 6g
++    --conf spark.executor.memoryOverhead=1g
++    --jars '$tpcxai_home/lib/config-1.4.2.jar,$tpcxai_home/lib/threeten-extra-0.9.jar,$tpcxai_home/lib/scala_2.12/akka-actor_2.12-2.5.32.jar,$tpcxai_home/lib/scala_2.12/scallop_2.12-4.1.0.jar,$tpcxai_home/lib/scala_2.12/sparkts_2.12-0.4.1.jar,$tpcxai_home/lib/scala_2.12/xgboost4j-spark_2.12-1.5.0.jar,$tpcxai_home/lib/scala_2.12/xgboost4j_2.12-1.5.0.jar'"
+     
+   engine_executable_9: &SERVING_9 "$engine_base
+     --num-executors 1
+-    --executor-cores 5
+-    --executor-memory 40g
+-    --conf spark.executor.memoryOverhead=4g
++    --executor-cores 2
++    --executor-memory 6g
++    --conf spark.executor.memoryOverhead=1g
+     --conf spark.task.cpus=1
+-    --jars '$tpcxai_home/lib/config-1.4.2.jar,$tpcxai_home/lib/threeten-extra-0.9.jar,$tpcxai_home/lib/scala_2.12/*.jar'"
++    --jars '$tpcxai_home/lib/config-1.4.2.jar,$tpcxai_home/lib/threeten-extra-0.9.jar,$tpcxai_home/lib/scala_2.12/akka-actor_2.12-2.5.32.jar,$tpcxai_home/lib/scala_2.12/scallop_2.12-4.1.0.jar,$tpcxai_home/lib/scala_2.12/sparkts_2.12-0.4.1.jar,$tpcxai_home/lib/scala_2.12/xgboost4j-spark_2.12-1.5.0.jar,$tpcxai_home/lib/scala_2.12/xgboost4j_2.12-1.5.0.jar'"
+ 
+   datagen_template: "java -jar $pdgf -ns -sf $scale_factor -s $table"
+   training_template: &TRAINING_TEMPLATE "$training_engine --class $name lib/workload-assembly_2.11-0.1.jar --stage training --workdir $output $input/$file"
+@@ -106,7 +108,7 @@
+   scoring_data_url: &SCORING_DATA_URL "output/raw_data/scoring"
+   datagen_datastore: *LOCAL_FS
+   # general/ benchmark-wide configuration parameters
+-  pdgf_node_parallel: True
++  pdgf_node_parallel: False
+   pdgf_home: "lib/pdgf"
+   raw_data_url: "output/raw_data"
+   temp_dir: '/tmp/tpcxai'
+@@ -141,22 +143,22 @@
+       training_engine: *ENGINE_DL2
+       serving_engine: *ENGINE
+       # data stores
+-      training_datastore: *HDFS   # for storing the training data
+-      model_datastore: *HDFS      # for storing the trained models
+-      serving_datastore: *HDFS    # for storing the serving data
+-      output_datastore: *HDFS     # for storing the final output
++      training_datastore: *HDFS_LOCAL   # for storing the training data
++      model_datastore: *HDFS_LOCAL      # for storing the trained models
++      serving_datastore: *HDFS_LOCAL    # for storing the serving data
++      output_datastore: *HDFS_LOCAL     # for storing the final output
+       # templates
+       datagen_template: "java -jar $pdgf -ns -sf $scale_factor -s $table"
+-      training_template: "$training_engine $tpcxai_home/workload/spark3/pyspark/workload-pyspark/$name --stage training --epochs 25 --batch 32 --executor_cores_horovod 1 --task_cpus_horovod 1 --workdir $output '$input/$file' $input/CONVERSATION_AUDIO.seq"
++      training_template: "$training_engine $tpcxai_home/workload/spark3/pyspark/workload-pyspark/$name --stage training --epochs 25 --batch 8 --executor_cores_horovod 1 --task_cpus_horovod 1 --workdir $output '$input/$file' $input/CONVERSATION_AUDIO.seq"
+       serving_template: "$serving_engine $tpcxai_home/workload/spark3/pyspark/workload-pyspark/$name --stage serving --batch 32 --workdir $model --output $output/$phase '$input/$file' $input/CONVERSATION_AUDIO.seq"
+       serving_throughput_template: "$serving_engine $tpcxai_home/workload/spark3/pyspark/workload-pyspark/$name --stage serving --batch 32 --workdir $model --output $output/$stream '$input/$file' $input/CONVERSATION_AUDIO.seq"
+       # URLs
+       training_data_url: *TRAINING_DATA_URL
+       serving_data_url: *SERVING_DATA_URL
+       scoring_data_url: *SCORING_DATA_URL
+-      model_url: "output/model/uc02"
+-      output_url: "output/output/uc02"
+-      scoring_output_url: "output/scoring/uc02"
++      model_url: "output/model/uc02_sf1_batch8_20261110"
++      output_url: "output/output/uc02_sf1_batch8_20261110"
++      scoring_output_url: "output/scoring/uc02_sf1_batch8_20261110"
+       working_dir: "/tmp"
+     3:
+       # general
+@@ -332,15 +334,15 @@
+       training_engine: *ENGINE
+       serving_engine: *ENGINE
+       # data stores
+-      training_datastore: *HDFS   # for storing the training data
+-      model_datastore: *HDFS      # for storing the trained models
+-      serving_datastore: *HDFS    # for storing the serving data
+-      output_datastore: *HDFS     # for storing the final output
++      training_datastore: *HDFS_LOCAL   # for storing the training data
++      model_datastore: *HDFS_LOCAL      # for storing the trained models
++      serving_datastore: *HDFS_LOCAL    # for storing the serving data
++      output_datastore: *HDFS_LOCAL     # for storing the final output
+       # templates
+       datagen_template: "java -jar $pdgf -ns -sf $scale_factor -s $table"
+-      training_template: "$training_engine --class $name lib/workload-assembly-0.1.jar --stage training --workdir $output $input/financial_account.csv $input/financial_transactions.csv"
+-      serving_template: "$serving_engine --class $name lib/workload-assembly-0.1.jar --stage serving --workdir $model --output $output/$phase $input/financial_account.csv $input/financial_transactions.csv"
+-      serving_throughput_template: "$serving_engine --class $name lib/workload-assembly-0.1.jar --stage serving --workdir $model --output $output/$stream $input/financial_account.csv $input/financial_transactions.csv"
++      training_template: "$training_engine --class $name lib/workload-assembly_2.12-0.1.jar --stage training --workdir $output $input/financial_account.csv $input/financial_transactions.csv"
++      serving_template: "$serving_engine --class $name lib/workload-assembly_2.12-0.1.jar --stage serving --workdir $model --output $output/$phase $input/financial_account.csv $input/financial_transactions.csv"
++      serving_throughput_template: "$serving_engine --class $name lib/workload-assembly_2.12-0.1.jar --stage serving --workdir $model --output $output/$stream $input/financial_account.csv $input/financial_transactions.csv"
+       # URLs
+       training_data_url: *TRAINING_DATA_URL
+       serving_data_url: *SERVING_DATA_URL

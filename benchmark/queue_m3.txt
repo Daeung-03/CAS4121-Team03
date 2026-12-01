@@ -1,0 +1,17 @@
+# Milestone 3 final experiment set (one run per condition), for benchmark/run_queue.sh.
+# Each line = arguments of benchmark/run_benchmark.py. Run IDs match experiments/runs/.
+# Prerequisites: raw data of every SF in <kit>/output/m3/sf<N>/<workload>/ and the UC02 holdout in
+# <kit>/output/m3/holdout/uc02-holdout-m3/ (benchmark/transfer_data.sh). Existing run directories are never overwritten,
+# so use new run IDs to repeat an experiment.
+#
+# UC10 data scalability (about 2-6 min each)
+--workload uc10 --sf 1 --run-id run-001 --stages load,scoring_load,training,serving,scoring,validate --timeout 7200
+--workload uc10 --sf 3 --run-id run-001 --stages load,scoring_load,training,serving,scoring,validate --timeout 7200
+--workload uc10 --sf 10 --run-id run-001 --stages load,scoring_load,training,serving,scoring,validate --timeout 7200
+# UC10 supplementary resource test at SF3: executor cores 1 and 4 (2 cores = run-001 above)
+--workload uc10 --sf 3 --run-id res-c1-001 --executor-cores 1 --stages training,serving --tag resource-cores-1 --timeout 3600
+--workload uc10 --sf 3 --run-id res-c4-001 --executor-cores 4 --stages training,serving --tag resource-cores-4 --timeout 3600
+# UC02 data scalability with the unmodified Kit UseCase02.py (Training about 1.4 h / 3.0 h / 8.3 h)
+--workload uc02 --sf 1 --run-id kit-001 --stages load,scoring_load,training,serving,scoring,holdout,validate --tag kit-default
+--workload uc02 --sf 3 --run-id kit-003 --stages load,scoring_load,training,serving,scoring,holdout,validate --tag kit-default
+--workload uc02 --sf 10 --run-id kit-001 --stages load,scoring_load,training,serving,scoring,holdout,validate --tag kit-default

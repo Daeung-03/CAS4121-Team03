@@ -1,0 +1,6 @@
+
+##### 2026-12-01T16:39:46.211+00:00 cwd=/home/ung0704/tpcx-ai-team3/kit
+##### /home/ung0704/tpcx-ai-team3/kit/lib/python-venv/bin/python /home/ung0704/tpcx-ai-team3/benchmark/collect_metrics.py --run-dir /home/ung0704/tpcx-ai-team3/results/uc02/sf1/kit-001
+resource rows=8 spark apps=5 internal timers=12
+
+##### exit=0 wall=0.190s

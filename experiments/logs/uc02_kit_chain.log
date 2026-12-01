@@ -1,0 +1,90 @@
+[2026-11-30T16:46:42Z] KIT START sf10
+[2026-11-30T16:46:42.595+00:00] START uc02 sf10 kit-001 stages=load,scoring_load,training,serving,scoring,holdout,validate dir=/home/ung0704/tpcx-ai-team3/results/uc02/sf10/kit-001
+[2026-11-30T16:46:42.666+00:00] uc02 sf10 kit-001 load/drop_caches: success rc=0 wall=0.1s
+[2026-11-30T16:46:57.655+00:00] uc02 sf10 kit-001 load/kit_driver_LOADING: success rc=0 wall=14.9s kit_work=9.9s
+[2026-11-30T16:46:57.994+00:00] uc02 sf10 kit-001 scoring_load/drop_caches: success rc=0 wall=0.3s
+[2026-11-30T16:47:02.169+00:00] uc02 sf10 kit-001 scoring_load/create+load_hdfs: success rc=0 wall=4.2s
+[2026-11-30T16:47:02.221+00:00] uc02 sf10 kit-001 training/drop_caches: success rc=0 wall=0.1s
+[2026-12-01T01:04:51.274+00:00] uc02 sf10 kit-001 training/kit_driver_TRAINING: success rc=0 wall=29869.0s kit_work=29865.0s
+[2026-12-01T01:04:52.947+00:00] uc02 sf10 kit-001 serving/drop_caches: success rc=0 wall=1.7s
+[2026-12-01T01:07:24.979+00:00] uc02 sf10 kit-001 serving/kit_driver_SERVING: success rc=0 wall=152.0s kit_work=147.8s
+[2026-12-01T01:07:26.175+00:00] uc02 sf10 kit-001 serving/download_predictions: success rc=0 wall=1.2s
+[2026-12-01T01:07:26.338+00:00] uc02 sf10 kit-001 scoring/drop_caches: success rc=0 wall=0.2s
+[2026-12-01T01:09:01.638+00:00] uc02 sf10 kit-001 scoring/inference: success rc=0 wall=95.3s
+[2026-12-01T01:09:03.223+00:00] uc02 sf10 kit-001 scoring/download_predictions: success rc=0 wall=1.6s
+[2026-12-01T01:09:04.223+00:00] uc02 sf10 kit-001 scoring/kit_metric: success rc=0 wall=1.0s
+[2026-12-01T01:09:04.328+00:00] uc02 sf10 kit-001 holdout/drop_caches: success rc=0 wall=0.1s
+[2026-12-01T01:09:08.584+00:00] uc02 sf10 kit-001 holdout_load/create+load_hdfs: success rc=0 wall=4.3s
+[2026-12-01T01:09:08.659+00:00] uc02 sf10 kit-001 holdout/drop_caches: success rc=0 wall=0.1s
+[2026-12-01T01:10:42.186+00:00] uc02 sf10 kit-001 holdout/inference: success rc=0 wall=93.5s
+[2026-12-01T01:10:43.595+00:00] uc02 sf10 kit-001 holdout/download_predictions: success rc=0 wall=1.4s
+[2026-12-01T01:10:44.540+00:00] uc02 sf10 kit-001 holdout/kit_metric: success rc=0 wall=0.9s
+[2026-12-01T01:10:51.692+00:00] uc02 sf10 kit-001 validate/integrity_quality: success rc=0 wall=7.2s
+[2026-12-01T01:10:51.983+00:00] END uc02 sf10 kit-001 failed=False
+[2026-12-01T01:10:52Z] KIT sf10 EXIT rc=0
+[2026-12-01T01:10:52Z] KIT START sf3
+[2026-12-01T01:10:52.240+00:00] START uc02 sf3 kit-001 stages=load,scoring_load,training,serving,scoring,holdout,validate dir=/home/ung0704/tpcx-ai-team3/results/uc02/sf3/kit-001
+[2026-12-01T01:10:52.301+00:00] uc02 sf3 kit-001 load/drop_caches: success rc=0 wall=0.1s
+[2026-12-01T01:11:03.931+00:00] uc02 sf3 kit-001 load/kit_driver_LOADING: success rc=0 wall=11.5s kit_work=7.0s
+[2026-12-01T01:11:04.013+00:00] uc02 sf3 kit-001 scoring_load/drop_caches: success rc=0 wall=0.1s
+[2026-12-01T01:11:08.196+00:00] uc02 sf3 kit-001 scoring_load/create+load_hdfs: success rc=0 wall=4.2s
+[2026-12-01T01:11:08.258+00:00] uc02 sf3 kit-001 training/drop_caches: success rc=0 wall=0.1s
+[2026-12-01T02:33:56Z] NOTE sf3 kit-001 ABORTED at epoch 8 (T7 USB disconnect -> VM crash/reboot 02:31 UTC); rerun as kit-002
+[2026-12-01T02:33:56Z] KIT START sf3 kit-002
+[2026-12-01T02:33:56.526+00:00] START uc02 sf3 kit-002 stages=load,scoring_load,training,serving,scoring,holdout,validate dir=/home/ung0704/tpcx-ai-team3/results/uc02/sf3/kit-002
+[2026-12-01T02:33:56.575+00:00] uc02 sf3 kit-002 load/drop_caches: success rc=0 wall=0.0s
+[2026-12-01T02:34:14.547+00:00] uc02 sf3 kit-002 load/kit_driver_LOADING: success rc=0 wall=17.8s kit_work=11.9s
+[2026-12-01T02:34:14.625+00:00] uc02 sf3 kit-002 scoring_load/drop_caches: success rc=0 wall=0.1s
+[2026-12-01T02:34:20.586+00:00] uc02 sf3 kit-002 scoring_load/create+load_hdfs: success rc=0 wall=6.0s
+[2026-12-01T02:34:20.655+00:00] uc02 sf3 kit-002 training/drop_caches: success rc=0 wall=0.1s
+[2026-12-01T02:36:47Z] NOTE sf3 kit-002 STOPPED by user request during training (host had to be moved; could not finish in time). Kept as failure record; next attempt kit-003
+[2026-12-01T11:26:29Z] KIT START sf3 kit-003
+[2026-12-01T11:26:29.210+00:00] START uc02 sf3 kit-003 stages=load,scoring_load,training,serving,scoring,holdout,validate dir=/home/ung0704/tpcx-ai-team3/results/uc02/sf3/kit-003
+[2026-12-01T11:26:29.274+00:00] uc02 sf3 kit-003 load/drop_caches: success rc=0 wall=0.1s
+[2026-12-01T11:26:41.334+00:00] uc02 sf3 kit-003 load/kit_driver_LOADING: success rc=0 wall=11.9s kit_work=7.4s
+[2026-12-01T11:26:41.452+00:00] uc02 sf3 kit-003 scoring_load/drop_caches: success rc=0 wall=0.1s
+[2026-12-01T11:26:45.446+00:00] uc02 sf3 kit-003 scoring_load/create+load_hdfs: success rc=0 wall=4.0s
+[2026-12-01T11:26:45.491+00:00] uc02 sf3 kit-003 training/drop_caches: success rc=0 wall=0.0s
+[2026-12-01T14:26:56.482+00:00] uc02 sf3 kit-003 training/kit_driver_TRAINING: success rc=0 wall=10811.0s kit_work=10807.7s
+[2026-12-01T14:26:58.015+00:00] uc02 sf3 kit-003 serving/drop_caches: success rc=0 wall=1.5s
+[2026-12-01T14:28:35.732+00:00] uc02 sf3 kit-003 serving/kit_driver_SERVING: success rc=0 wall=97.7s kit_work=93.9s
+[2026-12-01T14:28:36.831+00:00] uc02 sf3 kit-003 serving/download_predictions: success rc=0 wall=1.1s
+[2026-12-01T14:28:37.075+00:00] uc02 sf3 kit-003 scoring/drop_caches: success rc=0 wall=0.2s
+[2026-12-01T14:30:08.680+00:00] uc02 sf3 kit-003 scoring/inference: success rc=0 wall=91.6s
+[2026-12-01T14:30:10.161+00:00] uc02 sf3 kit-003 scoring/download_predictions: success rc=0 wall=1.5s
+[2026-12-01T14:30:11.147+00:00] uc02 sf3 kit-003 scoring/kit_metric: success rc=0 wall=1.0s
+[2026-12-01T14:30:11.333+00:00] uc02 sf3 kit-003 holdout/drop_caches: success rc=0 wall=0.2s
+[2026-12-01T14:30:15.332+00:00] uc02 sf3 kit-003 holdout_load/create+load_hdfs: success rc=0 wall=4.0s
+[2026-12-01T14:30:15.401+00:00] uc02 sf3 kit-003 holdout/drop_caches: success rc=0 wall=0.1s
+[2026-12-01T14:31:40.322+00:00] uc02 sf3 kit-003 holdout/inference: success rc=0 wall=84.9s
+[2026-12-01T14:31:41.643+00:00] uc02 sf3 kit-003 holdout/download_predictions: success rc=0 wall=1.3s
+[2026-12-01T14:31:42.596+00:00] uc02 sf3 kit-003 holdout/kit_metric: success rc=0 wall=1.0s
+[2026-12-01T14:31:49.078+00:00] uc02 sf3 kit-003 validate/integrity_quality: success rc=0 wall=6.5s
+[2026-12-01T14:31:50.134+00:00] END uc02 sf3 kit-003 failed=False
+[2026-12-01T14:31:50Z] KIT sf3 EXIT rc=0
+[2026-12-01T14:31:50Z] KIT CHAIN DONE
+[2026-12-01T15:14:06Z] KIT START sf1 kit-001
+[2026-12-01T15:14:07.184+00:00] START uc02 sf1 kit-001 stages=load,scoring_load,training,serving,scoring,holdout,validate dir=/home/ung0704/tpcx-ai-team3/results/uc02/sf1/kit-001
+[2026-12-01T15:14:07.260+00:00] uc02 sf1 kit-001 load/drop_caches: success rc=0 wall=0.1s
+[2026-12-01T15:14:18.466+00:00] uc02 sf1 kit-001 load/kit_driver_LOADING: success rc=0 wall=11.1s kit_work=6.0s
+[2026-12-01T15:14:18.580+00:00] uc02 sf1 kit-001 scoring_load/drop_caches: success rc=0 wall=0.1s
+[2026-12-01T15:14:22.337+00:00] uc02 sf1 kit-001 scoring_load/create+load_hdfs: success rc=0 wall=3.8s
+[2026-12-01T15:14:22.386+00:00] uc02 sf1 kit-001 training/drop_caches: success rc=0 wall=0.0s
+[2026-12-01T16:35:35.832+00:00] uc02 sf1 kit-001 training/kit_driver_TRAINING: success rc=0 wall=4873.4s kit_work=4870.1s
+[2026-12-01T16:35:37.156+00:00] uc02 sf1 kit-001 serving/drop_caches: success rc=0 wall=1.3s
+[2026-12-01T16:36:55.984+00:00] uc02 sf1 kit-001 serving/kit_driver_SERVING: success rc=0 wall=78.8s kit_work=75.0s
+[2026-12-01T16:36:57.061+00:00] uc02 sf1 kit-001 serving/download_predictions: success rc=0 wall=1.1s
+[2026-12-01T16:36:57.187+00:00] uc02 sf1 kit-001 scoring/drop_caches: success rc=0 wall=0.1s
+[2026-12-01T16:38:13.983+00:00] uc02 sf1 kit-001 scoring/inference: success rc=0 wall=76.8s
+[2026-12-01T16:38:15.426+00:00] uc02 sf1 kit-001 scoring/download_predictions: success rc=0 wall=1.4s
+[2026-12-01T16:38:16.469+00:00] uc02 sf1 kit-001 scoring/kit_metric: success rc=0 wall=1.0s
+[2026-12-01T16:38:16.594+00:00] uc02 sf1 kit-001 holdout/drop_caches: success rc=0 wall=0.1s
+[2026-12-01T16:38:20.651+00:00] uc02 sf1 kit-001 holdout_load/create+load_hdfs: success rc=0 wall=4.1s
+[2026-12-01T16:38:20.723+00:00] uc02 sf1 kit-001 holdout/drop_caches: success rc=0 wall=0.1s
+[2026-12-01T16:39:36.619+00:00] uc02 sf1 kit-001 holdout/inference: success rc=0 wall=75.9s
+[2026-12-01T16:39:38.107+00:00] uc02 sf1 kit-001 holdout/download_predictions: success rc=0 wall=1.5s
+[2026-12-01T16:39:39.113+00:00] uc02 sf1 kit-001 holdout/kit_metric: success rc=0 wall=1.0s
+[2026-12-01T16:39:45.344+00:00] uc02 sf1 kit-001 validate/integrity_quality: success rc=0 wall=6.2s
+[2026-12-01T16:39:46.401+00:00] END uc02 sf1 kit-001 failed=False
+[2026-12-01T16:39:46Z] KIT sf1 EXIT rc=0
+[2026-12-01T16:39:46Z] KIT CHAIN DONE

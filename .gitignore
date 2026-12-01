@@ -1,0 +1,66 @@
+# ---------------------------------------------------------------------------
+# TPCx-AI Kit (obtain it from tpc.org under the TPC EULA) and files derived from it
+# ---------------------------------------------------------------------------
+/kit/
+/tpcx-ai-v2.0.0/
+TPCX-AI-Tool.zip
+/config/kit-spark3-*.yaml
+**/kit-config-*.yaml
+
+# Hadoop: only our four *-site.xml files are versioned; the rest of config/hadoop is copied from runtime/hadoop/etc/hadoop
+/config/hadoop/*
+!/config/hadoop/core-site.xml
+!/config/hadoop/hdfs-site.xml
+!/config/hadoop/mapred-site.xml
+!/config/hadoop/yarn-site.xml
+
+# ---------------------------------------------------------------------------
+# Runtimes, HDFS/YARN data, scratch (VM / host local)
+# ---------------------------------------------------------------------------
+/runtime/
+/downloads/
+/data/
+/.work/
+/experiments/STOP_QUEUE
+
+# ---------------------------------------------------------------------------
+# Experiment artefacts kept locally in experiments/ but not committed (see experiments/README.md)
+# ---------------------------------------------------------------------------
+/experiments/archive/
+/experiments/logs/host/
+/experiments/models/uc02/
+/experiments/datasets/data/
+/experiments/datasets/holdout-candidates/
+/experiments/datasets/holdout/*/CONVERSATION_AUDIO/
+/experiments/datasets/holdout/*/CONVERSATION_AUDIO*.csv
+/experiments/datasets/transfer/rsync-*.log
+/experiments/runs/uc10/**/predictions/
+*.parquet
+*.h5
+*.wav
+*.seq
+*.zip
+
+# ---------------------------------------------------------------------------
+# Environments, caches, OS / editor files
+# ---------------------------------------------------------------------------
+**/venv/
+**/*-venv/
+__pycache__/
+*.pyc
+.DS_Store
+.vscode/
+.idea/
+*.bak
+
+# ---------------------------------------------------------------------------
+# Documents and credentials
+# ---------------------------------------------------------------------------
+*.pdf
+*.docx
+~$*
+.env
+*.pem
+*.key
+id_rsa*
+id_ed25519*

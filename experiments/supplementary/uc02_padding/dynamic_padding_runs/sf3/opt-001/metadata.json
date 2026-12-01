@@ -1,0 +1,7 @@
+{"run_id": "opt-001", "workload": "uc02", "scale_factor": 3, "tag": "optimization-dynamic-padding",
+ "experiment_type": "OPTIMIZATION (not Kit Driver baseline)",
+ "training_script": "benchmark/uc02_opt/uc02_opt_train.py", "extra_args": "",
+ "input": "Kit Spark preprocessing output m3/sf3/uc02/run-001/model/tmp/preprocessed.parquet (MFCC parquet, same validation split)",
+ "kept": "Kit model graph, loss ctc_dummy/CTC, Adam lr 0.001, batch 8, 25 epochs, per-epoch validation",
+ "changed": "tf.data per-batch dynamic padding (length-sorted pools of 16 batches, batch order shuffled), no Horovod/petastorm/Spark in the training loop",
+ "drop_caches": true, "created": "2026-11-30T06:16:36Z", "host_note": "Colima stopped, RobloxStudio closed"}

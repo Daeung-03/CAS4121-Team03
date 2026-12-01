@@ -1,0 +1,1387 @@
+Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+26/11/30 12:34:02 INFO CoarseGrainedExecutorBackend: Started daemon with process name: 4940@daeung0704
+26/11/30 12:34:02 INFO SignalUtils: Registering signal handler for TERM
+26/11/30 12:34:02 INFO SignalUtils: Registering signal handler for HUP
+26/11/30 12:34:02 INFO SignalUtils: Registering signal handler for INT
+26/11/30 12:34:02 WARN Utils: Your hostname, daeung0704 resolves to a loopback address: 127.0.1.1; using 192.168.64.2 instead (on interface enp0s1)
+26/11/30 12:34:02 WARN Utils: Set SPARK_LOCAL_IP if you need to bind to another address
+26/11/30 12:34:02 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+26/11/30 12:34:02 INFO SecurityManager: Changing view acls to: ung0704
+26/11/30 12:34:02 INFO SecurityManager: Changing modify acls to: ung0704
+26/11/30 12:34:02 INFO SecurityManager: Changing view acls groups to: 
+26/11/30 12:34:02 INFO SecurityManager: Changing modify acls groups to: 
+26/11/30 12:34:02 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: ung0704; groups with view permissions: EMPTY; users with modify permissions: ung0704; groups with modify permissions: EMPTY
+26/11/30 12:34:02 INFO TransportClientFactory: Successfully created connection to /192.168.64.2:43285 after 25 ms (0 ms spent in bootstraps)
+26/11/30 12:34:02 INFO SecurityManager: Changing view acls to: ung0704
+26/11/30 12:34:02 INFO SecurityManager: Changing modify acls to: ung0704
+26/11/30 12:34:02 INFO SecurityManager: Changing view acls groups to: 
+26/11/30 12:34:02 INFO SecurityManager: Changing modify acls groups to: 
+26/11/30 12:34:02 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: ung0704; groups with view permissions: EMPTY; users with modify permissions: ung0704; groups with modify permissions: EMPTY
+26/11/30 12:34:02 INFO TransportClientFactory: Successfully created connection to /192.168.64.2:43285 after 1 ms (0 ms spent in bootstraps)
+26/11/30 12:34:02 INFO DiskBlockManager: Created local directory at /home/ung0704/tpcx-ai-team3/data/yarn/local/usercache/ung0704/appcache/application_1796041929846_0001/blockmgr-363ac4e5-af3d-4b81-a41f-2f6eb68dce05
+26/11/30 12:34:02 INFO MemoryStore: MemoryStore started with capacity 3.0 GiB
+26/11/30 12:34:02 INFO YarnCoarseGrainedExecutorBackend: Connecting to driver: spark://CoarseGrainedScheduler@192.168.64.2:43285
+26/11/30 12:34:02 INFO ResourceUtils: ==============================================================
+26/11/30 12:34:02 INFO ResourceUtils: No custom resources configured for spark.executor.
+26/11/30 12:34:02 INFO ResourceUtils: ==============================================================
+26/11/30 12:34:02 INFO YarnCoarseGrainedExecutorBackend: Successfully registered with driver
+26/11/30 12:34:02 INFO Executor: Starting executor ID 1 on host daeung0704
+26/11/30 12:34:02 INFO Executor: OS info Linux, 5.15.0-203-generic, aarch64
+26/11/30 12:34:02 INFO Executor: Java version 1.8.0_504
+26/11/30 12:34:02 INFO Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port 46687.
+26/11/30 12:34:02 INFO NettyBlockTransferService: Server created on daeung0704:46687
+26/11/30 12:34:02 INFO BlockManager: Using org.apache.spark.storage.RandomBlockReplicationPolicy for block replication policy
+26/11/30 12:34:02 INFO BlockManagerMaster: Registering BlockManager BlockManagerId(1, daeung0704, 46687, None)
+26/11/30 12:34:02 INFO BlockManagerMaster: Registered BlockManager BlockManagerId(1, daeung0704, 46687, None)
+26/11/30 12:34:02 INFO BlockManager: Initialized BlockManager: BlockManagerId(1, daeung0704, 46687, None)
+26/11/30 12:34:02 INFO Executor: Starting executor with user classpath (userClassPathFirst = false): 'file:/home/ung0704/tpcx-ai-team3/data/yarn/local/usercache/ung0704/appcache/application_1796041929846_0001/container_1796041929846_0001_01_000002/__app__.jar,file:/home/ung0704/tpcx-ai-team3/data/yarn/local/usercache/ung0704/appcache/application_1796041929846_0001/container_1796041929846_0001_01_000002/__app__.jar'
+26/11/30 12:34:02 INFO Executor: Created or updated repl class loader org.apache.spark.util.MutableURLClassLoader@756a1119 for default.
+26/11/30 12:34:04 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 0
+26/11/30 12:34:04 INFO Executor: Running task 0.0 in stage 0.0 (TID 0)
+26/11/30 12:34:04 INFO TorrentBroadcast: Started reading broadcast variable 1 with 1 pieces (estimated total size 4.0 MiB)
+26/11/30 12:34:04 INFO TransportClientFactory: Successfully created connection to /192.168.64.2:43075 after 0 ms (0 ms spent in bootstraps)
+26/11/30 12:34:04 INFO MemoryStore: Block broadcast_1_piece0 stored as bytes in memory (estimated size 6.4 KiB, free 3.0 GiB)
+26/11/30 12:34:04 INFO TorrentBroadcast: Reading broadcast variable 1 took 54 ms
+26/11/30 12:34:05 INFO MemoryStore: Block broadcast_1 stored as values in memory (estimated size 13.5 KiB, free 3.0 GiB)
+26/11/30 12:34:05 INFO CodeGenerator: Code generated in 106.40048 ms
+26/11/30 12:34:05 INFO FileScanRDD: Reading File path: hdfs://localhost:9000/user/ung0704/m3/sf1/uc02/data/training/CONVERSATION_AUDIO.csv, range: 0-22611, partition values: [empty row]
+26/11/30 12:34:05 INFO CodeGenerator: Code generated in 5.407386 ms
+26/11/30 12:34:05 INFO TorrentBroadcast: Started reading broadcast variable 0 with 1 pieces (estimated total size 4.0 MiB)
+26/11/30 12:34:05 INFO MemoryStore: Block broadcast_0_piece0 stored as bytes in memory (estimated size 35.9 KiB, free 3.0 GiB)
+26/11/30 12:34:05 INFO TorrentBroadcast: Reading broadcast variable 0 took 4 ms
+26/11/30 12:34:05 INFO MemoryStore: Block broadcast_0 stored as values in memory (estimated size 532.6 KiB, free 3.0 GiB)
+26/11/30 12:34:05 INFO Executor: Finished task 0.0 in stage 0.0 (TID 0). 1679 bytes result sent to driver
+26/11/30 12:34:05 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 1
+26/11/30 12:34:05 INFO Executor: Running task 0.0 in stage 1.0 (TID 1)
+26/11/30 12:34:05 INFO TorrentBroadcast: Started reading broadcast variable 3 with 1 pieces (estimated total size 4.0 MiB)
+26/11/30 12:34:05 INFO MemoryStore: Block broadcast_3_piece0 stored as bytes in memory (estimated size 13.2 KiB, free 3.0 GiB)
+26/11/30 12:34:05 INFO TorrentBroadcast: Reading broadcast variable 3 took 5 ms
+26/11/30 12:34:05 INFO MemoryStore: Block broadcast_3 stored as values in memory (estimated size 28.6 KiB, free 3.0 GiB)
+26/11/30 12:34:06 INFO CodeGenerator: Code generated in 5.583347 ms
+26/11/30 12:34:06 INFO FileScanRDD: Reading File path: hdfs://localhost:9000/user/ung0704/m3/sf1/uc02/data/training/CONVERSATION_AUDIO.csv, range: 0-22611, partition values: [empty row]
+26/11/30 12:34:06 INFO TorrentBroadcast: Started reading broadcast variable 2 with 1 pieces (estimated total size 4.0 MiB)
+26/11/30 12:34:06 INFO MemoryStore: Block broadcast_2_piece0 stored as bytes in memory (estimated size 35.9 KiB, free 3.0 GiB)
+26/11/30 12:34:06 INFO TorrentBroadcast: Reading broadcast variable 2 took 5 ms
+26/11/30 12:34:06 INFO MemoryStore: Block broadcast_2 stored as values in memory (estimated size 532.6 KiB, free 3.0 GiB)
+26/11/30 12:34:06 INFO Executor: Finished task 0.0 in stage 1.0 (TID 1). 1560 bytes result sent to driver
+26/11/30 12:34:06 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 2
+26/11/30 12:34:06 INFO Executor: Running task 0.0 in stage 2.0 (TID 2)
+26/11/30 12:34:06 INFO TorrentBroadcast: Started reading broadcast variable 6 with 1 pieces (estimated total size 4.0 MiB)
+26/11/30 12:34:06 INFO MemoryStore: Block broadcast_6_piece0 stored as bytes in memory (estimated size 3.0 KiB, free 3.0 GiB)
+26/11/30 12:34:06 INFO TorrentBroadcast: Reading broadcast variable 6 took 5 ms
+26/11/30 12:34:06 INFO MemoryStore: Block broadcast_6 stored as values in memory (estimated size 5.3 KiB, free 3.0 GiB)
+26/11/30 12:34:06 INFO HadoopRDD: Input split: hdfs://localhost:9000/user/ung0704/m3/sf1/uc02/data/training/CONVERSATION_AUDIO.seq:0+20949509
+26/11/30 12:34:06 INFO TorrentBroadcast: Started reading broadcast variable 4 with 1 pieces (estimated total size 4.0 MiB)
+26/11/30 12:34:06 INFO MemoryStore: Block broadcast_4_piece0 stored as bytes in memory (estimated size 33.2 KiB, free 3.0 GiB)
+26/11/30 12:34:06 INFO TorrentBroadcast: Reading broadcast variable 4 took 5 ms
+26/11/30 12:34:06 INFO MemoryStore: Block broadcast_4 stored as values in memory (estimated size 516.0 KiB, free 3.0 GiB)
+26/11/30 12:34:06 INFO CodecPool: Got brand-new decompressor [.deflate]
+26/11/30 12:34:06 INFO CodecPool: Got brand-new decompressor [.deflate]
+26/11/30 12:34:06 INFO CodecPool: Got brand-new decompressor [.deflate]
+26/11/30 12:34:06 INFO CodecPool: Got brand-new decompressor [.deflate]
+26/11/30 12:34:06 INFO Executor: Finished task 0.0 in stage 2.0 (TID 2). 65570 bytes result sent to driver
+26/11/30 12:34:06 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 3
+26/11/30 12:34:06 INFO Executor: Running task 0.0 in stage 3.0 (TID 3)
+26/11/30 12:34:06 INFO TorrentBroadcast: Started reading broadcast variable 7 with 1 pieces (estimated total size 4.0 MiB)
+26/11/30 12:34:06 INFO MemoryStore: Block broadcast_7_piece0 stored as bytes in memory (estimated size 5.6 KiB, free 3.0 GiB)
+26/11/30 12:34:06 INFO TorrentBroadcast: Reading broadcast variable 7 took 4 ms
+26/11/30 12:34:06 INFO MemoryStore: Block broadcast_7 stored as values in memory (estimated size 9.5 KiB, free 3.0 GiB)
+26/11/30 12:34:06 INFO HadoopRDD: Input split: hdfs://localhost:9000/user/ung0704/m3/sf1/uc02/data/training/CONVERSATION_AUDIO.seq:0+20949509
+26/11/30 12:34:06 INFO PythonRunner: Times: total = 284, boot = 228, init = 55, finish = 1
+26/11/30 12:34:06 WARN BlockReaderFactory: I/O error constructing remote block reader.
+java.nio.channels.ClosedByInterruptException
+	at java.nio.channels.spi.AbstractInterruptibleChannel.end(AbstractInterruptibleChannel.java:202)
+	at sun.nio.ch.SocketChannelImpl.connect(SocketChannelImpl.java:658)
+	at org.apache.hadoop.net.SocketIOWithTimeout.connect(SocketIOWithTimeout.java:191)
+	at org.apache.hadoop.net.NetUtils.connect(NetUtils.java:586)
+	at org.apache.hadoop.hdfs.DFSClient.newConnectedPeer(DFSClient.java:3033)
+	at org.apache.hadoop.hdfs.client.impl.BlockReaderFactory.nextTcpPeer(BlockReaderFactory.java:829)
+	at org.apache.hadoop.hdfs.client.impl.BlockReaderFactory.getRemoteBlockReaderFromTcp(BlockReaderFactory.java:754)
+	at org.apache.hadoop.hdfs.client.impl.BlockReaderFactory.build(BlockReaderFactory.java:381)
+	at org.apache.hadoop.hdfs.DFSInputStream.getBlockReader(DFSInputStream.java:755)
+	at org.apache.hadoop.hdfs.DFSInputStream.blockSeekTo(DFSInputStream.java:685)
+	at org.apache.hadoop.hdfs.DFSInputStream.seekToBlockSource(DFSInputStream.java:1647)
+	at org.apache.hadoop.hdfs.DFSInputStream.readBuffer(DFSInputStream.java:851)
+	at org.apache.hadoop.hdfs.DFSInputStream.readWithStrategy(DFSInputStream.java:893)
+	at org.apache.hadoop.hdfs.DFSInputStream.read(DFSInputStream.java:957)
+	at java.io.DataInputStream.readFully(DataInputStream.java:195)
+	at org.apache.hadoop.io.DataOutputBuffer$Buffer.write(DataOutputBuffer.java:70)
+	at org.apache.hadoop.io.DataOutputBuffer.write(DataOutputBuffer.java:120)
+	at org.apache.hadoop.io.SequenceFile$Reader.readBuffer(SequenceFile.java:2220)
+	at org.apache.hadoop.io.SequenceFile$Reader.seekToCurrentValue(SequenceFile.java:2286)
+	at org.apache.hadoop.io.SequenceFile$Reader.getCurrentValue(SequenceFile.java:2361)
+	at org.apache.hadoop.mapred.SequenceFileRecordReader.getCurrentValue(SequenceFileRecordReader.java:109)
+	at org.apache.hadoop.mapred.SequenceFileRecordReader.next(SequenceFileRecordReader.java:84)
+	at org.apache.spark.rdd.HadoopRDD$$anon$1.getNext(HadoopRDD.scala:317)
+	at org.apache.spark.rdd.HadoopRDD$$anon$1.getNext(HadoopRDD.scala:247)
+	at org.apache.spark.util.NextIterator.hasNext(NextIterator.scala:73)
+	at org.apache.spark.InterruptibleIterator.hasNext(InterruptibleIterator.scala:37)
+	at scala.collection.Iterator$$anon$10.hasNext(Iterator.scala:460)
+	at scala.collection.Iterator$$anon$10.hasNext(Iterator.scala:460)
+	at org.apache.spark.api.python.SerDeUtil$AutoBatchedPickler.next(SerDeUtil.scala:89)
+	at org.apache.spark.api.python.SerDeUtil$AutoBatchedPickler.next(SerDeUtil.scala:80)
+	at scala.collection.Iterator.foreach(Iterator.scala:943)
+	at scala.collection.Iterator.foreach$(Iterator.scala:943)
+	at org.apache.spark.api.python.SerDeUtil$AutoBatchedPickler.foreach(SerDeUtil.scala:80)
+	at org.apache.spark.api.python.PythonRDD$.writeIteratorToStream(PythonRDD.scala:322)
+	at org.apache.spark.api.python.PythonRunner$$anon$2.writeIteratorToStream(PythonRunner.scala:751)
+	at org.apache.spark.api.python.BasePythonRunner$WriterThread.$anonfun$run$1(PythonRunner.scala:451)
+	at org.apache.spark.util.Utils$.logUncaughtExceptions(Utils.scala:1928)
+	at org.apache.spark.api.python.BasePythonRunner$WriterThread.run(PythonRunner.scala:282)
+26/11/30 12:34:06 INFO Executor: Finished task 0.0 in stage 3.0 (TID 3). 65970 bytes result sent to driver
+26/11/30 12:34:07 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 4
+26/11/30 12:34:07 INFO Executor: Running task 0.0 in stage 4.0 (TID 4)
+26/11/30 12:34:07 INFO TorrentBroadcast: Started reading broadcast variable 9 with 1 pieces (estimated total size 4.0 MiB)
+26/11/30 12:34:07 INFO MemoryStore: Block broadcast_9_piece0 stored as bytes in memory (estimated size 8.6 KiB, free 3.0 GiB)
+26/11/30 12:34:07 INFO TorrentBroadcast: Reading broadcast variable 9 took 20 ms
+26/11/30 12:34:07 INFO MemoryStore: Block broadcast_9 stored as values in memory (estimated size 17.5 KiB, free 3.0 GiB)
+26/11/30 12:34:07 INFO CodeGenerator: Code generated in 6.373227 ms
+26/11/30 12:34:07 INFO FileScanRDD: Reading File path: hdfs://localhost:9000/user/ung0704/m3/sf1/uc02/data/training/CONVERSATION_AUDIO.csv, range: 0-22611, partition values: [empty row]
+26/11/30 12:34:07 INFO CodeGenerator: Code generated in 11.629159 ms
+26/11/30 12:34:07 INFO TorrentBroadcast: Started reading broadcast variable 8 with 1 pieces (estimated total size 4.0 MiB)
+26/11/30 12:34:07 INFO MemoryStore: Block broadcast_8_piece0 stored as bytes in memory (estimated size 35.9 KiB, free 3.0 GiB)
+26/11/30 12:34:07 INFO TorrentBroadcast: Reading broadcast variable 8 took 4 ms
+26/11/30 12:34:07 INFO MemoryStore: Block broadcast_8 stored as values in memory (estimated size 532.6 KiB, free 3.0 GiB)
+26/11/30 12:34:07 INFO CodeGenerator: Code generated in 2.541049 ms
+26/11/30 12:34:07 INFO Executor: Finished task 0.0 in stage 4.0 (TID 4). 1836 bytes result sent to driver
+26/11/30 12:34:07 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 5
+26/11/30 12:34:07 INFO Executor: Running task 0.0 in stage 5.0 (TID 5)
+26/11/30 12:34:07 INFO TorrentBroadcast: Started reading broadcast variable 10 with 1 pieces (estimated total size 4.0 MiB)
+26/11/30 12:34:07 INFO MemoryStore: Block broadcast_10_piece0 stored as bytes in memory (estimated size 10.5 KiB, free 3.0 GiB)
+26/11/30 12:34:07 INFO TorrentBroadcast: Reading broadcast variable 10 took 3 ms
+26/11/30 12:34:07 INFO MemoryStore: Block broadcast_10 stored as values in memory (estimated size 20.0 KiB, free 3.0 GiB)
+26/11/30 12:34:07 INFO HadoopRDD: Input split: hdfs://localhost:9000/user/ung0704/m3/sf1/uc02/data/training/CONVERSATION_AUDIO.seq:0+20949509
+26/11/30 12:34:07 INFO CodeGenerator: Code generated in 7.565772 ms
+26/11/30 12:34:07 INFO PythonRunner: Times: total = 283, boot = 2, init = 46, finish = 235
+26/11/30 12:34:07 INFO Executor: Finished task 0.0 in stage 5.0 (TID 5). 2313 bytes result sent to driver
+26/11/30 12:34:07 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 6
+26/11/30 12:34:07 INFO Executor: Running task 0.0 in stage 7.0 (TID 6)
+26/11/30 12:34:07 INFO MapOutputTrackerWorker: Updating epoch to 1 and clearing cache
+26/11/30 12:34:07 INFO TorrentBroadcast: Started reading broadcast variable 11 with 1 pieces (estimated total size 4.0 MiB)
+26/11/30 12:34:07 INFO MemoryStore: Block broadcast_11_piece0 stored as bytes in memory (estimated size 4.3 KiB, free 3.0 GiB)
+26/11/30 12:34:07 INFO TorrentBroadcast: Reading broadcast variable 11 took 5 ms
+26/11/30 12:34:07 INFO MemoryStore: Block broadcast_11 stored as values in memory (estimated size 8.4 KiB, free 3.0 GiB)
+26/11/30 12:34:07 INFO MapOutputTrackerWorker: Don't have map outputs for shuffle 0, fetching them
+26/11/30 12:34:07 INFO MapOutputTrackerWorker: Doing the fetch; tracker endpoint = NettyRpcEndpointRef(spark://MapOutputTracker@192.168.64.2:43285)
+26/11/30 12:34:07 INFO MapOutputTrackerWorker: Got the map output locations
+26/11/30 12:34:07 INFO ShuffleBlockFetcherIterator: Getting 1 (11.1 KiB) non-empty blocks including 1 (11.1 KiB) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/11/30 12:34:07 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 4 ms
+26/11/30 12:34:07 INFO Executor: Finished task 0.0 in stage 7.0 (TID 6). 14158 bytes result sent to driver
+26/11/30 12:34:08 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 7
+26/11/30 12:34:08 INFO Executor: Running task 0.0 in stage 9.0 (TID 7)
+26/11/30 12:34:08 INFO MapOutputTrackerWorker: Updating epoch to 2 and clearing cache
+26/11/30 12:34:08 INFO TorrentBroadcast: Started reading broadcast variable 13 with 1 pieces (estimated total size 4.0 MiB)
+26/11/30 12:34:08 INFO MemoryStore: Block broadcast_13_piece0 stored as bytes in memory (estimated size 27.5 KiB, free 3.0 GiB)
+26/11/30 12:34:08 INFO TorrentBroadcast: Reading broadcast variable 13 took 4 ms
+26/11/30 12:34:08 INFO MemoryStore: Block broadcast_13 stored as values in memory (estimated size 58.8 KiB, free 3.0 GiB)
+26/11/30 12:34:08 INFO MapOutputTrackerWorker: Don't have map outputs for shuffle 1, fetching them
+26/11/30 12:34:08 INFO MapOutputTrackerWorker: Doing the fetch; tracker endpoint = NettyRpcEndpointRef(spark://MapOutputTracker@192.168.64.2:43285)
+26/11/30 12:34:08 INFO MapOutputTrackerWorker: Got the map output locations
+26/11/30 12:34:08 INFO ShuffleBlockFetcherIterator: Getting 1 (24.5 MiB) non-empty blocks including 1 (24.5 MiB) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/11/30 12:34:08 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/11/30 12:34:08 INFO CodeGenerator: Code generated in 12.950917 ms
+26/11/30 12:34:08 INFO TorrentBroadcast: Started reading broadcast variable 12 with 1 pieces (estimated total size 4.0 MiB)
+26/11/30 12:34:08 INFO MemoryStore: Block broadcast_12_piece0 stored as bytes in memory (estimated size 15.4 KiB, free 3.0 GiB)
+26/11/30 12:34:08 INFO TorrentBroadcast: Reading broadcast variable 12 took 3 ms
+26/11/30 12:34:08 INFO MemoryStore: Block broadcast_12 stored as values in memory (estimated size 64.0 MiB, free 3.0 GiB)
+26/11/30 12:34:08 INFO CodeGenerator: Code generated in 4.670099 ms
+26/11/30 12:34:08 INFO CodeGenerator: Code generated in 37.864167 ms
+26/11/30 12:34:08 INFO CodeGenerator: Code generated in 15.653927 ms
+26/11/30 12:34:10 INFO PythonUDFRunner: Times: total = 2420, boot = 218, init = 252, finish = 1950
+26/11/30 12:34:10 INFO MemoryStore: Block rdd_32_0 stored as values in memory (estimated size 96.0 MiB, free 2.8 GiB)
+26/11/30 12:34:10 INFO Executor: 1 block locks were not released by task 0.0 in stage 9.0 (TID 7)
+[rdd_32_0]
+26/11/30 12:34:10 INFO Executor: Finished task 0.0 in stage 9.0 (TID 7). 6792 bytes result sent to driver
+26/11/30 12:34:10 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 8
+26/11/30 12:34:10 INFO Executor: Running task 0.0 in stage 11.0 (TID 8)
+26/11/30 12:34:10 INFO TorrentBroadcast: Started reading broadcast variable 14 with 1 pieces (estimated total size 4.0 MiB)
+26/11/30 12:34:10 INFO MemoryStore: Block broadcast_14_piece0 stored as bytes in memory (estimated size 34.5 KiB, free 2.9 GiB)
+26/11/30 12:34:10 INFO TorrentBroadcast: Reading broadcast variable 14 took 4 ms
+26/11/30 12:34:10 INFO MemoryStore: Block broadcast_14 stored as values in memory (estimated size 83.5 KiB, free 2.9 GiB)
+26/11/30 12:34:10 INFO BlockManager: Found block rdd_32_0 locally
+26/11/30 12:34:10 INFO CodeGenerator: Code generated in 3.951516 ms
+26/11/30 12:34:10 INFO CodeGenerator: Code generated in 15.252353 ms
+26/11/30 12:34:10 INFO CodeGenerator: Code generated in 6.161067 ms
+26/11/30 12:34:10 INFO CodeGenerator: Code generated in 24.818475 ms
+26/11/30 12:34:10 INFO CodeGenerator: Code generated in 12.5473 ms
+26/11/30 12:34:10 INFO PythonUDFRunner: Times: total = 111, boot = -248, init = 359, finish = 0
+26/11/30 12:34:10 INFO CodeGenerator: Code generated in 8.702202 ms
+26/11/30 12:34:11 INFO PythonUDFRunner: Times: total = 59, boot = 4, init = 54, finish = 1
+26/11/30 12:34:11 INFO MemoryStore: Block rdd_43_0 stored as values in memory (estimated size 96.0 MiB, free 2.6 GiB)
+26/11/30 12:34:11 INFO Executor: 1 block locks were not released by task 0.0 in stage 11.0 (TID 8)
+[rdd_43_0]
+26/11/30 12:34:11 INFO Executor: Finished task 0.0 in stage 11.0 (TID 8). 6793 bytes result sent to driver
+26/11/30 12:34:11 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 9
+26/11/30 12:34:11 INFO Executor: Running task 0.0 in stage 13.0 (TID 9)
+26/11/30 12:34:11 INFO TorrentBroadcast: Started reading broadcast variable 15 with 1 pieces (estimated total size 4.0 MiB)
+26/11/30 12:34:11 INFO MemoryStore: Block broadcast_15_piece0 stored as bytes in memory (estimated size 47.5 KiB, free 2.8 GiB)
+26/11/30 12:34:11 INFO TorrentBroadcast: Reading broadcast variable 15 took 9 ms
+26/11/30 12:34:11 INFO MemoryStore: Block broadcast_15 stored as values in memory (estimated size 135.7 KiB, free 2.8 GiB)
+26/11/30 12:34:11 INFO BlockManager: Found block rdd_43_0 locally
+26/11/30 12:34:11 INFO CodeGenerator: Code generated in 6.965989 ms
+26/11/30 12:34:11 INFO CodeGenerator: Code generated in 2.590928 ms
+26/11/30 12:34:11 INFO CodeGenerator: Code generated in 10.554005 ms
+26/11/30 12:34:11 INFO CodeGenerator: Code generated in 30.352009 ms
+26/11/30 12:34:11 INFO CodeGenerator: Code generated in 9.090373 ms
+26/11/30 12:34:11 INFO CodeGenerator: Code generated in 14.847732 ms
+26/11/30 12:34:11 INFO CodeGenerator: Code generated in 8.647413 ms
+26/11/30 12:34:11 INFO CodeGenerator: Code generated in 3.282139 ms
+26/11/30 12:34:11 INFO CodeGenerator: Code generated in 300.808238 ms
+26/11/30 12:34:11 INFO CodeGenerator: Code generated in 7.409949 ms
+/home/ung0704/tpcx-ai-team3/runtime/uc02-validated-venv/lib/python3.10/site-packages/librosa/util/files.py:10: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  from pkg_resources import resource_filename
+26/11/30 12:34:14 INFO PythonUDFRunner: Times: total = 55, boot = -208, init = 262, finish = 1
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.          0.          0.         ... -0.00018311  0.00018311
+ -0.00015259], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.          0.          0.         ...  0.         -0.00021362
+  0.        ], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -6.10351562e-05
+ -1.22070312e-04 -9.15527344e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ...  6.10351562e-05
+ -9.15527344e-05 -6.10351562e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ...  6.10351562e-05
+ -1.22070312e-04  2.13623047e-04], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ...  1.52587891e-04
+  3.05175781e-05 -3.05175781e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -1.52587891e-04
+ -3.05175781e-05 -1.52587891e-04], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ...  1.52587891e-04
+ -6.10351562e-05  1.52587891e-04], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -3.05175781e-05
+ -2.13623047e-04 -3.05175781e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ...  6.10351562e-05
+ -6.10351562e-05  1.52587891e-04], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -3.05175781e-05
+  9.15527344e-05 -9.15527344e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.          0.          0.         ...  0.          0.00018311
+ -0.00021362], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[0.00000000e+00 0.00000000e+00 0.00000000e+00 ... 6.10351562e-05
+ 1.22070312e-04 6.10351562e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ...  1.22070312e-04
+  6.10351562e-05 -1.52587891e-04], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[0.00000000e+00 0.00000000e+00 0.00000000e+00 ... 0.00000000e+00
+ 1.52587891e-04 6.10351562e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[0.00000000e+00 0.00000000e+00 0.00000000e+00 ... 3.05175781e-05
+ 1.83105469e-04 3.05175781e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -1.22070312e-04
+ -3.05175781e-05  1.52587891e-04], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -1.83105469e-04
+  3.05175781e-05 -1.22070312e-04], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ...  6.10351562e-05
+  6.10351562e-05 -1.22070312e-04], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[0. 0. 0. ... 0. 0. 0.], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[0.00000000e+00 0.00000000e+00 0.00000000e+00 ... 6.10351562e-05
+ 1.22070312e-04 2.44140625e-04], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ...  9.15527344e-05
+  6.10351562e-05 -1.22070312e-04], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -2.74658203e-04
+  3.05175781e-05 -2.13623047e-04], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.          0.          0.         ...  0.00015259 -0.00018311
+  0.00012207], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -3.05175781e-05
+  1.83105469e-04  6.10351562e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.          0.          0.         ... -0.00012207  0.00015259
+ -0.00015259], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.          0.          0.         ...  0.         -0.00018311
+  0.        ], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[0.00000000e+00 0.00000000e+00 0.00000000e+00 ... 1.83105469e-04
+ 1.52587891e-04 6.10351562e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -1.22070312e-04
+  6.10351562e-05 -6.10351562e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ...  1.83105469e-04
+ -1.83105469e-04 -3.05175781e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[0.         0.         0.         ... 0.         0.00015259 0.        ], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.          0.          0.         ...  0.00018311 -0.00012207
+  0.00015259], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -2.44140625e-04
+  0.00000000e+00  3.05175781e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[0.00000000e+00 0.00000000e+00 0.00000000e+00 ... 0.00000000e+00
+ 1.52587891e-04 3.05175781e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.          0.          0.         ... -0.00015259  0.00018311
+ -0.00015259], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[0.         0.         0.         ... 0.00015259 0.00012207 0.        ], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -1.83105469e-04
+  9.15527344e-05 -1.22070312e-04], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ...  6.10351562e-05
+ -1.52587891e-04  9.15527344e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -2.13623047e-04
+  9.15527344e-05 -2.44140625e-04], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.          0.          0.         ... -0.00021362  0.00015259
+ -0.00018311], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ...  1.52587891e-04
+  3.05175781e-05 -9.15527344e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ...  6.10351562e-05
+ -1.22070312e-04  6.10351562e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -1.22070312e-04
+  2.44140625e-04 -3.05175781e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -3.05175781e-05
+  6.10351562e-05  0.00000000e+00], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ...  0.00000000e+00
+  3.05175781e-05 -1.52587891e-04], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ...  1.52587891e-04
+ -9.15527344e-05 -1.22070312e-04], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -9.15527344e-05
+  9.15527344e-05 -6.10351562e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -6.10351562e-05
+  1.22070312e-04  1.22070312e-04], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -1.22070312e-04
+ -3.05175781e-05  9.15527344e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -6.10351562e-05
+ -2.44140625e-04  9.15527344e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -9.15527344e-05
+  1.22070312e-04  1.83105469e-04], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ...  3.05175781e-05
+ -9.15527344e-05  6.10351562e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ...  9.15527344e-05
+ -2.44140625e-04 -1.22070312e-04], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ...  9.15527344e-05
+ -6.10351562e-05  2.74658203e-04], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -6.10351562e-05
+  1.22070312e-04 -1.22070312e-04], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[0.00000000e+00 0.00000000e+00 0.00000000e+00 ... 0.00000000e+00
+ 6.10351562e-05 2.44140625e-04], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -3.05175781e-05
+ -1.83105469e-04  0.00000000e+00], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[0.         0.         0.         ... 0.00018311 0.         0.        ], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.          0.          0.         ...  0.00033569 -0.00024414
+  0.00024414], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -9.15527344e-05
+  6.10351562e-05 -6.10351562e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.          0.          0.         ...  0.00027466 -0.00030518
+  0.00024414], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -6.10351562e-05
+ -1.83105469e-04  1.22070312e-04], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -3.05175781e-05
+ -1.83105469e-04  2.44140625e-04], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ...  1.52587891e-04
+ -1.83105469e-04  3.05175781e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ...  9.15527344e-05
+  3.05175781e-05 -6.10351562e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.          0.          0.         ... -0.00012207  0.00018311
+  0.00012207], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ...  0.00000000e+00
+ -9.15527344e-05  3.05175781e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -9.15527344e-05
+  1.22070312e-04 -6.10351562e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -1.22070312e-04
+  1.22070312e-04  6.10351562e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[0.00000000e+00 0.00000000e+00 0.00000000e+00 ... 3.05175781e-05
+ 1.22070312e-04 6.10351562e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ...  1.83105469e-04
+ -6.10351562e-05  9.15527344e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ...  9.15527344e-05
+ -1.52587891e-04 -6.10351562e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -9.15527344e-05
+  0.00000000e+00 -6.10351562e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -1.52587891e-04
+ -1.22070312e-04  9.15527344e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ...  1.22070312e-04
+ -6.10351562e-05 -9.15527344e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ...  9.15527344e-05
+ -3.05175781e-05 -3.05175781e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -6.10351562e-05
+ -9.15527344e-05  2.44140625e-04], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ...  3.05175781e-05
+ -6.10351562e-05 -3.05175781e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ...  9.15527344e-05
+ -6.10351562e-05  1.22070312e-04], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -2.44140625e-04
+  6.10351562e-05 -3.05175781e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -2.74658203e-04
+  3.35693359e-04 -9.15527344e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -6.10351562e-05
+  1.22070312e-04  0.00000000e+00], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.          0.          0.         ...  0.00015259 -0.00018311
+  0.00018311], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.          0.          0.         ... -0.00021362  0.
+ -0.00018311], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[0.         0.         0.         ... 0.         0.00021362 0.        ], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ...  1.83105469e-04
+ -6.10351562e-05 -3.05175781e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -9.15527344e-05
+ -6.10351562e-05 -1.22070312e-04], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.          0.          0.         ...  0.00021362 -0.00021362
+  0.00021362], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ...  1.22070312e-04
+ -1.22070312e-04  3.05175781e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -3.05175781e-05
+ -9.15527344e-05 -1.83105469e-04], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ...  1.22070312e-04
+ -2.44140625e-04 -3.05175781e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ...  1.52587891e-04
+ -2.74658203e-04  9.15527344e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ...  1.22070312e-04
+ -1.22070312e-04 -9.15527344e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ...  2.74658203e-04
+ -6.10351562e-05  6.10351562e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.          0.          0.         ...  0.         -0.00012207
+  0.        ], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.          0.          0.         ...  0.00015259 -0.00012207
+  0.00012207], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.          0.          0.         ... -0.00021362 -0.00015259
+  0.00021362], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -1.83105469e-04
+ -3.05175781e-05 -1.22070312e-04], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -9.15527344e-05
+  3.05175781e-04 -3.05175781e-04], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.          0.          0.         ... -0.00027466  0.00015259
+ -0.00027466], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -9.15527344e-05
+  1.22070312e-04 -1.22070312e-04], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -1.83105469e-04
+  9.15527344e-05 -9.15527344e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -2.44140625e-04
+ -3.05175781e-05 -3.05175781e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -1.22070312e-04
+  6.10351562e-05 -9.15527344e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.          0.          0.         ...  0.00015259 -0.00030518
+  0.00015259], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ...  6.10351562e-05
+  1.22070312e-04 -1.52587891e-04], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -3.05175781e-05
+  0.00000000e+00 -2.44140625e-04], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -3.35693359e-04
+  6.10351562e-05 -9.15527344e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ...  1.52587891e-04
+ -1.83105469e-04 -3.05175781e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.          0.          0.         ...  0.78701782 -0.918396
+  0.99993896], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ...  9.15527344e-05
+  6.10351562e-05 -9.15527344e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ...  3.05175781e-05
+  1.52587891e-04 -1.52587891e-04], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ...  9.15527344e-05
+ -6.10351562e-05  3.05175781e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -1.52587891e-04
+  9.15527344e-05 -1.83105469e-04], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.          0.          0.         ...  0.00082397  0.00354004
+ -0.00222778], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ...  3.05175781e-05
+  0.00000000e+00 -1.52587891e-04], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -1.83105469e-04
+ -6.10351562e-05  6.10351562e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.          0.          0.         ...  0.00018311 -0.00045776
+  0.00024414], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -2.13623047e-04
+  3.05175781e-05 -2.44140625e-04], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -1.83105469e-04
+  1.83105469e-04 -6.10351562e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ...  3.05175781e-05
+ -1.83105469e-04  6.10351562e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ...  1.52587891e-04
+  3.05175781e-05 -6.10351562e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ...  9.15527344e-05
+ -6.10351562e-05  9.15527344e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -9.15527344e-05
+  9.15527344e-05 -1.52587891e-04], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -9.15527344e-05
+  9.15527344e-05 -2.13623047e-04], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -6.10351562e-05
+  1.52587891e-04 -9.15527344e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -1.52587891e-04
+  1.52587891e-04 -9.15527344e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[0.00000000e+00 0.00000000e+00 0.00000000e+00 ... 2.13623047e-04
+ 9.15527344e-05 9.15527344e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ...  3.05175781e-05
+ -3.05175781e-05  6.10351562e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ...  1.22070312e-04
+ -1.22070312e-04  6.10351562e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -1.52587891e-04
+  2.74658203e-04  3.05175781e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[0.         0.         0.         ... 0.00021362 0.         0.00021362], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -1.22070312e-04
+ -6.10351562e-05 -1.52587891e-04], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.          0.          0.         ... -0.00012207  0.00018311
+  0.        ], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ...  6.10351562e-05
+  6.10351562e-05 -1.52587891e-04], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -1.83105469e-04
+ -9.15527344e-05  9.15527344e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ...  1.83105469e-04
+  0.00000000e+00 -9.15527344e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ...  9.15527344e-05
+  3.05175781e-05 -1.52587891e-04], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.          0.          0.         ... -0.00030518  0.00033569
+ -0.00027466], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.          0.          0.         ... -0.00021362  0.00021362
+  0.        ], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -9.15527344e-05
+  0.00000000e+00  9.15527344e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -1.22070312e-04
+ -9.15527344e-05 -6.10351562e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -9.15527344e-05
+  1.83105469e-04  9.15527344e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -3.96728516e-04
+  6.10351562e-05 -1.83105469e-04], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ...  3.05175781e-05
+  1.22070312e-04 -1.83105469e-04], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -3.05175781e-05
+ -6.10351562e-05  1.52587891e-04], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -9.15527344e-05
+ -1.22070312e-04  3.05175781e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -3.05175781e-05
+  3.05175781e-05  3.05175781e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -3.05175781e-05
+ -9.15527344e-05  1.52587891e-04], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -6.10351562e-05
+  6.10351562e-05  1.83105469e-04], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -9.15527344e-05
+  9.15527344e-05 -1.22070312e-04], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[0.00000000e+00 0.00000000e+00 0.00000000e+00 ... 6.10351562e-05
+ 6.10351562e-05 3.05175781e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -6.10351562e-05
+  1.83105469e-04  9.15527344e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[0.00000000e+00 0.00000000e+00 0.00000000e+00 ... 6.10351562e-05
+ 6.10351562e-05 2.44140625e-04], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ...  6.10351562e-05
+ -1.22070312e-04  1.22070312e-04], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.          0.          0.         ...  0.         -0.00018311
+  0.00015259], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ...  1.52587891e-04
+ -9.15527344e-05  9.15527344e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[0.00000000e+00 0.00000000e+00 0.00000000e+00 ... 3.05175781e-05
+ 2.13623047e-04 3.05175781e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ...  3.05175781e-05
+ -9.15527344e-05 -3.05175781e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.          0.          0.         ... -0.14025879  0.09945679
+ -0.14212036], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[0.         0.         0.         ... 0.         0.         0.00018311], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ...  1.22070312e-04
+  1.22070312e-04 -3.05175781e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ...  9.15527344e-05
+ -9.15527344e-05 -9.15527344e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.          0.          0.         ... -0.00036621  0.00030518
+ -0.00015259], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[0.00000000e+00 0.00000000e+00 0.00000000e+00 ... 0.00000000e+00
+ 3.05175781e-05 0.00000000e+00], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[0.00000000e+00 0.00000000e+00 0.00000000e+00 ... 1.22070312e-04
+ 6.10351562e-05 1.83105469e-04], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ...  1.22070312e-04
+  6.10351562e-05 -6.10351562e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[0.         0.         0.         ... 0.00018311 0.         0.00015259], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[0.00000000e+00 0.00000000e+00 0.00000000e+00 ... 3.05175781e-05
+ 1.22070312e-04 9.15527344e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ...  2.74658203e-04
+ -9.15527344e-05 -3.05175781e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -1.22070312e-04
+  1.22070312e-04 -9.15527344e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[0.00000000e+00 0.00000000e+00 0.00000000e+00 ... 9.15527344e-05
+ 6.10351562e-05 1.52587891e-04], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.          0.          0.         ...  0.         -0.00015259
+  0.00021362], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ...  1.52587891e-04
+ -3.05175781e-05 -9.15527344e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -2.13623047e-04
+  6.10351562e-05 -2.13623047e-04], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -1.52587891e-04
+ -9.15527344e-05  3.05175781e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -3.05175781e-05
+  3.05175781e-05  9.15527344e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.          0.          0.         ... -0.00021362  0.00018311
+ -0.00024414], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ...  6.10351562e-05
+ -1.22070312e-04 -9.15527344e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.          0.          0.         ...  0.00018311 -0.00024414
+  0.00018311], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -6.10351562e-05
+ -1.52587891e-04  1.83105469e-04], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ...  1.83105469e-04
+ -1.52587891e-04  9.15527344e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ...  9.15527344e-05
+  0.00000000e+00 -6.10351562e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ...  1.22070312e-04
+ -9.15527344e-05  0.00000000e+00], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ...  1.52587891e-04
+  9.15527344e-05 -1.83105469e-04], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -1.83105469e-04
+ -3.05175781e-05  1.22070312e-04], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ...  3.05175781e-05
+ -3.05175781e-05  2.44140625e-04], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -2.44140625e-04
+  0.00000000e+00 -6.10351562e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[0.00000000e+00 0.00000000e+00 0.00000000e+00 ... 0.00000000e+00
+ 6.10351562e-05 3.05175781e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -2.74658203e-04
+  2.44140625e-04 -6.10351562e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -1.22070312e-04
+  6.10351562e-05 -3.05175781e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.          0.          0.         ...  0.00036621 -0.00030518
+  0.00015259], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.          0.          0.         ...  0.00018311 -0.00021362
+  0.        ], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ...  6.10351562e-05
+ -6.10351562e-05  6.10351562e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -9.15527344e-05
+ -9.15527344e-05  9.15527344e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.          0.          0.         ... -0.00012207 -0.00021362
+  0.00024414], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ...  9.15527344e-05
+ -6.10351562e-05 -9.15527344e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -3.05175781e-05
+  0.00000000e+00  0.00000000e+00], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ...  3.05175781e-05
+ -1.22070312e-04 -3.05175781e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[0.00000000e+00 0.00000000e+00 0.00000000e+00 ... 1.52587891e-04
+ 9.15527344e-05 1.83105469e-04], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ...  3.05175781e-05
+  6.10351562e-05 -9.15527344e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.          0.          0.         ... -0.00012207 -0.00012207
+ -0.00012207], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -9.15527344e-05
+ -2.44140625e-04  2.13623047e-04], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ...  9.15527344e-05
+ -2.44140625e-04  2.13623047e-04], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -6.10351562e-05
+  6.10351562e-05 -9.15527344e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ...  1.83105469e-04
+ -1.83105469e-04 -6.10351562e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.          0.          0.         ...  0.00018311 -0.00024414
+  0.        ], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -1.22070312e-04
+  2.13623047e-04 -9.15527344e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -2.13623047e-04
+  1.22070312e-04 -3.05175781e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -3.05175781e-05
+  0.00000000e+00 -3.05175781e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -6.10351562e-05
+ -1.52587891e-04  0.00000000e+00], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -3.05175781e-05
+ -3.05175781e-05  1.52587891e-04], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -6.10351562e-05
+ -1.52587891e-04  9.15527344e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.          0.          0.         ...  0.00033569 -0.00048828
+  0.00027466], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -3.05175781e-05
+  9.15527344e-05 -1.52587891e-04], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -6.10351562e-05
+  3.05175781e-05  1.22070312e-04], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ...  1.52587891e-04
+  1.22070312e-04 -6.10351562e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.          0.          0.         ... -0.00015259  0.00015259
+ -0.00021362], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -1.52587891e-04
+ -3.05175781e-05  0.00000000e+00], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ...  0.00000000e+00
+ -3.05175781e-05 -1.52587891e-04], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[0.00000000e+00 0.00000000e+00 0.00000000e+00 ... 2.44140625e-04
+ 6.10351562e-05 2.13623047e-04], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ...  3.05175781e-05
+ -6.10351562e-05  9.15527344e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[0.00000000e+00 0.00000000e+00 0.00000000e+00 ... 9.15527344e-05
+ 1.52587891e-04 3.05175781e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ...  1.22070312e-04
+ -1.22070312e-04 -6.10351562e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -6.10351562e-05
+  0.00000000e+00 -6.10351562e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -3.05175781e-05
+ -9.15527344e-05  2.13623047e-04], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -1.52587891e-04
+  3.05175781e-05 -1.22070312e-04], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -9.15527344e-05
+  2.44140625e-04 -3.05175781e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -1.22070312e-04
+  6.10351562e-05  0.00000000e+00], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ...  2.74658203e-04
+ -2.44140625e-04  9.15527344e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -1.22070312e-04
+  3.05175781e-05 -1.22070312e-04], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -1.52587891e-04
+ -6.10351562e-05  6.10351562e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[0.00000000e+00 0.00000000e+00 0.00000000e+00 ... 9.15527344e-05
+ 0.00000000e+00 0.00000000e+00], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ...  3.05175781e-05
+ -6.10351562e-05  2.44140625e-04], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.          0.          0.         ... -0.00021362  0.00021362
+ -0.00030518], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.          0.          0.         ...  0.00024414 -0.00021362
+  0.00012207], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -3.05175781e-05
+  1.52587891e-04 -2.74658203e-04], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.          0.          0.         ... -0.00015259  0.00018311
+  0.        ], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ...  6.10351562e-05
+  9.15527344e-05 -6.10351562e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ...  3.05175781e-05
+  0.00000000e+00 -6.10351562e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ...  6.10351562e-05
+ -2.13623047e-04  2.13623047e-04], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ...  0.00000000e+00
+  6.10351562e-05 -3.05175781e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -3.05175781e-05
+  1.52587891e-04 -2.13623047e-04], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[0.00000000e+00 0.00000000e+00 0.00000000e+00 ... 9.15527344e-05
+ 2.13623047e-04 3.05175781e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ...  1.22070312e-04
+  0.00000000e+00 -6.10351562e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -9.15527344e-05
+ -1.22070312e-04 -3.05175781e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ...  1.83105469e-04
+ -6.10351562e-05  1.22070312e-04], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[0.         0.         0.         ... 0.00027466 0.         0.00018311], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -2.74658203e-04
+  3.05175781e-05 -3.05175781e-04], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.          0.          0.         ... -0.00018311  0.00021362
+ -0.00036621], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -1.22070312e-04
+  2.44140625e-04  3.05175781e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ...  9.15527344e-05
+ -9.15527344e-05 -1.22070312e-04], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -9.15527344e-05
+ -1.52587891e-04  1.22070312e-04], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -6.10351562e-05
+  1.52587891e-04 -1.22070312e-04], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ...  6.10351562e-05
+ -3.05175781e-05 -1.22070312e-04], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -9.15527344e-05
+ -3.05175781e-05 -1.52587891e-04], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.          0.          0.         ... -0.00012207 -0.00018311
+  0.00021362], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+26/11/30 12:34:15 INFO PythonUDFRunner: Times: total = 4191, boot = -246, init = 1109, finish = 3328
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ...  1.22070312e-04
+ -3.05175781e-04  9.15527344e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -3.05175781e-05
+  1.52587891e-04  0.00000000e+00], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.          0.          0.         ...  0.00012207 -0.00012207
+  0.00018311], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ...  3.05175781e-05
+ -2.44140625e-04  2.44140625e-04], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -1.52587891e-04
+  3.05175781e-05 -9.15527344e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ...  1.52587891e-04
+  0.00000000e+00 -3.05175781e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ...  1.83105469e-04
+ -9.15527344e-05 -6.10351562e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -6.10351562e-05
+ -1.83105469e-04  6.10351562e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.          0.          0.         ...  0.00024414 -0.00030518
+  0.00027466], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -9.15527344e-05
+  1.52587891e-04  0.00000000e+00], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -1.22070312e-04
+  1.52587891e-04 -9.15527344e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -9.15527344e-05
+  1.83105469e-04  0.00000000e+00], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.          0.          0.         ... -0.00015259 -0.00021362
+  0.00033569], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ...  1.52587891e-04
+ -3.05175781e-05 -3.05175781e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -3.05175781e-05
+ -1.22070312e-04 -1.22070312e-04], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -3.05175781e-05
+  3.05175781e-04 -2.74658203e-04], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -9.15527344e-05
+  1.83105469e-04 -3.35693359e-04], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[0.00000000e+00 0.00000000e+00 0.00000000e+00 ... 9.15527344e-05
+ 6.10351562e-05 6.10351562e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -1.52587891e-04
+  2.44140625e-04  3.05175781e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ...  0.00000000e+00
+  9.15527344e-05 -1.22070312e-04], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ...  3.05175781e-05
+ -1.52587891e-04  6.10351562e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -3.05175781e-05
+  0.00000000e+00 -9.15527344e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ...  9.15527344e-05
+  0.00000000e+00 -2.13623047e-04], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[0.00000000e+00 0.00000000e+00 0.00000000e+00 ... 9.15527344e-05
+ 9.15527344e-05 9.15527344e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ...  6.10351562e-05
+ -1.83105469e-04  1.22070312e-04], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -1.52587891e-04
+ -6.10351562e-05 -1.52587891e-04], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[0.00000000e+00 0.00000000e+00 0.00000000e+00 ... 6.10351562e-05
+ 1.22070312e-04 9.15527344e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -2.13623047e-04
+ -6.10351562e-05 -1.83105469e-04], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ...  6.10351562e-05
+ -6.10351562e-05  2.74658203e-04], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -2.74658203e-04
+  6.10351562e-05 -2.74658203e-04], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ...  0.00000000e+00
+ -3.05175781e-05 -2.13623047e-04], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -3.05175781e-04
+ -3.05175781e-05 -6.10351562e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -6.10351562e-05
+ -9.15527344e-05 -6.10351562e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -3.05175781e-05
+  3.05175781e-05  0.00000000e+00], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ...  1.83105469e-04
+ -9.15527344e-05  2.13623047e-04], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -6.10351562e-05
+  0.00000000e+00 -9.15527344e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ...  0.00000000e+00
+ -2.13623047e-04 -3.05175781e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -9.15527344e-05
+  9.15527344e-05 -9.15527344e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ...  3.05175781e-05
+ -1.83105469e-04 -3.05175781e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -3.05175781e-05
+ -1.22070312e-04  1.52587891e-04], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ...  6.10351562e-05
+  2.13623047e-04 -1.52587891e-04], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ...  0.00000000e+00
+ -6.10351562e-05 -9.15527344e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -6.10351562e-05
+  0.00000000e+00  3.05175781e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -2.44140625e-04
+  0.00000000e+00 -3.05175781e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -3.35693359e-04
+  0.00000000e+00 -9.15527344e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[0.00000000e+00 0.00000000e+00 0.00000000e+00 ... 6.10351562e-05
+ 9.15527344e-05 9.15527344e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ...  0.00000000e+00
+  6.10351562e-05 -1.22070312e-04], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -6.10351562e-05
+ -9.15527344e-05  9.15527344e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -1.83105469e-04
+ -9.15527344e-05 -1.52587891e-04], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ...  0.00000000e+00
+ -1.22070312e-04  6.10351562e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[0.00000000e+00 0.00000000e+00 0.00000000e+00 ... 1.83105469e-04
+ 6.10351562e-05 1.22070312e-04], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[0.00000000e+00 0.00000000e+00 0.00000000e+00 ... 2.13623047e-04
+ 3.05175781e-05 3.05175781e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -2.13623047e-04
+ -6.10351562e-05 -1.22070312e-04], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ...  6.10351562e-05
+ -9.15527344e-05  3.05175781e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -1.22070312e-04
+ -6.10351562e-05  1.22070312e-04], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[0.00000000e+00 0.00000000e+00 0.00000000e+00 ... 9.15527344e-05
+ 1.22070312e-04 6.10351562e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -6.10351562e-05
+  1.52587891e-04 -3.05175781e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[0.         0.         0.         ... 0.00024414 0.         0.00024414], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+26/11/30 12:34:16 INFO PythonUDFRunner: Times: total = 4974, boot = 2, init = 2540, finish = 2432
+26/11/30 12:34:16 INFO MemoryStore: Block rdd_57_0 stored as values in memory (estimated size 104.0 MiB, free 2.5 GiB)
+26/11/30 12:34:16 INFO Executor: 1 block locks were not released by task 0.0 in stage 13.0 (TID 9)
+[rdd_57_0]
+26/11/30 12:34:16 INFO Executor: Finished task 0.0 in stage 13.0 (TID 9). 7706 bytes result sent to driver
+26/11/30 12:34:16 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 10
+26/11/30 12:34:16 INFO Executor: Running task 0.0 in stage 15.0 (TID 10)
+26/11/30 12:34:16 INFO TorrentBroadcast: Started reading broadcast variable 16 with 1 pieces (estimated total size 4.0 MiB)
+26/11/30 12:34:16 INFO MemoryStore: Block broadcast_16_piece0 stored as bytes in memory (estimated size 49.6 KiB, free 2.7 GiB)
+26/11/30 12:34:16 INFO TorrentBroadcast: Reading broadcast variable 16 took 9 ms
+26/11/30 12:34:16 INFO MemoryStore: Block broadcast_16 stored as values in memory (estimated size 141.5 KiB, free 2.7 GiB)
+26/11/30 12:34:16 INFO BlockManager: Found block rdd_57_0 locally
+26/11/30 12:34:16 INFO CodeGenerator: Code generated in 6.986584 ms
+26/11/30 12:34:16 INFO CodeGenerator: Code generated in 4.325776 ms
+26/11/30 12:34:16 INFO Executor: Finished task 0.0 in stage 15.0 (TID 10). 8242 bytes result sent to driver
+26/11/30 12:34:16 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 11
+26/11/30 12:34:16 INFO Executor: Running task 0.0 in stage 18.0 (TID 11)
+26/11/30 12:34:16 INFO MapOutputTrackerWorker: Updating epoch to 3 and clearing cache
+26/11/30 12:34:16 INFO TorrentBroadcast: Started reading broadcast variable 17 with 1 pieces (estimated total size 4.0 MiB)
+26/11/30 12:34:16 INFO MemoryStore: Block broadcast_17_piece0 stored as bytes in memory (estimated size 6.2 KiB, free 2.7 GiB)
+26/11/30 12:34:16 INFO TorrentBroadcast: Reading broadcast variable 17 took 5 ms
+26/11/30 12:34:16 INFO MemoryStore: Block broadcast_17 stored as values in memory (estimated size 13.1 KiB, free 2.7 GiB)
+26/11/30 12:34:16 INFO MapOutputTrackerWorker: Don't have map outputs for shuffle 2, fetching them
+26/11/30 12:34:16 INFO MapOutputTrackerWorker: Doing the fetch; tracker endpoint = NettyRpcEndpointRef(spark://MapOutputTracker@192.168.64.2:43285)
+26/11/30 12:34:16 INFO MapOutputTrackerWorker: Got the map output locations
+26/11/30 12:34:16 INFO ShuffleBlockFetcherIterator: Getting 1 (60.0 B) non-empty blocks including 1 (60.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/11/30 12:34:16 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/11/30 12:34:16 INFO CodeGenerator: Code generated in 4.325651 ms
+26/11/30 12:34:16 INFO Executor: Finished task 0.0 in stage 18.0 (TID 11). 3995 bytes result sent to driver
+26/11/30 12:34:16 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 12
+26/11/30 12:34:16 INFO Executor: Running task 0.0 in stage 20.0 (TID 12)
+26/11/30 12:34:16 INFO TorrentBroadcast: Started reading broadcast variable 18 with 1 pieces (estimated total size 4.0 MiB)
+26/11/30 12:34:16 INFO MemoryStore: Block broadcast_18_piece0 stored as bytes in memory (estimated size 57.7 KiB, free 2.7 GiB)
+26/11/30 12:34:16 INFO TorrentBroadcast: Reading broadcast variable 18 took 6 ms
+26/11/30 12:34:16 INFO MemoryStore: Block broadcast_18 stored as values in memory (estimated size 171.0 KiB, free 2.7 GiB)
+26/11/30 12:34:16 INFO BlockManager: Found block rdd_57_0 locally
+26/11/30 12:34:16 INFO CodeGenerator: Code generated in 2.137888 ms
+26/11/30 12:34:16 INFO CodeGenerator: Code generated in 4.602569 ms
+26/11/30 12:34:16 INFO CodeGenerator: Code generated in 6.497248 ms
+26/11/30 12:34:16 INFO CodeGenerator: Code generated in 6.418705 ms
+26/11/30 12:34:16 INFO CodeGenerator: Code generated in 10.967234 ms
+26/11/30 12:34:16 INFO CodeGenerator: Code generated in 11.140193 ms
+26/11/30 12:34:17 INFO PythonUDFRunner: Times: total = 536, boot = -5641, init = 5707, finish = 470
+26/11/30 12:34:17 INFO MemoryStore: Block rdd_74_0 stored as values in memory (estimated size 22.3 MiB, free 2.6 GiB)
+26/11/30 12:34:17 INFO Executor: 1 block locks were not released by task 0.0 in stage 20.0 (TID 12)
+[rdd_74_0]
+26/11/30 12:34:17 INFO Executor: Finished task 0.0 in stage 20.0 (TID 12). 8227 bytes result sent to driver
+26/11/30 12:34:17 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 13
+26/11/30 12:34:17 INFO Executor: Running task 0.0 in stage 22.0 (TID 13)
+26/11/30 12:34:17 INFO TorrentBroadcast: Started reading broadcast variable 19 with 1 pieces (estimated total size 4.0 MiB)
+26/11/30 12:34:17 INFO MemoryStore: Block broadcast_19_piece0 stored as bytes in memory (estimated size 134.2 KiB, free 2.6 GiB)
+26/11/30 12:34:17 INFO TorrentBroadcast: Reading broadcast variable 19 took 4 ms
+26/11/30 12:34:17 INFO MemoryStore: Block broadcast_19 stored as values in memory (estimated size 389.3 KiB, free 2.6 GiB)
+26/11/30 12:34:17 INFO BlockManager: Found block rdd_74_0 locally
+26/11/30 12:34:17 INFO CodeGenerator: Code generated in 4.760864 ms
+26/11/30 12:34:17 INFO CodeGenerator: Code generated in 13.68013 ms
+26/11/30 12:34:17 INFO FileOutputCommitter: File Output Committer Algorithm version is 1
+26/11/30 12:34:17 INFO FileOutputCommitter: FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+26/11/30 12:34:17 INFO SQLHadoopMapReduceCommitProtocol: Using user defined output committer class org.apache.parquet.hadoop.ParquetOutputCommitter
+26/11/30 12:34:17 INFO FileOutputCommitter: File Output Committer Algorithm version is 1
+26/11/30 12:34:17 INFO FileOutputCommitter: FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+26/11/30 12:34:17 INFO SQLHadoopMapReduceCommitProtocol: Using output committer class org.apache.parquet.hadoop.ParquetOutputCommitter
+26/11/30 12:34:17 INFO CodecConfig: Compression: SNAPPY
+26/11/30 12:34:17 INFO CodecConfig: Compression: SNAPPY
+26/11/30 12:34:17 INFO ParquetOutputFormat: ParquetRecordWriter [block size: 134217728b, row group padding size: 8388608b, validating: false]
+26/11/30 12:34:17 INFO ParquetWriteSupport: Initialized Parquet WriteSupport with Catalyst schema:
+{
+  "type" : "struct",
+  "fields" : [ {
+    "name" : "wav_filename",
+    "type" : "string",
+    "nullable" : true,
+    "metadata" : { }
+  }, {
+    "name" : "features",
+    "type" : {
+      "type" : "udt",
+      "class" : "org.apache.spark.ml.linalg.VectorUDT",
+      "pyClass" : "pyspark.ml.linalg.VectorUDT",
+      "sqlType" : {
+        "type" : "struct",
+        "fields" : [ {
+          "name" : "type",
+          "type" : "byte",
+          "nullable" : false,
+          "metadata" : { }
+        }, {
+          "name" : "size",
+          "type" : "integer",
+          "nullable" : true,
+          "metadata" : { }
+        }, {
+          "name" : "indices",
+          "type" : {
+            "type" : "array",
+            "elementType" : "integer",
+            "containsNull" : false
+          },
+          "nullable" : true,
+          "metadata" : { }
+        }, {
+          "name" : "values",
+          "type" : {
+            "type" : "array",
+            "elementType" : "double",
+            "containsNull" : false
+          },
+          "nullable" : true,
+          "metadata" : { }
+        } ]
+      }
+    },
+    "nullable" : true,
+    "metadata" : { }
+  }, {
+    "name" : "features_length",
+    "type" : "integer",
+    "nullable" : true,
+    "metadata" : { }
+  }, {
+    "name" : "transcript_seq",
+    "type" : {
+      "type" : "udt",
+      "class" : "org.apache.spark.ml.linalg.VectorUDT",
+      "pyClass" : "pyspark.ml.linalg.VectorUDT",
+      "sqlType" : {
+        "type" : "struct",
+        "fields" : [ {
+          "name" : "type",
+          "type" : "byte",
+          "nullable" : false,
+          "metadata" : { }
+        }, {
+          "name" : "size",
+          "type" : "integer",
+          "nullable" : true,
+          "metadata" : { }
+        }, {
+          "name" : "indices",
+          "type" : {
+            "type" : "array",
+            "elementType" : "integer",
+            "containsNull" : false
+          },
+          "nullable" : true,
+          "metadata" : { }
+        }, {
+          "name" : "values",
+          "type" : {
+            "type" : "array",
+            "elementType" : "double",
+            "containsNull" : false
+          },
+          "nullable" : true,
+          "metadata" : { }
+        } ]
+      }
+    },
+    "nullable" : true,
+    "metadata" : { }
+  }, {
+    "name" : "labels_len",
+    "type" : "integer",
+    "nullable" : true,
+    "metadata" : { }
+  }, {
+    "name" : "validation",
+    "type" : "boolean",
+    "nullable" : false,
+    "metadata" : { }
+  } ]
+}
+and corresponding Parquet message type:
+message spark_schema {
+  optional binary wav_filename (STRING);
+  optional group features {
+    required int32 type (INTEGER(8,true));
+    optional int32 size;
+    optional group indices (LIST) {
+      repeated group list {
+        required int32 element;
+      }
+    }
+    optional group values (LIST) {
+      repeated group list {
+        required double element;
+      }
+    }
+  }
+  optional int32 features_length;
+  optional group transcript_seq {
+    required int32 type (INTEGER(8,true));
+    optional int32 size;
+    optional group indices (LIST) {
+      repeated group list {
+        required int32 element;
+      }
+    }
+    optional group values (LIST) {
+      repeated group list {
+        required double element;
+      }
+    }
+  }
+  optional int32 labels_len;
+  required boolean validation;
+}
+
+       
+26/11/30 12:34:17 INFO CodecPool: Got brand-new compressor [.snappy]
+26/11/30 12:34:18 INFO FileOutputCommitter: Saved output of task 'attempt_202611301234178709667183636594184_0022_m_000000_13' to hdfs://localhost:9000/user/ung0704/m3/sf1/uc02/opt-001/preprocessed.parquet/_temporary/0/task_202611301234178709667183636594184_0022_m_000000
+26/11/30 12:34:18 INFO SparkHadoopMapRedUtil: attempt_202611301234178709667183636594184_0022_m_000000_13: Committed. Elapsed time: 5 ms.
+26/11/30 12:34:18 INFO Executor: Finished task 0.0 in stage 22.0 (TID 13). 9507 bytes result sent to driver
+26/11/30 12:34:18 INFO YarnCoarseGrainedExecutorBackend: Driver commanded a shutdown
+26/11/30 12:34:18 INFO MemoryStore: MemoryStore cleared
+26/11/30 12:34:18 INFO BlockManager: BlockManager stopped
+26/11/30 12:34:18 INFO ShutdownHookManager: Shutdown hook called
+26/11/30 12:34:18 INFO ShutdownHookManager: Deleting directory /home/ung0704/tpcx-ai-team3/data/yarn/local/usercache/ung0704/appcache/application_1796041929846_0001/spark-6f15e926-a2f1-4354-92c2-352ded138537

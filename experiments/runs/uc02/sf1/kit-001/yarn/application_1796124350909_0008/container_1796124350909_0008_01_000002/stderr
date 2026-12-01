@@ -1,0 +1,635 @@
+Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+26/12/01 16:35:54 INFO CoarseGrainedExecutorBackend: Started daemon with process name: 70491@daeung0704
+26/12/01 16:35:54 INFO SignalUtils: Registering signal handler for TERM
+26/12/01 16:35:54 INFO SignalUtils: Registering signal handler for HUP
+26/12/01 16:35:54 INFO SignalUtils: Registering signal handler for INT
+26/12/01 16:35:54 WARN Utils: Your hostname, daeung0704 resolves to a loopback address: 127.0.1.1; using 192.168.64.2 instead (on interface enp0s1)
+26/12/01 16:35:54 WARN Utils: Set SPARK_LOCAL_IP if you need to bind to another address
+26/12/01 16:35:54 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+26/12/01 16:35:54 INFO SecurityManager: Changing view acls to: ung0704
+26/12/01 16:35:54 INFO SecurityManager: Changing modify acls to: ung0704
+26/12/01 16:35:54 INFO SecurityManager: Changing view acls groups to: 
+26/12/01 16:35:54 INFO SecurityManager: Changing modify acls groups to: 
+26/12/01 16:35:54 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: ung0704; groups with view permissions: EMPTY; users with modify permissions: ung0704; groups with modify permissions: EMPTY
+26/12/01 16:35:54 INFO TransportClientFactory: Successfully created connection to /192.168.64.2:42373 after 25 ms (0 ms spent in bootstraps)
+26/12/01 16:35:54 INFO SecurityManager: Changing view acls to: ung0704
+26/12/01 16:35:54 INFO SecurityManager: Changing modify acls to: ung0704
+26/12/01 16:35:54 INFO SecurityManager: Changing view acls groups to: 
+26/12/01 16:35:54 INFO SecurityManager: Changing modify acls groups to: 
+26/12/01 16:35:54 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: ung0704; groups with view permissions: EMPTY; users with modify permissions: ung0704; groups with modify permissions: EMPTY
+26/12/01 16:35:54 INFO TransportClientFactory: Successfully created connection to /192.168.64.2:42373 after 0 ms (0 ms spent in bootstraps)
+26/12/01 16:35:55 INFO DiskBlockManager: Created local directory at /home/ung0704/tpcx-ai-team3/data/yarn/local/usercache/ung0704/appcache/application_1796124350909_0008/blockmgr-e993ea40-21a2-4d53-b69d-db24c53b2139
+26/12/01 16:35:55 INFO MemoryStore: MemoryStore started with capacity 3.0 GiB
+26/12/01 16:35:55 INFO YarnCoarseGrainedExecutorBackend: Connecting to driver: spark://CoarseGrainedScheduler@192.168.64.2:42373
+26/12/01 16:35:55 INFO ResourceUtils: ==============================================================
+26/12/01 16:35:55 INFO ResourceUtils: No custom resources configured for spark.executor.
+26/12/01 16:35:55 INFO ResourceUtils: ==============================================================
+26/12/01 16:35:55 INFO YarnCoarseGrainedExecutorBackend: Successfully registered with driver
+26/12/01 16:35:55 INFO Executor: Starting executor ID 1 on host daeung0704
+26/12/01 16:35:55 INFO Executor: OS info Linux, 5.15.0-203-generic, aarch64
+26/12/01 16:35:55 INFO Executor: Java version 1.8.0_504
+26/12/01 16:35:55 INFO Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port 44311.
+26/12/01 16:35:55 INFO NettyBlockTransferService: Server created on daeung0704:44311
+26/12/01 16:35:55 INFO BlockManager: Using org.apache.spark.storage.RandomBlockReplicationPolicy for block replication policy
+26/12/01 16:35:55 INFO BlockManagerMaster: Registering BlockManager BlockManagerId(1, daeung0704, 44311, None)
+26/12/01 16:35:55 INFO BlockManagerMaster: Registered BlockManager BlockManagerId(1, daeung0704, 44311, None)
+26/12/01 16:35:55 INFO BlockManager: Initialized BlockManager: BlockManagerId(1, daeung0704, 44311, None)
+26/12/01 16:35:55 INFO Executor: Starting executor with user classpath (userClassPathFirst = false): 'file:/home/ung0704/tpcx-ai-team3/data/yarn/local/usercache/ung0704/appcache/application_1796124350909_0008/container_1796124350909_0008_01_000002/__app__.jar,file:/home/ung0704/tpcx-ai-team3/data/yarn/local/usercache/ung0704/appcache/application_1796124350909_0008/container_1796124350909_0008_01_000002/config-1.4.2.jar,file:/home/ung0704/tpcx-ai-team3/data/yarn/local/usercache/ung0704/appcache/application_1796124350909_0008/container_1796124350909_0008_01_000002/threeten-extra-0.9.jar,file:/home/ung0704/tpcx-ai-team3/data/yarn/local/usercache/ung0704/appcache/application_1796124350909_0008/container_1796124350909_0008_01_000002/akka-actor_2.12-2.5.32.jar,file:/home/ung0704/tpcx-ai-team3/data/yarn/local/usercache/ung0704/appcache/application_1796124350909_0008/container_1796124350909_0008_01_000002/scallop_2.12-4.1.0.jar,file:/home/ung0704/tpcx-ai-team3/data/yarn/local/usercache/ung0704/appcache/application_1796124350909_0008/container_1796124350909_0008_01_000002/sparkts_2.12-0.4.1.jar,file:/home/ung0704/tpcx-ai-team3/data/yarn/local/usercache/ung0704/appcache/application_1796124350909_0008/container_1796124350909_0008_01_000002/xgboost4j-spark_2.12-1.5.0.jar,file:/home/ung0704/tpcx-ai-team3/data/yarn/local/usercache/ung0704/appcache/application_1796124350909_0008/container_1796124350909_0008_01_000002/xgboost4j_2.12-1.5.0.jar,file:/home/ung0704/tpcx-ai-team3/data/yarn/local/usercache/ung0704/appcache/application_1796124350909_0008/container_1796124350909_0008_01_000002/__app__.jar,file:/home/ung0704/tpcx-ai-team3/data/yarn/local/usercache/ung0704/appcache/application_1796124350909_0008/container_1796124350909_0008_01_000002/xgboost4j-spark_2.12-1.5.0.jar,file:/home/ung0704/tpcx-ai-team3/data/yarn/local/usercache/ung0704/appcache/application_1796124350909_0008/container_1796124350909_0008_01_000002/scallop_2.12-4.1.0.jar,file:/home/ung0704/tpcx-ai-team3/data/yarn/local/usercache/ung0704/appcache/application_1796124350909_0008/container_1796124350909_0008_01_000002/sparkts_2.12-0.4.1.jar,file:/home/ung0704/tpcx-ai-team3/data/yarn/local/usercache/ung0704/appcache/application_1796124350909_0008/container_1796124350909_0008_01_000002/xgboost4j_2.12-1.5.0.jar,file:/home/ung0704/tpcx-ai-team3/data/yarn/local/usercache/ung0704/appcache/application_1796124350909_0008/container_1796124350909_0008_01_000002/threeten-extra-0.9.jar,file:/home/ung0704/tpcx-ai-team3/data/yarn/local/usercache/ung0704/appcache/application_1796124350909_0008/container_1796124350909_0008_01_000002/akka-actor_2.12-2.5.32.jar,file:/home/ung0704/tpcx-ai-team3/data/yarn/local/usercache/ung0704/appcache/application_1796124350909_0008/container_1796124350909_0008_01_000002/config-1.4.2.jar'
+26/12/01 16:35:55 INFO Executor: Created or updated repl class loader org.apache.spark.util.MutableURLClassLoader@4e08dbe2 for default.
+26/12/01 16:35:57 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 0
+26/12/01 16:35:57 INFO Executor: Running task 0.0 in stage 0.0 (TID 0)
+26/12/01 16:35:57 INFO TorrentBroadcast: Started reading broadcast variable 1 with 1 pieces (estimated total size 4.0 MiB)
+26/12/01 16:35:57 INFO TransportClientFactory: Successfully created connection to /192.168.64.2:34059 after 0 ms (0 ms spent in bootstraps)
+26/12/01 16:35:57 INFO MemoryStore: Block broadcast_1_piece0 stored as bytes in memory (estimated size 6.4 KiB, free 3.0 GiB)
+26/12/01 16:35:57 INFO TorrentBroadcast: Reading broadcast variable 1 took 50 ms
+26/12/01 16:35:57 INFO MemoryStore: Block broadcast_1 stored as values in memory (estimated size 13.5 KiB, free 3.0 GiB)
+26/12/01 16:35:57 INFO CodeGenerator: Code generated in 104.678631 ms
+26/12/01 16:35:57 INFO FileScanRDD: Reading File path: hdfs://localhost:9000/user/ung0704/m3/sf1/uc02/data/serving/CONVERSATION_AUDIO.csv, range: 0-3305, partition values: [empty row]
+26/12/01 16:35:57 INFO CodeGenerator: Code generated in 5.957885 ms
+26/12/01 16:35:57 INFO TorrentBroadcast: Started reading broadcast variable 0 with 1 pieces (estimated total size 4.0 MiB)
+26/12/01 16:35:57 INFO MemoryStore: Block broadcast_0_piece0 stored as bytes in memory (estimated size 36.4 KiB, free 3.0 GiB)
+26/12/01 16:35:57 INFO TorrentBroadcast: Reading broadcast variable 0 took 5 ms
+26/12/01 16:35:57 INFO MemoryStore: Block broadcast_0 stored as values in memory (estimated size 532.4 KiB, free 3.0 GiB)
+26/12/01 16:35:58 INFO Executor: Finished task 0.0 in stage 0.0 (TID 0). 1671 bytes result sent to driver
+26/12/01 16:35:58 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 1
+26/12/01 16:35:58 INFO Executor: Running task 0.0 in stage 1.0 (TID 1)
+26/12/01 16:35:58 INFO TorrentBroadcast: Started reading broadcast variable 3 with 1 pieces (estimated total size 4.0 MiB)
+26/12/01 16:35:58 INFO MemoryStore: Block broadcast_3_piece0 stored as bytes in memory (estimated size 13.4 KiB, free 3.0 GiB)
+26/12/01 16:35:58 INFO TorrentBroadcast: Reading broadcast variable 3 took 5 ms
+26/12/01 16:35:58 INFO MemoryStore: Block broadcast_3 stored as values in memory (estimated size 29.8 KiB, free 3.0 GiB)
+26/12/01 16:35:59 INFO CodeGenerator: Code generated in 5.658258 ms
+26/12/01 16:35:59 INFO FileScanRDD: Reading File path: hdfs://localhost:9000/user/ung0704/m3/sf1/uc02/data/serving/CONVERSATION_AUDIO.csv, range: 0-3305, partition values: [empty row]
+26/12/01 16:35:59 INFO TorrentBroadcast: Started reading broadcast variable 2 with 1 pieces (estimated total size 4.0 MiB)
+26/12/01 16:35:59 INFO MemoryStore: Block broadcast_2_piece0 stored as bytes in memory (estimated size 36.4 KiB, free 3.0 GiB)
+26/12/01 16:35:59 INFO TorrentBroadcast: Reading broadcast variable 2 took 5 ms
+26/12/01 16:35:59 INFO MemoryStore: Block broadcast_2 stored as values in memory (estimated size 532.4 KiB, free 3.0 GiB)
+26/12/01 16:35:59 INFO Executor: Finished task 0.0 in stage 1.0 (TID 1). 1555 bytes result sent to driver
+26/12/01 16:35:59 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 2
+26/12/01 16:35:59 INFO Executor: Running task 0.0 in stage 2.0 (TID 2)
+26/12/01 16:35:59 INFO TorrentBroadcast: Started reading broadcast variable 6 with 1 pieces (estimated total size 4.0 MiB)
+26/12/01 16:35:59 INFO MemoryStore: Block broadcast_6_piece0 stored as bytes in memory (estimated size 3.0 KiB, free 3.0 GiB)
+26/12/01 16:35:59 INFO TorrentBroadcast: Reading broadcast variable 6 took 8 ms
+26/12/01 16:35:59 INFO MemoryStore: Block broadcast_6 stored as values in memory (estimated size 5.3 KiB, free 3.0 GiB)
+26/12/01 16:35:59 INFO HadoopRDD: Input split: hdfs://localhost:9000/user/ung0704/m3/sf1/uc02/data/serving/CONVERSATION_AUDIO.seq:0+2930161
+26/12/01 16:35:59 INFO TorrentBroadcast: Started reading broadcast variable 4 with 1 pieces (estimated total size 4.0 MiB)
+26/12/01 16:35:59 INFO MemoryStore: Block broadcast_4_piece0 stored as bytes in memory (estimated size 33.2 KiB, free 3.0 GiB)
+26/12/01 16:35:59 INFO TorrentBroadcast: Reading broadcast variable 4 took 6 ms
+26/12/01 16:35:59 INFO MemoryStore: Block broadcast_4 stored as values in memory (estimated size 516.0 KiB, free 3.0 GiB)
+26/12/01 16:35:59 INFO CodecPool: Got brand-new decompressor [.deflate]
+26/12/01 16:35:59 INFO CodecPool: Got brand-new decompressor [.deflate]
+26/12/01 16:35:59 INFO CodecPool: Got brand-new decompressor [.deflate]
+26/12/01 16:35:59 INFO CodecPool: Got brand-new decompressor [.deflate]
+26/12/01 16:35:59 INFO Executor: Finished task 0.0 in stage 2.0 (TID 2). 47078 bytes result sent to driver
+26/12/01 16:35:59 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 3
+26/12/01 16:35:59 INFO Executor: Running task 0.0 in stage 3.0 (TID 3)
+26/12/01 16:35:59 INFO TorrentBroadcast: Started reading broadcast variable 7 with 1 pieces (estimated total size 4.0 MiB)
+26/12/01 16:35:59 INFO MemoryStore: Block broadcast_7_piece0 stored as bytes in memory (estimated size 5.6 KiB, free 3.0 GiB)
+26/12/01 16:35:59 INFO TorrentBroadcast: Reading broadcast variable 7 took 4 ms
+26/12/01 16:35:59 INFO MemoryStore: Block broadcast_7 stored as values in memory (estimated size 9.5 KiB, free 3.0 GiB)
+26/12/01 16:35:59 INFO HadoopRDD: Input split: hdfs://localhost:9000/user/ung0704/m3/sf1/uc02/data/serving/CONVERSATION_AUDIO.seq:0+2930161
+26/12/01 16:35:59 INFO PythonRunner: Times: total = 278, boot = 224, init = 54, finish = 0
+26/12/01 16:35:59 WARN BlockReaderFactory: I/O error constructing remote block reader.
+java.nio.channels.ClosedByInterruptException
+	at java.nio.channels.spi.AbstractInterruptibleChannel.end(AbstractInterruptibleChannel.java:202)
+	at sun.nio.ch.SocketChannelImpl.connect(SocketChannelImpl.java:658)
+	at org.apache.hadoop.net.SocketIOWithTimeout.connect(SocketIOWithTimeout.java:191)
+	at org.apache.hadoop.net.NetUtils.connect(NetUtils.java:586)
+	at org.apache.hadoop.hdfs.DFSClient.newConnectedPeer(DFSClient.java:3033)
+	at org.apache.hadoop.hdfs.client.impl.BlockReaderFactory.nextTcpPeer(BlockReaderFactory.java:829)
+	at org.apache.hadoop.hdfs.client.impl.BlockReaderFactory.getRemoteBlockReaderFromTcp(BlockReaderFactory.java:754)
+	at org.apache.hadoop.hdfs.client.impl.BlockReaderFactory.build(BlockReaderFactory.java:381)
+	at org.apache.hadoop.hdfs.DFSInputStream.getBlockReader(DFSInputStream.java:755)
+	at org.apache.hadoop.hdfs.DFSInputStream.blockSeekTo(DFSInputStream.java:685)
+	at org.apache.hadoop.hdfs.DFSInputStream.seekToBlockSource(DFSInputStream.java:1647)
+	at org.apache.hadoop.hdfs.DFSInputStream.readBuffer(DFSInputStream.java:851)
+	at org.apache.hadoop.hdfs.DFSInputStream.readWithStrategy(DFSInputStream.java:893)
+	at org.apache.hadoop.hdfs.DFSInputStream.read(DFSInputStream.java:957)
+	at java.io.DataInputStream.readFully(DataInputStream.java:195)
+	at org.apache.hadoop.io.DataOutputBuffer$Buffer.write(DataOutputBuffer.java:70)
+	at org.apache.hadoop.io.DataOutputBuffer.write(DataOutputBuffer.java:120)
+	at org.apache.hadoop.io.SequenceFile$Reader.readBuffer(SequenceFile.java:2220)
+	at org.apache.hadoop.io.SequenceFile$Reader.seekToCurrentValue(SequenceFile.java:2286)
+	at org.apache.hadoop.io.SequenceFile$Reader.getCurrentValue(SequenceFile.java:2361)
+	at org.apache.hadoop.mapred.SequenceFileRecordReader.getCurrentValue(SequenceFileRecordReader.java:109)
+	at org.apache.hadoop.mapred.SequenceFileRecordReader.next(SequenceFileRecordReader.java:84)
+	at org.apache.spark.rdd.HadoopRDD$$anon$1.getNext(HadoopRDD.scala:317)
+	at org.apache.spark.rdd.HadoopRDD$$anon$1.getNext(HadoopRDD.scala:247)
+	at org.apache.spark.util.NextIterator.hasNext(NextIterator.scala:73)
+	at org.apache.spark.InterruptibleIterator.hasNext(InterruptibleIterator.scala:37)
+	at scala.collection.Iterator$$anon$10.hasNext(Iterator.scala:460)
+	at scala.collection.Iterator$$anon$10.hasNext(Iterator.scala:460)
+	at org.apache.spark.api.python.SerDeUtil$AutoBatchedPickler.next(SerDeUtil.scala:89)
+	at org.apache.spark.api.python.SerDeUtil$AutoBatchedPickler.next(SerDeUtil.scala:80)
+	at scala.collection.Iterator.foreach(Iterator.scala:943)
+	at scala.collection.Iterator.foreach$(Iterator.scala:943)
+	at org.apache.spark.api.python.SerDeUtil$AutoBatchedPickler.foreach(SerDeUtil.scala:80)
+	at org.apache.spark.api.python.PythonRDD$.writeIteratorToStream(PythonRDD.scala:322)
+	at org.apache.spark.api.python.PythonRunner$$anon$2.writeIteratorToStream(PythonRunner.scala:751)
+	at org.apache.spark.api.python.BasePythonRunner$WriterThread.$anonfun$run$1(PythonRunner.scala:451)
+	at org.apache.spark.util.Utils$.logUncaughtExceptions(Utils.scala:1928)
+	at org.apache.spark.api.python.BasePythonRunner$WriterThread.run(PythonRunner.scala:282)
+26/12/01 16:35:59 INFO Executor: Finished task 0.0 in stage 3.0 (TID 3). 47478 bytes result sent to driver
+26/12/01 16:36:00 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 4
+26/12/01 16:36:00 INFO Executor: Running task 0.0 in stage 4.0 (TID 4)
+26/12/01 16:36:00 INFO TorrentBroadcast: Started reading broadcast variable 9 with 1 pieces (estimated total size 4.0 MiB)
+26/12/01 16:36:00 INFO MemoryStore: Block broadcast_9_piece0 stored as bytes in memory (estimated size 4.9 KiB, free 3.0 GiB)
+26/12/01 16:36:00 INFO TorrentBroadcast: Reading broadcast variable 9 took 4 ms
+26/12/01 16:36:00 INFO MemoryStore: Block broadcast_9 stored as values in memory (estimated size 8.0 KiB, free 3.0 GiB)
+26/12/01 16:36:00 INFO HadoopRDD: Input split: hdfs://localhost:9000/user/ung0704/m3/sf1/uc02/kit-001/model/uc02.spark.model/metadata/part-00000:0+134217728
+26/12/01 16:36:00 INFO TorrentBroadcast: Started reading broadcast variable 8 with 1 pieces (estimated total size 4.0 MiB)
+26/12/01 16:36:00 INFO MemoryStore: Block broadcast_8_piece0 stored as bytes in memory (estimated size 33.2 KiB, free 3.0 GiB)
+26/12/01 16:36:00 INFO TorrentBroadcast: Reading broadcast variable 8 took 4 ms
+26/12/01 16:36:00 INFO MemoryStore: Block broadcast_8 stored as values in memory (estimated size 516.0 KiB, free 3.0 GiB)
+26/12/01 16:36:02 INFO PythonRunner: Times: total = 2138, boot = 2, init = 1790, finish = 346
+26/12/01 16:36:02 INFO MemoryStore: Block taskresult_4 stored as bytes in memory (estimated size 274.4 MiB, free 2.8 GiB)
+26/12/01 16:36:02 INFO Executor: Finished task 0.0 in stage 4.0 (TID 4). 287770341 bytes result sent via BlockManager)
+26/12/01 16:36:06 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 5
+26/12/01 16:36:06 INFO Executor: Running task 0.0 in stage 5.0 (TID 5)
+26/12/01 16:36:06 INFO TorrentBroadcast: Started reading broadcast variable 11 with 1 pieces (estimated total size 4.0 MiB)
+26/12/01 16:36:06 INFO MemoryStore: Block broadcast_11_piece0 stored as bytes in memory (estimated size 8.3 KiB, free 3.0 GiB)
+26/12/01 16:36:06 INFO TorrentBroadcast: Reading broadcast variable 11 took 8 ms
+26/12/01 16:36:06 INFO MemoryStore: Block broadcast_11 stored as values in memory (estimated size 17.0 KiB, free 3.0 GiB)
+26/12/01 16:36:06 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 6
+26/12/01 16:36:06 INFO Executor: Running task 0.0 in stage 6.0 (TID 6)
+26/12/01 16:36:06 INFO TorrentBroadcast: Started reading broadcast variable 12 with 1 pieces (estimated total size 4.0 MiB)
+26/12/01 16:36:06 INFO MemoryStore: Block broadcast_12_piece0 stored as bytes in memory (estimated size 10.6 KiB, free 3.0 GiB)
+26/12/01 16:36:06 INFO TorrentBroadcast: Reading broadcast variable 12 took 3 ms
+26/12/01 16:36:06 INFO MemoryStore: Block broadcast_12 stored as values in memory (estimated size 20.4 KiB, free 3.0 GiB)
+26/12/01 16:36:06 INFO CodeGenerator: Code generated in 4.431332 ms
+26/12/01 16:36:06 INFO HadoopRDD: Input split: hdfs://localhost:9000/user/ung0704/m3/sf1/uc02/data/serving/CONVERSATION_AUDIO.seq:0+2930161
+26/12/01 16:36:06 INFO FileScanRDD: Reading File path: hdfs://localhost:9000/user/ung0704/m3/sf1/uc02/data/serving/CONVERSATION_AUDIO.csv, range: 0-3305, partition values: [empty row]
+26/12/01 16:36:06 INFO TorrentBroadcast: Started reading broadcast variable 10 with 1 pieces (estimated total size 4.0 MiB)
+26/12/01 16:36:06 INFO CodeGenerator: Code generated in 9.098831 ms
+26/12/01 16:36:06 INFO MemoryStore: Block broadcast_10_piece0 stored as bytes in memory (estimated size 36.3 KiB, free 3.0 GiB)
+26/12/01 16:36:06 INFO TorrentBroadcast: Reading broadcast variable 10 took 12 ms
+26/12/01 16:36:07 INFO MemoryStore: Block broadcast_10 stored as values in memory (estimated size 532.4 KiB, free 3.0 GiB)
+26/12/01 16:36:07 INFO PythonRunner: Times: total = 123, boot = 3, init = 50, finish = 70
+26/12/01 16:36:07 INFO CodeGenerator: Code generated in 3.094778 ms
+26/12/01 16:36:07 INFO Executor: Finished task 0.0 in stage 6.0 (TID 6). 2314 bytes result sent to driver
+26/12/01 16:36:07 INFO Executor: Finished task 0.0 in stage 5.0 (TID 5). 1880 bytes result sent to driver
+26/12/01 16:36:07 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 7
+26/12/01 16:36:07 INFO Executor: Running task 1.0 in stage 6.0 (TID 7)
+26/12/01 16:36:07 INFO HadoopRDD: Input split: hdfs://localhost:9000/user/ung0704/m3/sf1/uc02/data/serving/CONVERSATION_AUDIO.seq:2930161+2930161
+26/12/01 16:36:07 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 8
+26/12/01 16:36:07 INFO Executor: Running task 0.0 in stage 8.0 (TID 8)
+26/12/01 16:36:07 INFO MapOutputTrackerWorker: Updating epoch to 1 and clearing cache
+26/12/01 16:36:07 INFO TorrentBroadcast: Started reading broadcast variable 13 with 1 pieces (estimated total size 4.0 MiB)
+26/12/01 16:36:07 INFO MemoryStore: Block broadcast_13_piece0 stored as bytes in memory (estimated size 4.3 KiB, free 3.0 GiB)
+26/12/01 16:36:07 INFO TorrentBroadcast: Reading broadcast variable 13 took 3 ms
+26/12/01 16:36:07 INFO MemoryStore: Block broadcast_13 stored as values in memory (estimated size 8.4 KiB, free 3.0 GiB)
+26/12/01 16:36:07 INFO MapOutputTrackerWorker: Don't have map outputs for shuffle 0, fetching them
+26/12/01 16:36:07 INFO MapOutputTrackerWorker: Doing the fetch; tracker endpoint = NettyRpcEndpointRef(spark://MapOutputTracker@192.168.64.2:42373)
+26/12/01 16:36:07 INFO MapOutputTrackerWorker: Got the map output locations
+26/12/01 16:36:07 INFO ShuffleBlockFetcherIterator: Getting 1 (405.0 B) non-empty blocks including 1 (405.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/12/01 16:36:07 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 5 ms
+26/12/01 16:36:07 INFO Executor: Finished task 0.0 in stage 8.0 (TID 8). 4088 bytes result sent to driver
+26/12/01 16:36:07 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 9
+26/12/01 16:36:07 INFO Executor: Running task 1.0 in stage 8.0 (TID 9)
+26/12/01 16:36:07 INFO ShuffleBlockFetcherIterator: Getting 1 (445.0 B) non-empty blocks including 1 (445.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/12/01 16:36:07 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/12/01 16:36:07 INFO Executor: Finished task 1.0 in stage 8.0 (TID 9). 4148 bytes result sent to driver
+26/12/01 16:36:07 INFO PythonRunner: Times: total = 43, boot = -79, init = 113, finish = 9
+26/12/01 16:36:07 INFO Executor: Finished task 1.0 in stage 6.0 (TID 7). 2271 bytes result sent to driver
+26/12/01 16:36:07 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 10
+26/12/01 16:36:07 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 11
+26/12/01 16:36:07 INFO Executor: Running task 0.0 in stage 10.0 (TID 10)
+26/12/01 16:36:07 INFO MapOutputTrackerWorker: Updating epoch to 2 and clearing cache
+26/12/01 16:36:07 INFO TorrentBroadcast: Started reading broadcast variable 15 with 1 pieces (estimated total size 4.0 MiB)
+26/12/01 16:36:07 INFO Executor: Running task 1.0 in stage 10.0 (TID 11)
+26/12/01 16:36:07 INFO MemoryStore: Block broadcast_15_piece0 stored as bytes in memory (estimated size 27.1 KiB, free 3.0 GiB)
+26/12/01 16:36:07 INFO TorrentBroadcast: Reading broadcast variable 15 took 4 ms
+26/12/01 16:36:07 INFO MemoryStore: Block broadcast_15 stored as values in memory (estimated size 57.8 KiB, free 3.0 GiB)
+26/12/01 16:36:07 INFO MapOutputTrackerWorker: Don't have map outputs for shuffle 1, fetching them
+26/12/01 16:36:07 INFO MapOutputTrackerWorker: Doing the fetch; tracker endpoint = NettyRpcEndpointRef(spark://MapOutputTracker@192.168.64.2:42373)
+26/12/01 16:36:07 INFO MapOutputTrackerWorker: Don't have map outputs for shuffle 1, fetching them
+26/12/01 16:36:07 INFO MapOutputTrackerWorker: Got the map output locations
+26/12/01 16:36:07 INFO ShuffleBlockFetcherIterator: Getting 2 (3.1 MiB) non-empty blocks including 2 (3.1 MiB) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/12/01 16:36:07 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/12/01 16:36:07 INFO ShuffleBlockFetcherIterator: Getting 2 (3.5 MiB) non-empty blocks including 2 (3.5 MiB) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/12/01 16:36:07 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 2 ms
+26/12/01 16:36:07 INFO CodeGenerator: Code generated in 23.209666 ms
+26/12/01 16:36:07 INFO TorrentBroadcast: Started reading broadcast variable 14 with 1 pieces (estimated total size 4.0 MiB)
+26/12/01 16:36:07 INFO MemoryStore: Block broadcast_14_piece0 stored as bytes in memory (estimated size 2023.0 B, free 3.0 GiB)
+26/12/01 16:36:07 INFO TorrentBroadcast: Reading broadcast variable 14 took 6 ms
+26/12/01 16:36:07 INFO MemoryStore: Block broadcast_14 stored as values in memory (estimated size 64.0 MiB, free 3.0 GiB)
+26/12/01 16:36:07 INFO CodeGenerator: Code generated in 4.11712 ms
+26/12/01 16:36:07 INFO CodeGenerator: Code generated in 69.415832 ms
+26/12/01 16:36:07 INFO CodeGenerator: Code generated in 11.759314 ms
+26/12/01 16:36:08 INFO PythonUDFRunner: Times: total = 681, boot = 219, init = 261, finish = 201
+26/12/01 16:36:08 INFO MemoryStore: Block rdd_37_0 stored as values in memory (estimated size 12.8 MiB, free 2.8 GiB)
+26/12/01 16:36:08 INFO PythonUDFRunner: Times: total = 721, boot = 220, init = 265, finish = 236
+26/12/01 16:36:08 INFO MemoryStore: Block rdd_37_1 stored as values in memory (estimated size 13.7 MiB, free 2.8 GiB)
+26/12/01 16:36:08 INFO Executor: 1 block locks were not released by task 0.0 in stage 10.0 (TID 10)
+[rdd_37_0]
+26/12/01 16:36:08 INFO Executor: 1 block locks were not released by task 1.0 in stage 10.0 (TID 11)
+[rdd_37_1]
+26/12/01 16:36:08 INFO Executor: Finished task 0.0 in stage 10.0 (TID 10). 6792 bytes result sent to driver
+26/12/01 16:36:08 INFO Executor: Finished task 1.0 in stage 10.0 (TID 11). 6792 bytes result sent to driver
+26/12/01 16:36:08 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 12
+26/12/01 16:36:08 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 13
+26/12/01 16:36:08 INFO Executor: Running task 0.0 in stage 12.0 (TID 12)
+26/12/01 16:36:08 INFO TorrentBroadcast: Started reading broadcast variable 16 with 1 pieces (estimated total size 4.0 MiB)
+26/12/01 16:36:08 INFO MemoryStore: Block broadcast_16_piece0 stored as bytes in memory (estimated size 35.3 KiB, free 2.9 GiB)
+26/12/01 16:36:08 INFO Executor: Running task 1.0 in stage 12.0 (TID 13)
+26/12/01 16:36:08 INFO TorrentBroadcast: Reading broadcast variable 16 took 5 ms
+26/12/01 16:36:08 INFO MemoryStore: Block broadcast_16 stored as values in memory (estimated size 85.3 KiB, free 2.9 GiB)
+26/12/01 16:36:08 INFO BlockManager: Found block rdd_37_0 locally
+26/12/01 16:36:08 INFO BlockManager: Found block rdd_37_1 locally
+26/12/01 16:36:08 INFO CodeGenerator: Code generated in 2.380146 ms
+26/12/01 16:36:08 INFO CodeGenerator: Code generated in 13.16941 ms
+26/12/01 16:36:08 INFO CodeGenerator: Code generated in 4.637917 ms
+26/12/01 16:36:08 INFO CodeGenerator: Code generated in 15.38743 ms
+26/12/01 16:36:08 INFO CodeGenerator: Code generated in 6.642393 ms
+26/12/01 16:36:08 INFO CodeGenerator: Code generated in 3.29878 ms
+26/12/01 16:36:08 INFO CodeGenerator: Code generated in 74.836048 ms
+26/12/01 16:36:09 INFO PythonUDFRunner: Times: total = 544, boot = -251, init = 540, finish = 255
+26/12/01 16:36:09 INFO PythonUDFRunner: Times: total = 748, boot = -208, init = 503, finish = 453
+/home/ung0704/tpcx-ai-team3/runtime/uc02-validated-venv/lib/python3.10/site-packages/librosa/util/files.py:10: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  from pkg_resources import resource_filename
+/home/ung0704/tpcx-ai-team3/runtime/uc02-validated-venv/lib/python3.10/site-packages/librosa/util/files.py:10: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  from pkg_resources import resource_filename
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.          0.          0.         ... -0.00024414  0.00027466
+ -0.00027466], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ...  9.15527344e-05
+ -1.22070312e-04 -3.05175781e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ...  6.10351562e-05
+ -6.10351562e-05  6.10351562e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -3.05175781e-05
+ -1.83105469e-04 -3.05175781e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.          0.          0.         ...  0.00024414 -0.00021362
+  0.        ], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[0.00000000e+00 0.00000000e+00 0.00000000e+00 ... 6.10351562e-05
+ 3.05175781e-05 2.44140625e-04], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ...  1.22070312e-04
+ -6.10351562e-05  9.15527344e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ...  1.83105469e-04
+ -1.83105469e-04 -3.05175781e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.          0.          0.         ...  0.          0.00015259
+ -0.00018311], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ...  1.52587891e-04
+ -2.74658203e-04  9.15527344e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ...  2.74658203e-04
+ -2.13623047e-04  6.10351562e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -3.05175781e-05
+ -6.10351562e-05  9.15527344e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ...  9.15527344e-05
+ -2.44140625e-04  3.96728516e-04], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -2.44140625e-04
+ -3.05175781e-05  0.00000000e+00], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[0.         0.         0.         ... 0.00018311 0.         0.        ], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[0.00000000e+00 0.00000000e+00 0.00000000e+00 ... 9.15527344e-05
+ 3.05175781e-05 9.15527344e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[0.00000000e+00 0.00000000e+00 0.00000000e+00 ... 3.05175781e-05
+ 9.15527344e-05 0.00000000e+00], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.          0.          0.         ...  0.         -0.00015259
+  0.00021362], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -3.05175781e-04
+  3.05175781e-05 -1.22070312e-04], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[0.00000000e+00 0.00000000e+00 0.00000000e+00 ... 6.10351562e-05
+ 1.22070312e-04 2.44140625e-04], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[0.         0.         0.         ... 0.00018311 0.         0.00015259], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.          0.          0.         ... -0.00015259  0.00015259
+ -0.00018311], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -1.22070312e-04
+  1.22070312e-04  6.10351562e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ...  0.00000000e+00
+ -9.15527344e-05  6.10351562e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ...  0.00000000e+00
+ -9.15527344e-05  1.52587891e-04], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -1.83105469e-04
+ -6.10351562e-05 -9.15527344e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -1.22070312e-04
+  3.05175781e-05 -2.13623047e-04], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -9.15527344e-05
+  0.00000000e+00 -1.22070312e-04], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -2.13623047e-04
+  6.10351562e-05 -1.83105469e-04], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -9.15527344e-05
+  9.15527344e-05 -1.22070312e-04], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -2.13623047e-04
+ -3.05175781e-05  9.15527344e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.          0.          0.         ...  0.          0.00012207
+ -0.00030518], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[0.00000000e+00 0.00000000e+00 0.00000000e+00 ... 6.10351562e-05
+ 1.22070312e-04 2.44140625e-04], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[0.00000000e+00 0.00000000e+00 0.00000000e+00 ... 3.05175781e-05
+ 1.52587891e-04 0.00000000e+00], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -6.10351562e-05
+  1.52587891e-04 -1.52587891e-04], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -1.83105469e-04
+  1.22070312e-04 -9.15527344e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ...  1.83105469e-04
+ -1.22070312e-04  3.05175781e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ...  6.10351562e-05
+ -1.83105469e-04  1.22070312e-04], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ...  1.22070312e-04
+ -9.15527344e-05  9.15527344e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -9.15527344e-05
+ -1.52587891e-04  9.15527344e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ...  2.44140625e-04
+ -2.13623047e-04  6.10351562e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -2.44140625e-04
+  6.10351562e-05 -2.13623047e-04], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.          0.          0.         ... -0.00012207  0.00015259
+ -0.00012207], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -6.10351562e-05
+  6.10351562e-05  9.15527344e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.          0.          0.         ...  0.         -0.00015259
+  0.00018311], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -3.05175781e-05
+  0.00000000e+00  0.00000000e+00], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -1.52587891e-04
+  1.83105469e-04  9.15527344e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -6.10351562e-05
+ -1.52587891e-04  1.83105469e-04], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -3.05175781e-05
+  0.00000000e+00  1.83105469e-04], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -3.05175781e-05
+ -1.52587891e-04 -3.05175781e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -1.83105469e-04
+  0.00000000e+00 -6.10351562e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.          0.          0.         ... -0.00021362 -0.00015259
+  0.00021362], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -1.22070312e-04
+  9.15527344e-05 -1.52587891e-04], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ...  3.05175781e-05
+  1.22070312e-04 -9.15527344e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -9.15527344e-05
+ -3.05175781e-05  1.22070312e-04], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[0.00000000e+00 0.00000000e+00 0.00000000e+00 ... 2.13623047e-04
+ 3.05175781e-05 1.52587891e-04], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -9.15527344e-05
+ -1.52587891e-04  1.22070312e-04], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -3.05175781e-05
+  3.05175781e-05 -2.74658203e-04], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[0.00000000e+00 0.00000000e+00 0.00000000e+00 ... 9.15527344e-05
+ 0.00000000e+00 2.44140625e-04], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ...  6.10351562e-05
+ -1.52587891e-04 -6.10351562e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -9.15527344e-05
+ -1.52587891e-04 -1.83105469e-04], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -3.05175781e-05
+  2.44140625e-04  0.00000000e+00], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.          0.          0.         ... -0.00021362  0.00012207
+ -0.00012207], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.          0.          0.         ... -0.00015259  0.
+ -0.00015259], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -2.74658203e-04
+  3.35693359e-04 -9.15527344e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -3.05175781e-05
+ -6.10351562e-05  3.05175781e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -9.15527344e-05
+  2.44140625e-04 -3.05175781e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[0.00000000e+00 0.00000000e+00 0.00000000e+00 ... 0.00000000e+00
+ 3.05175781e-05 3.05175781e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ...  1.52587891e-04
+  3.05175781e-05 -9.15527344e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -9.15527344e-05
+  2.44140625e-04 -3.05175781e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -9.15527344e-05
+  6.10351562e-05 -1.52587891e-04], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -2.74658203e-04
+  3.05175781e-05 -2.13623047e-04], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -1.83105469e-04
+ -6.10351562e-05  0.00000000e+00], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -3.05175781e-05
+ -3.05175781e-05 -2.13623047e-04], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -9.15527344e-05
+  1.22070312e-04  3.05175781e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ...  3.05175781e-05
+ -6.10351562e-05 -3.05175781e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ...  3.05175781e-05
+ -2.74658203e-04  3.35693359e-04], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -9.15527344e-05
+  1.83105469e-04  9.15527344e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -9.15527344e-05
+  1.83105469e-04  0.00000000e+00], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[0.00000000e+00 0.00000000e+00 0.00000000e+00 ... 0.00000000e+00
+ 1.52587891e-04 3.05175781e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.          0.          0.         ... -0.00012207  0.00021362
+ -0.00018311], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[0.00000000e+00 0.00000000e+00 0.00000000e+00 ... 6.10351562e-05
+ 6.10351562e-05 9.15527344e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ...  1.22070312e-04
+ -1.83105469e-04  3.05175781e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ...  3.05175781e-05
+ -6.10351562e-05  6.10351562e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -9.15527344e-05
+ -9.15527344e-05  1.22070312e-04], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ...  9.15527344e-05
+  0.00000000e+00 -1.22070312e-04], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ...  1.52587891e-04
+  3.05175781e-05 -6.10351562e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ...  1.22070312e-04
+ -6.10351562e-05 -2.13623047e-04], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ... -6.10351562e-05
+ -1.83105469e-04  6.10351562e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ...  3.05175781e-05
+ -6.10351562e-05  0.00000000e+00], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[0.00000000e+00 0.00000000e+00 0.00000000e+00 ... 3.05175781e-05
+ 3.05175781e-05 9.15527344e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ...  3.05175781e-05
+ -1.52587891e-04  6.10351562e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ...  6.10351562e-05
+  1.22070312e-04 -3.05175781e-05], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[0.         0.         0.         ... 0.         0.00021362 0.        ], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ...  9.15527344e-05
+ -9.15527344e-05  1.22070312e-04], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.00000000e+00  0.00000000e+00  0.00000000e+00 ...  9.15527344e-05
+  6.10351562e-05 -1.52587891e-04], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+/home/ung0704/tpcx-ai-team3/kit/workload/spark3/pyspark/workload-pyspark/UseCase02.py:214: FutureWarning: Pass y=[ 0.          0.          0.         ... -0.00015259  0.00012207
+ -0.00036621], sr=16000 as keyword args. From version 0.10 passing these as positional arguments will result in an error
+  spectograms = librosa.feature.melspectrogram(y, sr, n_fft=win_size*sr//1000, hop_length=win_stride*sr//1000)
+26/12/01 16:36:09 INFO PythonUDFRunner: Times: total = 1551, boot = 2, init = 1411, finish = 138
+26/12/01 16:36:09 INFO MemoryStore: Block rdd_48_0 stored as values in memory (estimated size 13.9 MiB, free 2.7 GiB)
+26/12/01 16:36:09 INFO Executor: 1 block locks were not released by task 0.0 in stage 12.0 (TID 12)
+[rdd_48_0]
+26/12/01 16:36:09 INFO Executor: Finished task 0.0 in stage 12.0 (TID 12). 6737 bytes result sent to driver
+26/12/01 16:36:10 INFO PythonUDFRunner: Times: total = 1554, boot = 13, init = 1400, finish = 141
+26/12/01 16:36:10 INFO MemoryStore: Block rdd_48_1 stored as values in memory (estimated size 14.8 MiB, free 2.8 GiB)
+26/12/01 16:36:10 INFO Executor: 1 block locks were not released by task 1.0 in stage 12.0 (TID 13)
+[rdd_48_1]
+26/12/01 16:36:10 INFO Executor: Finished task 1.0 in stage 12.0 (TID 13). 6737 bytes result sent to driver
+26/12/01 16:36:10 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 14
+26/12/01 16:36:10 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 15
+26/12/01 16:36:10 INFO Executor: Running task 0.0 in stage 14.0 (TID 14)
+26/12/01 16:36:10 INFO Executor: Running task 1.0 in stage 14.0 (TID 15)
+26/12/01 16:36:10 INFO TorrentBroadcast: Started reading broadcast variable 17 with 1 pieces (estimated total size 4.0 MiB)
+26/12/01 16:36:10 INFO MemoryStore: Block broadcast_17_piece0 stored as bytes in memory (estimated size 37.9 KiB, free 2.9 GiB)
+26/12/01 16:36:10 INFO TorrentBroadcast: Reading broadcast variable 17 took 4 ms
+26/12/01 16:36:10 INFO MemoryStore: Block broadcast_17 stored as values in memory (estimated size 96.9 KiB, free 2.9 GiB)
+26/12/01 16:36:10 INFO BlockManager: Found block rdd_48_1 locally
+26/12/01 16:36:10 INFO BlockManager: Found block rdd_48_0 locally
+26/12/01 16:36:10 INFO CodeGenerator: Code generated in 4.827085 ms
+26/12/01 16:36:10 INFO CodeGenerator: Code generated in 27.80721 ms
+26/12/01 16:36:10 INFO CodeGenerator: Code generated in 8.260575 ms
+26/12/01 16:36:10 INFO PythonUDFRunner: Times: total = 113, boot = -1166, init = 1222, finish = 57
+26/12/01 16:36:10 INFO MemoryStore: Block rdd_56_0 stored as values in memory (estimated size 2.9 MiB, free 2.8 GiB)
+26/12/01 16:36:10 INFO Executor: 1 block locks were not released by task 0.0 in stage 14.0 (TID 14)
+[rdd_56_0]
+26/12/01 16:36:10 INFO Executor: Finished task 0.0 in stage 14.0 (TID 14). 7146 bytes result sent to driver
+26/12/01 16:36:10 INFO PythonUDFRunner: Times: total = 169, boot = -959, init = 1051, finish = 77
+26/12/01 16:36:10 INFO MemoryStore: Block rdd_56_1 stored as values in memory (estimated size 2.9 MiB, free 2.8 GiB)
+26/12/01 16:36:10 INFO Executor: 1 block locks were not released by task 1.0 in stage 14.0 (TID 15)
+[rdd_56_1]
+26/12/01 16:36:10 INFO Executor: Finished task 1.0 in stage 14.0 (TID 15). 7146 bytes result sent to driver
+26/12/01 16:36:10 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 16
+26/12/01 16:36:10 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 17
+26/12/01 16:36:10 INFO Executor: Running task 0.0 in stage 16.0 (TID 16)
+26/12/01 16:36:10 INFO Executor: Running task 1.0 in stage 16.0 (TID 17)
+26/12/01 16:36:10 INFO TorrentBroadcast: Started reading broadcast variable 19 with 1 pieces (estimated total size 4.0 MiB)
+26/12/01 16:36:10 INFO MemoryStore: Block broadcast_19_piece0 stored as bytes in memory (estimated size 119.3 KiB, free 2.9 GiB)
+26/12/01 16:36:10 INFO TorrentBroadcast: Reading broadcast variable 19 took 3 ms
+26/12/01 16:36:10 INFO MemoryStore: Block broadcast_19 stored as values in memory (estimated size 324.7 KiB, free 2.9 GiB)
+26/12/01 16:36:10 INFO BlockManager: Found block rdd_56_0 locally
+26/12/01 16:36:10 INFO BlockManager: Found block rdd_56_1 locally
+26/12/01 16:36:10 INFO CodeGenerator: Code generated in 8.943747 ms
+26/12/01 16:36:10 INFO TorrentBroadcast: Started reading broadcast variable 18 with 23 pieces (estimated total size 92.0 MiB)
+26/12/01 16:36:10 INFO MemoryStore: Block broadcast_18_piece4 stored as bytes in memory (estimated size 4.0 MiB, free 2.9 GiB)
+26/12/01 16:36:11 INFO CodeGenerator: Code generated in 15.022886 ms
+26/12/01 16:36:11 INFO MemoryStore: Block broadcast_18_piece14 stored as bytes in memory (estimated size 4.0 MiB, free 2.9 GiB)
+26/12/01 16:36:11 INFO CodeGenerator: Code generated in 5.630676 ms
+26/12/01 16:36:11 INFO CodeGenerator: Code generated in 7.421483 ms
+26/12/01 16:36:11 INFO MemoryStore: Block broadcast_18_piece20 stored as bytes in memory (estimated size 4.0 MiB, free 2.9 GiB)
+26/12/01 16:36:11 INFO CodeGenerator: Code generated in 10.501553 ms
+26/12/01 16:36:11 INFO MemoryStore: Block broadcast_18_piece1 stored as bytes in memory (estimated size 4.0 MiB, free 2.9 GiB)
+26/12/01 16:36:11 INFO FileOutputCommitter: File Output Committer Algorithm version is 1
+26/12/01 16:36:11 INFO FileOutputCommitter: FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+26/12/01 16:36:11 INFO SQLHadoopMapReduceCommitProtocol: Using output committer class org.apache.hadoop.mapreduce.lib.output.FileOutputCommitter
+26/12/01 16:36:11 INFO FileOutputCommitter: File Output Committer Algorithm version is 1
+26/12/01 16:36:11 INFO FileOutputCommitter: FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+26/12/01 16:36:11 INFO SQLHadoopMapReduceCommitProtocol: Using output committer class org.apache.hadoop.mapreduce.lib.output.FileOutputCommitter
+26/12/01 16:36:11 INFO MemoryStore: Block broadcast_18_piece13 stored as bytes in memory (estimated size 4.0 MiB, free 2.9 GiB)
+26/12/01 16:36:11 INFO MemoryStore: Block broadcast_18_piece17 stored as bytes in memory (estimated size 4.0 MiB, free 2.9 GiB)
+26/12/01 16:36:11 INFO MemoryStore: Block broadcast_18_piece15 stored as bytes in memory (estimated size 4.0 MiB, free 2.9 GiB)
+26/12/01 16:36:11 INFO MemoryStore: Block broadcast_18_piece2 stored as bytes in memory (estimated size 4.0 MiB, free 2.9 GiB)
+26/12/01 16:36:11 INFO MemoryStore: Block broadcast_18_piece21 stored as bytes in memory (estimated size 4.0 MiB, free 2.9 GiB)
+26/12/01 16:36:11 INFO MemoryStore: Block broadcast_18_piece22 stored as bytes in memory (estimated size 3.5 MiB, free 2.9 GiB)
+26/12/01 16:36:11 INFO MemoryStore: Block broadcast_18_piece8 stored as bytes in memory (estimated size 4.0 MiB, free 2.9 GiB)
+26/12/01 16:36:11 INFO MemoryStore: Block broadcast_18_piece6 stored as bytes in memory (estimated size 4.0 MiB, free 2.9 GiB)
+26/12/01 16:36:11 INFO MemoryStore: Block broadcast_18_piece16 stored as bytes in memory (estimated size 4.0 MiB, free 2.8 GiB)
+26/12/01 16:36:11 INFO MemoryStore: Block broadcast_18_piece3 stored as bytes in memory (estimated size 4.0 MiB, free 2.8 GiB)
+26/12/01 16:36:11 INFO MemoryStore: Block broadcast_18_piece9 stored as bytes in memory (estimated size 4.0 MiB, free 2.8 GiB)
+26/12/01 16:36:11 INFO MemoryStore: Block broadcast_18_piece11 stored as bytes in memory (estimated size 4.0 MiB, free 2.8 GiB)
+26/12/01 16:36:11 INFO MemoryStore: Block broadcast_18_piece10 stored as bytes in memory (estimated size 4.0 MiB, free 2.8 GiB)
+26/12/01 16:36:11 INFO MemoryStore: Block broadcast_18_piece18 stored as bytes in memory (estimated size 4.0 MiB, free 2.8 GiB)
+26/12/01 16:36:11 INFO MemoryStore: Block broadcast_18_piece7 stored as bytes in memory (estimated size 4.0 MiB, free 2.8 GiB)
+26/12/01 16:36:11 INFO MemoryStore: Block broadcast_18_piece0 stored as bytes in memory (estimated size 4.0 MiB, free 2.8 GiB)
+26/12/01 16:36:11 INFO MemoryStore: Block broadcast_18_piece12 stored as bytes in memory (estimated size 4.0 MiB, free 2.8 GiB)
+26/12/01 16:36:11 INFO MemoryStore: Block broadcast_18_piece5 stored as bytes in memory (estimated size 4.0 MiB, free 2.8 GiB)
+26/12/01 16:36:11 INFO MemoryStore: Block broadcast_18_piece19 stored as bytes in memory (estimated size 4.0 MiB, free 2.8 GiB)
+26/12/01 16:36:11 INFO TorrentBroadcast: Reading broadcast variable 18 took 192 ms
+26/12/01 16:36:11 INFO MemoryStore: Block broadcast_18 stored as values in memory (estimated size 448.0 B, free 2.8 GiB)
+WARNING:tensorflow:No training configuration found in the save file, so the model was *not* compiled. Compile it manually.
+WARNING:tensorflow:No training configuration found in the save file, so the model was *not* compiled. Compile it manually.
+26/12/01 16:36:51 INFO PythonRunner: Times: total = 40988, boot = -3791, init = 5555, finish = 39224
+26/12/01 16:36:52 INFO PythonRunner: Times: total = 41583, boot = 2, init = 1762, finish = 39819
+26/12/01 16:36:53 INFO PythonUDFRunner: Times: total = 42643, boot = -999, init = 43072, finish = 570
+26/12/01 16:36:53 INFO FileOutputCommitter: Saved output of task 'attempt_202612011636102034671692993244843_0016_m_000000_16' to hdfs://localhost:9000/user/ung0704/m3/sf1/uc02/kit-001/output/SERVING_1/predictions.csv/_temporary/0/task_202612011636102034671692993244843_0016_m_000000
+26/12/01 16:36:53 INFO SparkHadoopMapRedUtil: attempt_202612011636102034671692993244843_0016_m_000000_16: Committed. Elapsed time: 5 ms.
+26/12/01 16:36:53 INFO Executor: Finished task 0.0 in stage 16.0 (TID 16). 8792 bytes result sent to driver
+26/12/01 16:36:54 INFO PythonUDFRunner: Times: total = 43030, boot = -997, init = 43443, finish = 584
+26/12/01 16:36:54 INFO FileOutputCommitter: Saved output of task 'attempt_202612011636102034671692993244843_0016_m_000001_17' to hdfs://localhost:9000/user/ung0704/m3/sf1/uc02/kit-001/output/SERVING_1/predictions.csv/_temporary/0/task_202612011636102034671692993244843_0016_m_000001
+26/12/01 16:36:54 INFO SparkHadoopMapRedUtil: attempt_202612011636102034671692993244843_0016_m_000001_17: Committed. Elapsed time: 8 ms.
+26/12/01 16:36:54 INFO Executor: Finished task 1.0 in stage 16.0 (TID 17). 8749 bytes result sent to driver
+26/12/01 16:36:54 INFO YarnCoarseGrainedExecutorBackend: Driver commanded a shutdown
+26/12/01 16:36:54 INFO MemoryStore: MemoryStore cleared
+26/12/01 16:36:54 INFO BlockManager: BlockManager stopped
+26/12/01 16:36:54 INFO ShutdownHookManager: Shutdown hook called
+26/12/01 16:36:54 INFO ShutdownHookManager: Deleting directory /home/ung0704/tpcx-ai-team3/data/yarn/local/usercache/ung0704/appcache/application_1796124350909_0008/spark-2886ac3b-8557-44d3-82fa-546976b8e326

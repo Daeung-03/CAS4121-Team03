@@ -1,0 +1,33 @@
+{
+  "run_id": "kit-001",
+  "workload": "uc02",
+  "use_case": 2,
+  "scale_factor": 1,
+  "stages_requested": "load,scoring_load,training,serving,scoring,holdout,validate",
+  "tag": "kit-default",
+  "note": "Original Kit UC02 scalability run under M3 conditions (unmodified UseCase02.py, batch 8, 25 epochs)",
+  "created": "2026-12-01T15:14:07.183+00:00",
+  "hostname": "daeung0704",
+  "raw_data_dir_vm": "/home/ung0704/tpcx-ai-team3/kit/output/m3/sf1/uc02",
+  "hdfs_data": "m3/sf1/uc02/data",
+  "hdfs_run": "m3/sf1/uc02/kit-001",
+  "model_url": "m3/sf1/uc02/kit-001/model",
+  "output_url": "m3/sf1/uc02/kit-001/output",
+  "kit_config": "kit-config-uc02-sf1-kit-001.yaml",
+  "kit_config_sha256": "234d219ef42a251bd7e4ca433557eda11404a4f519663e2dd0bc66bf376d7fe7",
+  "base_config": "/home/ung0704/tpcx-ai-team3/config/kit-spark3-uc02-sf1-batch8.yaml",
+  "base_config_sha256": "7c07d273800cc35a53b63e1b5f76a752c36e3e11b93df8397be56d3c2ab10107",
+  "training_engine": "spark-submit --conf spark.executor.extraJavaOptions='-Xss128m' --conf spark.executorEnv.NUMBA_CACHE_DIR=/tmp --conf spark.kryoserializer.buffer.max=1g --conf spark.rpc.message.maxSize=1024 --deploy-mode client --driver-java-options '-Xss128m' --driver-memory 2g --master yarn --conf spark.eventLog.enabled=true --conf spark.eventLog.dir=file:///home/ung0704/tpcx-ai-team3/data/spark-events --conf spark.eventLog.compress=false --num-executors 1 --executor-cores 1 --executor-memory 6g --conf spark.executor.memoryOverhead=1g --conf spark.default.parallelism=1 --conf spark.sql.shuffle.partitions=1 --jars '/home/ung0704/tpcx-ai-team3/kit/lib/config-1.4.2.jar,/home/ung0704/tpcx-ai-team3/kit/lib/threeten-extra-0.9.jar,/home/ung0704/tpcx-ai-team3/kit/lib/scala_2.12/akka-actor_2.12-2.5.32.jar,/home/ung0704/tpcx-ai-team3/kit/lib/scala_2.12/scallop_2.12-4.1.0.jar,/home/ung0704/tpcx-ai-team3/kit/lib/scala_2.12/sparkts_2.12-0.4.1.jar,/home/ung0704/tpcx-ai-team3/kit/lib/scala_2.12/xgboost4j-spark_2.12-1.5.0.jar,/home/ung0704/tpcx-ai-team3/kit/lib/scala_2.12/xgboost4j_2.12-1.5.0.jar'",
+  "serving_engine": "spark-submit --conf spark.executor.extraJavaOptions='-Xss128m' --conf spark.executorEnv.NUMBA_CACHE_DIR=/tmp --conf spark.kryoserializer.buffer.max=1g --conf spark.rpc.message.maxSize=1024 --deploy-mode client --driver-java-options '-Xss128m' --driver-memory 2g --master yarn --conf spark.eventLog.enabled=true --conf spark.eventLog.dir=file:///home/ung0704/tpcx-ai-team3/data/spark-events --conf spark.eventLog.compress=false --num-executors 1 --executor-cores 2 --executor-memory 6g --conf spark.executor.memoryOverhead=1g --jars '/home/ung0704/tpcx-ai-team3/kit/lib/config-1.4.2.jar,/home/ung0704/tpcx-ai-team3/kit/lib/threeten-extra-0.9.jar,/home/ung0704/tpcx-ai-team3/kit/lib/scala_2.12/akka-actor_2.12-2.5.32.jar,/home/ung0704/tpcx-ai-team3/kit/lib/scala_2.12/scallop_2.12-4.1.0.jar,/home/ung0704/tpcx-ai-team3/kit/lib/scala_2.12/sparkts_2.12-0.4.1.jar,/home/ung0704/tpcx-ai-team3/kit/lib/scala_2.12/xgboost4j-spark_2.12-1.5.0.jar,/home/ung0704/tpcx-ai-team3/kit/lib/scala_2.12/xgboost4j_2.12-1.5.0.jar'",
+  "training_template": "$training_engine $tpcxai_home/workload/spark3/pyspark/workload-pyspark/$name --stage training --epochs 25 --batch 8 --executor_cores_horovod 1 --task_cpus_horovod 1 --workdir $output '$input/$file' $input/CONVERSATION_AUDIO.seq",
+  "serving_template": "$serving_engine $tpcxai_home/workload/spark3/pyspark/workload-pyspark/$name --stage serving --batch 32 --workdir $model --output $output/$phase '$input/$file' $input/CONVERSATION_AUDIO.seq",
+  "executor_cores_override": null,
+  "kit_source_sha256_verified": {
+    "workload/spark3/pyspark/workload-pyspark/UseCase02.py": "8c510ffb5848996260fc4964d719efa953e3907defd46d2cef675509290e77b3",
+    "lib/workload-assembly_2.12-0.1.jar": "b667e21224f7da96c573f0dda58deaea278c5dada87fd21c34c55b932944f9ce",
+    "driver/tpcxai-driver/__main__.py": "f4ac92ae05f817145613b4f0ab1de8dab1ad56b2765c5d312a13ef288618c362"
+  },
+  "cache_policy": "sync + echo 3 > /proc/sys/vm/drop_caches before every measured stage; Spark .cache() exactly as in Kit code; YARN/HDFS daemons kept running between stages",
+  "drop_caches": true,
+  "timing_note": "wall_s = external time.time() around the subprocess; kit_work_s = Kit Driver SubPhase.WORK metric (spark-submit process wall time). spark-submit returns only after the final Spark action/write, so lazy evaluation is fully included."
+}

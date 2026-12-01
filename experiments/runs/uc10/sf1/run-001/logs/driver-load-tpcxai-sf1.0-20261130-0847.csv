@@ -1,0 +1,11 @@
+stream,use_case,phase,phase_run,sub_phase,command,metric,std_out,std_err,start_time,end_time,phase_name
+POWER_TEST,0,Phase.LOADING,1,SubPhase.PREPARATION,tools/spark/create_hdfs.sh m3/sf1/uc10/data/training,2.212,"Creating m3/sf1/uc10/data/training...
+",,1796028479.4374285,1796028481.6491458,Phase.LOADING_1
+POWER_TEST,0,Phase.LOADING,1,SubPhase.PREPARATION,tools/spark/create_hdfs.sh m3/sf1/uc10/data/serving,1.0,"Creating m3/sf1/uc10/data/serving...
+",,1796028481.661524,1796028482.6618052,Phase.LOADING_1
+POWER_TEST,0,Phase.LOADING,1,SubPhase.WORK,tools/spark/load_hdfs.sh m3/sf1/uc10/data/training /home/ung0704/tpcx-ai-team3/kit/output/m3/sf1/uc10/training/financial_transactions.csv /home/ung0704/tpcx-ai-team3/kit/output/m3/sf1/uc10/training/financial_account.csv,6.444,"Loading file /home/ung0704/tpcx-ai-team3/kit/output/m3/sf1/uc10/training/financial_transactions.csv to m3/sf1/uc10/data/training
+Loading file /home/ung0704/tpcx-ai-team3/kit/output/m3/sf1/uc10/training/financial_account.csv to m3/sf1/uc10/data/training
+",,1796028482.6741757,1796028489.1186366,Phase.LOADING_1
+POWER_TEST,0,Phase.LOADING,1,SubPhase.WORK,tools/spark/load_hdfs.sh m3/sf1/uc10/data/serving /home/ung0704/tpcx-ai-team3/kit/output/m3/sf1/uc10/serving/financial_account.csv /home/ung0704/tpcx-ai-team3/kit/output/m3/sf1/uc10/serving/financial_transactions.csv,2.943,"Loading file /home/ung0704/tpcx-ai-team3/kit/output/m3/sf1/uc10/serving/financial_account.csv to m3/sf1/uc10/data/serving
+Loading file /home/ung0704/tpcx-ai-team3/kit/output/m3/sf1/uc10/serving/financial_transactions.csv to m3/sf1/uc10/data/serving
+",,1796028489.1273859,1796028492.0702832,Phase.LOADING_1

@@ -1,0 +1,17 @@
+rows=798 train=629 val=169 max_timesteps=338 load_s=2.1
+devices: [PhysicalDevice(name='/physical_device:CPU:0', device_type='CPU'), PhysicalDevice(name='/physical_device:GPU:0', device_type='GPU')]
+WARNING:absl:At this time, the v2.11+ optimizer `tf.keras.optimizers.Adam` runs slowly on M1/M2 Macs, please use the legacy Keras optimizer instead, located at `tf.keras.optimizers.legacy.Adam`.
+2026-11-30 14:19:49.390390: E tensorflow/core/grappler/optimizers/meta_optimizer.cc:961] model_pruner failed: INVALID_ARGUMENT: Graph does not contain terminal node Adam/AssignAddVariableOp.
+step 1: 5.45s loss=296.984
+step 2: 1.06s loss=182.154
+step 3: 1.06s loss=159.539
+step 4: 1.12s loss=136.666
+step 5: 1.06s loss=125.553
+step 6: 1.07s loss=117.012
+step 7: 1.07s loss=111.334
+step 8: 1.08s loss=106.278
+step 9: 1.07s loss=110.911
+step 10: 1.13s loss=106.891
+step 11: 1.12s loss=105.763
+step 12: 1.10s loss=105.035
+step 13: 1.14s loss=102.906

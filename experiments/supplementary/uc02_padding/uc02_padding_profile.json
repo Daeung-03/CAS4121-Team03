@@ -1,0 +1,581 @@
+{
+  "scope": "UC02 training split of the Kit-preprocessed MFCC parquet; frame = one MFCC window (Kit WINDOW_SIZE 32 ms, WINDOW_STRIDE 20 ms, 26 coefficients); per-epoch padded frames replicate the optimised trainer's batch plan exactly (no training run)",
+  "items": {
+    "sf1": {
+      "parquet": "/home/ung0704/tpcx-ai-team3/results/uc02/sf1/opt-001/preprocessed.parquet",
+      "parquet_sha256": "fd1e6262a87fd9faf0c159207254a617f2189105d3dd142d68e66cffbbd7d2d3",
+      "batch_policy": "ckpt",
+      "batch": 8,
+      "pool_batches": 16,
+      "seed": 790526,
+      "rows_total": 387,
+      "train_rows": 302,
+      "validation_rows": 85,
+      "max_T_kit_fixed_padding": 284,
+      "seq_len_frames_train": {
+        "mean": 100.0794701986755,
+        "p50": 90.0,
+        "p95": 164.74999999999994,
+        "min": 39,
+        "max": 283
+      },
+      "seq_len_frames_all_rows": {
+        "mean": 100.61757105943153,
+        "max": 284
+      },
+      "real_frames_per_epoch": 30224,
+      "kit_fixed_padded_frames_per_epoch": 85768,
+      "padding_efficiency_kit_fixed": 0.35239250069956163,
+      "dynamic_padded_frames_per_epoch": {
+        "epoch1": 32680,
+        "mean": 32864.4,
+        "min": 32138,
+        "max": 33310
+      },
+      "padding_efficiency_dynamic": {
+        "epoch1": 0.9248470012239902,
+        "mean": 0.9197224830454169,
+        "min": 0.9073551486040228,
+        "max": 0.9404443338104425
+      },
+      "frame_reduction_vs_kit_fixed_mean": 2.609754019546987,
+      "epochs": [
+        {
+          "epoch": 1,
+          "steps": 38,
+          "padded_frames": 32680,
+          "padding_efficiency_dynamic": 0.9248470012239902
+        },
+        {
+          "epoch": 2,
+          "steps": 38,
+          "padded_frames": 33310,
+          "padding_efficiency_dynamic": 0.9073551486040228
+        },
+        {
+          "epoch": 3,
+          "steps": 38,
+          "padded_frames": 33086,
+          "padding_efficiency_dynamic": 0.9134981563198936
+        },
+        {
+          "epoch": 4,
+          "steps": 38,
+          "padded_frames": 33058,
+          "padding_efficiency_dynamic": 0.914271885776514
+        },
+        {
+          "epoch": 5,
+          "steps": 38,
+          "padded_frames": 32934,
+          "padding_efficiency_dynamic": 0.9177142163114107
+        },
+        {
+          "epoch": 6,
+          "steps": 38,
+          "padded_frames": 32446,
+          "padding_efficiency_dynamic": 0.9315169820625039
+        },
+        {
+          "epoch": 7,
+          "steps": 38,
+          "padded_frames": 33162,
+          "padding_efficiency_dynamic": 0.9114046197454918
+        },
+        {
+          "epoch": 8,
+          "steps": 38,
+          "padded_frames": 33142,
+          "padding_efficiency_dynamic": 0.911954619516022
+        },
+        {
+          "epoch": 9,
+          "steps": 38,
+          "padded_frames": 32862,
+          "padding_efficiency_dynamic": 0.9197249102306616
+        },
+        {
+          "epoch": 10,
+          "steps": 38,
+          "padded_frames": 32664,
+          "padding_efficiency_dynamic": 0.9253000244917953
+        },
+        {
+          "epoch": 11,
+          "steps": 38,
+          "padded_frames": 32656,
+          "padding_efficiency_dynamic": 0.9255267025967663
+        },
+        {
+          "epoch": 12,
+          "steps": 38,
+          "padded_frames": 32858,
+          "padding_efficiency_dynamic": 0.9198368738206829
+        },
+        {
+          "epoch": 13,
+          "steps": 38,
+          "padded_frames": 32670,
+          "padding_efficiency_dynamic": 0.9251300887664524
+        },
+        {
+          "epoch": 14,
+          "steps": 38,
+          "padded_frames": 33294,
+          "padding_efficiency_dynamic": 0.907791193608458
+        },
+        {
+          "epoch": 15,
+          "steps": 38,
+          "padded_frames": 32138,
+          "padding_efficiency_dynamic": 0.9404443338104425
+        },
+        {
+          "epoch": 16,
+          "steps": 38,
+          "padded_frames": 32914,
+          "padding_efficiency_dynamic": 0.9182718599987847
+        },
+        {
+          "epoch": 17,
+          "steps": 38,
+          "padded_frames": 32646,
+          "padding_efficiency_dynamic": 0.9258102064571464
+        },
+        {
+          "epoch": 18,
+          "steps": 38,
+          "padded_frames": 32688,
+          "padding_efficiency_dynamic": 0.924620655898189
+        },
+        {
+          "epoch": 19,
+          "steps": 38,
+          "padded_frames": 32986,
+          "padding_efficiency_dynamic": 0.9162675074273935
+        },
+        {
+          "epoch": 20,
+          "steps": 38,
+          "padded_frames": 33230,
+          "padding_efficiency_dynamic": 0.9095395726752934
+        },
+        {
+          "epoch": 21,
+          "steps": 38,
+          "padded_frames": 32694,
+          "padding_efficiency_dynamic": 0.9244509695968679
+        },
+        {
+          "epoch": 22,
+          "steps": 38,
+          "padded_frames": 33082,
+          "padding_efficiency_dynamic": 0.9136086089111903
+        },
+        {
+          "epoch": 23,
+          "steps": 38,
+          "padded_frames": 33030,
+          "padding_efficiency_dynamic": 0.9150469270360279
+        },
+        {
+          "epoch": 24,
+          "steps": 38,
+          "padded_frames": 32712,
+          "padding_efficiency_dynamic": 0.9239422841770604
+        },
+        {
+          "epoch": 25,
+          "steps": 38,
+          "padded_frames": 32668,
+          "padding_efficiency_dynamic": 0.9251867270723644
+        }
+      ],
+      "validation_split_hash": "6dfbdf54e2251e0ae3ad0711beefc4473e19d9e2ad4ea9cb439a5914bbf442dd"
+    },
+    "sf3": {
+      "parquet": "/home/ung0704/tpcx-ai-team3/results/uc02/sf3/opt-001/preprocessed.parquet",
+      "parquet_sha256": "ae67c967bdbddb1e68be7798795f0bb438916ed71cb3e1f7c52753cdde761008",
+      "batch_policy": "v1",
+      "batch": 8,
+      "pool_batches": 16,
+      "seed": 790526,
+      "rows_total": 798,
+      "train_rows": 629,
+      "validation_rows": 169,
+      "max_T_kit_fixed_padding": 338,
+      "seq_len_frames_train": {
+        "mean": 103.44356120826708,
+        "p50": 93.0,
+        "p95": 177.80000000000007,
+        "min": 38,
+        "max": 338
+      },
+      "seq_len_frames_all_rows": {
+        "mean": 103.00501253132832,
+        "max": 338
+      },
+      "real_frames_per_epoch": 65066,
+      "kit_fixed_padded_frames_per_epoch": 212602,
+      "padding_efficiency_kit_fixed": 0.30604603907771327,
+      "dynamic_padded_frames_per_epoch": {
+        "epoch1": 70018,
+        "mean": 70159.52,
+        "min": 69210,
+        "max": 70754
+      },
+      "padding_efficiency_dynamic": {
+        "epoch1": 0.9292753292010626,
+        "mean": 0.9274282929477506,
+        "min": 0.9196087853690251,
+        "max": 0.9401242595000723
+      },
+      "frame_reduction_vs_kit_fixed_mean": 3.0302658855134696,
+      "epochs": [
+        {
+          "epoch": 1,
+          "steps": 79,
+          "padded_frames": 70018,
+          "padding_efficiency_dynamic": 0.9292753292010626
+        },
+        {
+          "epoch": 2,
+          "steps": 79,
+          "padded_frames": 70173,
+          "padding_efficiency_dynamic": 0.9272227209895544
+        },
+        {
+          "epoch": 3,
+          "steps": 79,
+          "padded_frames": 70051,
+          "padding_efficiency_dynamic": 0.9288375612054075
+        },
+        {
+          "epoch": 4,
+          "steps": 79,
+          "padded_frames": 70418,
+          "padding_efficiency_dynamic": 0.923996705387827
+        },
+        {
+          "epoch": 5,
+          "steps": 79,
+          "padded_frames": 70322,
+          "padding_efficiency_dynamic": 0.9252580984613634
+        },
+        {
+          "epoch": 6,
+          "steps": 79,
+          "padded_frames": 70754,
+          "padding_efficiency_dynamic": 0.9196087853690251
+        },
+        {
+          "epoch": 7,
+          "steps": 79,
+          "padded_frames": 70583,
+          "padding_efficiency_dynamic": 0.9218367028887976
+        },
+        {
+          "epoch": 8,
+          "steps": 79,
+          "padded_frames": 70031,
+          "padding_efficiency_dynamic": 0.9291028258913909
+        },
+        {
+          "epoch": 9,
+          "steps": 79,
+          "padded_frames": 70567,
+          "padding_efficiency_dynamic": 0.9220457154193886
+        },
+        {
+          "epoch": 10,
+          "steps": 79,
+          "padded_frames": 70547,
+          "padding_efficiency_dynamic": 0.9223071144059989
+        },
+        {
+          "epoch": 11,
+          "steps": 79,
+          "padded_frames": 70623,
+          "padding_efficiency_dynamic": 0.9213145858997777
+        },
+        {
+          "epoch": 12,
+          "steps": 79,
+          "padded_frames": 70112,
+          "padding_efficiency_dynamic": 0.9280294386125058
+        },
+        {
+          "epoch": 13,
+          "steps": 79,
+          "padded_frames": 70266,
+          "padding_efficiency_dynamic": 0.925995502803632
+        },
+        {
+          "epoch": 14,
+          "steps": 79,
+          "padded_frames": 69414,
+          "padding_efficiency_dynamic": 0.9373613392111102
+        },
+        {
+          "epoch": 15,
+          "steps": 79,
+          "padded_frames": 70084,
+          "padding_efficiency_dynamic": 0.9284002054677244
+        },
+        {
+          "epoch": 16,
+          "steps": 79,
+          "padded_frames": 69312,
+          "padding_efficiency_dynamic": 0.9387407663896583
+        },
+        {
+          "epoch": 17,
+          "steps": 79,
+          "padded_frames": 70207,
+          "padding_efficiency_dynamic": 0.9267736835358298
+        },
+        {
+          "epoch": 18,
+          "steps": 79,
+          "padded_frames": 70343,
+          "padding_efficiency_dynamic": 0.9249818745290932
+        },
+        {
+          "epoch": 19,
+          "steps": 79,
+          "padded_frames": 70096,
+          "padding_efficiency_dynamic": 0.9282412691166401
+        },
+        {
+          "epoch": 20,
+          "steps": 79,
+          "padded_frames": 69978,
+          "padding_efficiency_dynamic": 0.9298065106176227
+        },
+        {
+          "epoch": 21,
+          "steps": 79,
+          "padded_frames": 70250,
+          "padding_efficiency_dynamic": 0.9262064056939502
+        },
+        {
+          "epoch": 22,
+          "steps": 79,
+          "padded_frames": 69919,
+          "padding_efficiency_dynamic": 0.9305911125731203
+        },
+        {
+          "epoch": 23,
+          "steps": 79,
+          "padded_frames": 70315,
+          "padding_efficiency_dynamic": 0.9253502097703192
+        },
+        {
+          "epoch": 24,
+          "steps": 79,
+          "padded_frames": 69210,
+          "padding_efficiency_dynamic": 0.9401242595000723
+        },
+        {
+          "epoch": 25,
+          "steps": 79,
+          "padded_frames": 70395,
+          "padding_efficiency_dynamic": 0.9242986007528944
+        }
+      ],
+      "validation_split_hash": "36e264f0bf85cfbb5a2ae0eab366ea7fbe692199f2e897b3080cf637b1d6263a"
+    },
+    "sf10": {
+      "parquet": "/home/ung0704/tpcx-ai-team3/results/uc02/sf10/opt-001/preprocessed.parquet",
+      "parquet_sha256": "c42322e013099c21ef9e37770cd7dddc67a5337ad91f9df946b9cb1529006603",
+      "batch_policy": "ckpt",
+      "batch": 8,
+      "pool_batches": 16,
+      "seed": 790526,
+      "rows_total": 1964,
+      "train_rows": 1543,
+      "validation_rows": 421,
+      "max_T_kit_fixed_padding": 362,
+      "seq_len_frames_train": {
+        "mean": 103.60596241088788,
+        "p50": 93.0,
+        "p95": 184.89999999999986,
+        "min": 38,
+        "max": 362
+      },
+      "seq_len_frames_all_rows": {
+        "mean": 103.34674134419552,
+        "max": 362
+      },
+      "real_frames_per_epoch": 159864,
+      "kit_fixed_padded_frames_per_epoch": 558566,
+      "padding_efficiency_kit_fixed": 0.28620431605217644,
+      "dynamic_padded_frames_per_epoch": {
+        "epoch1": 173074,
+        "mean": 172207.32,
+        "min": 171280,
+        "max": 173074
+      },
+      "padding_efficiency_dynamic": {
+        "epoch1": 0.9236742664987231,
+        "mean": 0.9283298540032363,
+        "min": 0.9236742664987231,
+        "max": 0.9333489023820645
+      },
+      "frame_reduction_vs_kit_fixed_mean": 3.2435671143363707,
+      "epochs": [
+        {
+          "epoch": 1,
+          "steps": 193,
+          "padded_frames": 173074,
+          "padding_efficiency_dynamic": 0.9236742664987231
+        },
+        {
+          "epoch": 2,
+          "steps": 193,
+          "padded_frames": 172202,
+          "padding_efficiency_dynamic": 0.9283515870895809
+        },
+        {
+          "epoch": 3,
+          "steps": 193,
+          "padded_frames": 172676,
+          "padding_efficiency_dynamic": 0.925803238434988
+        },
+        {
+          "epoch": 4,
+          "steps": 193,
+          "padded_frames": 172574,
+          "padding_efficiency_dynamic": 0.9263504351756348
+        },
+        {
+          "epoch": 5,
+          "steps": 193,
+          "padded_frames": 171631,
+          "padding_efficiency_dynamic": 0.9314401244530417
+        },
+        {
+          "epoch": 6,
+          "steps": 193,
+          "padded_frames": 172065,
+          "padding_efficiency_dynamic": 0.9290907505884404
+        },
+        {
+          "epoch": 7,
+          "steps": 193,
+          "padded_frames": 171969,
+          "padding_efficiency_dynamic": 0.9296094063464927
+        },
+        {
+          "epoch": 8,
+          "steps": 193,
+          "padded_frames": 172848,
+          "padding_efficiency_dynamic": 0.9248819772285476
+        },
+        {
+          "epoch": 9,
+          "steps": 193,
+          "padded_frames": 172841,
+          "padding_efficiency_dynamic": 0.9249194346248865
+        },
+        {
+          "epoch": 10,
+          "steps": 193,
+          "padded_frames": 171989,
+          "padding_efficiency_dynamic": 0.9295013053160377
+        },
+        {
+          "epoch": 11,
+          "steps": 193,
+          "padded_frames": 171600,
+          "padding_efficiency_dynamic": 0.9316083916083916
+        },
+        {
+          "epoch": 12,
+          "steps": 193,
+          "padded_frames": 173069,
+          "padding_efficiency_dynamic": 0.9237009516435641
+        },
+        {
+          "epoch": 13,
+          "steps": 193,
+          "padded_frames": 171806,
+          "padding_efficiency_dynamic": 0.9304913681710767
+        },
+        {
+          "epoch": 14,
+          "steps": 193,
+          "padded_frames": 172751,
+          "padding_efficiency_dynamic": 0.9254013001371917
+        },
+        {
+          "epoch": 15,
+          "steps": 193,
+          "padded_frames": 171667,
+          "padding_efficiency_dynamic": 0.9312447936994297
+        },
+        {
+          "epoch": 16,
+          "steps": 193,
+          "padded_frames": 171908,
+          "padding_efficiency_dynamic": 0.9299392698420085
+        },
+        {
+          "epoch": 17,
+          "steps": 193,
+          "padded_frames": 172045,
+          "padding_efficiency_dynamic": 0.9291987561393822
+        },
+        {
+          "epoch": 18,
+          "steps": 193,
+          "padded_frames": 172238,
+          "padding_efficiency_dynamic": 0.9281575494374064
+        },
+        {
+          "epoch": 19,
+          "steps": 193,
+          "padded_frames": 171826,
+          "padding_efficiency_dynamic": 0.930383061934748
+        },
+        {
+          "epoch": 20,
+          "steps": 193,
+          "padded_frames": 171280,
+          "padding_efficiency_dynamic": 0.9333489023820645
+        },
+        {
+          "epoch": 21,
+          "steps": 193,
+          "padded_frames": 172130,
+          "padding_efficiency_dynamic": 0.9287399058850868
+        },
+        {
+          "epoch": 22,
+          "steps": 193,
+          "padded_frames": 172171,
+          "padding_efficiency_dynamic": 0.9285187400897944
+        },
+        {
+          "epoch": 23,
+          "steps": 193,
+          "padded_frames": 171934,
+          "padding_efficiency_dynamic": 0.9297986436655926
+        },
+        {
+          "epoch": 24,
+          "steps": 193,
+          "padded_frames": 172452,
+          "padding_efficiency_dynamic": 0.9270057755201447
+        },
+        {
+          "epoch": 25,
+          "steps": 193,
+          "padded_frames": 172437,
+          "padding_efficiency_dynamic": 0.9270864141686529
+        }
+      ],
+      "validation_split_hash": "d4560cdabb1416438bc98d7f00a4dc364d2900dfd82013d7380473704686fb7e"
+    }
+  }
+}

@@ -1,0 +1,135 @@
+
+##### 2026-12-01T14:31:42.597+00:00 cwd=/home/ung0704/tpcx-ai-team3/kit
+##### /home/ung0704/tpcx-ai-team3/runtime/uc02-validated-venv/bin/python /home/ung0704/tpcx-ai-team3/benchmark/validate_uc02.py --run-dir /home/ung0704/tpcx-ai-team3/results/uc02/sf3/kit-003 --raw /home/ung0704/tpcx-ai-team3/kit/output/m3/sf3/uc02 --hdfs-data m3/sf3/uc02/data --model-url m3/sf3/uc02/kit-003/model --holdout-raw /home/ung0704/tpcx-ai-team3/kit/output/m3/holdout/uc02-holdout-m3
+{
+  "workload": "uc02",
+  "raw_dir": "/home/ung0704/tpcx-ai-team3/kit/output/m3/sf3/uc02",
+  "training": {
+    "rows": 798,
+    "unique_ids": 798,
+    "unique_audio_sha256": 626,
+    "duplicate_audio_rows_within_split": 172,
+    "total_audio_seconds": 1634.075,
+    "mean_audio_seconds": 2.048,
+    "sample_rates_hz": [
+      16000
+    ],
+    "audio_bytes": 52325512,
+    "sequencefile_bytes": 44446506,
+    "unique_normalized_transcripts": 626,
+    "hdfs_bytes": 44493739
+  },
+  "serving": {
+    "rows": 100,
+    "unique_ids": 100,
+    "unique_audio_sha256": 95,
+    "duplicate_audio_rows_within_split": 5,
+    "total_audio_seconds": 213.47,
+    "mean_audio_seconds": 2.135,
+    "sample_rates_hz": [
+      16000
+    ],
+    "audio_bytes": 6835440,
+    "sequencefile_bytes": 5860322,
+    "unique_normalized_transcripts": null,
+    "hdfs_bytes": 5863627
+  },
+  "scoring": {
+    "rows": 100,
+    "unique_ids": 100,
+    "unique_audio_sha256": 97,
+    "duplicate_audio_rows_within_split": 3,
+    "total_audio_seconds": 219.68,
+    "mean_audio_seconds": 2.197,
+    "sample_rates_hz": [
+      16000
+    ],
+    "audio_bytes": 7034160,
+    "sequencefile_bytes": 5959335,
+    "unique_normalized_transcripts": 97,
+    "hdfs_bytes": 5962640
+  },
+  "holdout": {
+    "rows": 100,
+    "unique_ids": 100,
+    "unique_audio_sha256": 100,
+    "duplicate_audio_rows_within_split": 0,
+    "total_audio_seconds": 234.975,
+    "mean_audio_seconds": 2.35,
+    "sample_rates_hz": [
+      16000
+    ],
+    "audio_bytes": 7523600,
+    "sequencefile_bytes": 6477297,
+    "unique_normalized_transcripts": 100,
+    "path": "/home/ung0704/tpcx-ai-team3/kit/output/m3/holdout/uc02-holdout-m3"
+  },
+  "training_overlap": {
+    "serving": {
+      "rows": 100,
+      "rows_with_audio_in_training": 36,
+      "unique_hashes_shared": 32,
+      "rows_with_transcript_in_training": null
+    },
+    "scoring": {
+      "rows": 100,
+      "rows_with_audio_in_training": 34,
+      "unique_hashes_shared": 32,
+      "rows_with_transcript_in_training": 34
+    },
+    "holdout": {
+      "rows": 100,
+      "rows_with_audio_in_training": 0,
+      "unique_hashes_shared": 0,
+      "rows_with_transcript_in_training": 0
+    }
+  },
+  "mfcc_parquet_hdfs_bytes": 19201684,
+  "model_hdfs_bytes": 286369467,
+  "model_dir_hdfs_bytes": 545024723,
+  "serving_predictions": {
+    "rows": 100,
+    "unique_ids": 100,
+    "missing_ids": 0,
+    "unexpected_ids": 0,
+    "one_to_one": true,
+    "empty_transcripts": 0
+  },
+  "scoring_predictions": {
+    "rows": 100,
+    "unique_ids": 100,
+    "missing_ids": 0,
+    "unexpected_ids": 0,
+    "one_to_one": true,
+    "empty_transcripts": 0
+  },
+  "holdout_predictions": {
+    "rows": 100,
+    "unique_ids": 100,
+    "missing_ids": 0,
+    "unexpected_ids": 0,
+    "one_to_one": true,
+    "empty_transcripts": 0
+  },
+  "scoring_wer": {
+    "metric": "word_error_rate",
+    "value": 0.6236786469344608,
+    "threshold": 0.5,
+    "larger_is_better": false,
+    "threshold_met": false,
+    "labels": "/home/ung0704/tpcx-ai-team3/kit/output/m3/sf3/uc02/scoring/CONVERSATION_AUDIO_labels.csv",
+    "predictions": "/home/ung0704/tpcx-ai-team3/results/uc02/sf3/kit-003/predictions/scoring_predictions.csv"
+  },
+  "holdout_wer": {
+    "metric": "word_error_rate",
+    "value": 0.6410256410256411,
+    "threshold": 0.5,
+    "larger_is_better": false,
+    "threshold_met": false,
+    "labels": "/home/ung0704/tpcx-ai-team3/kit/output/m3/holdout/uc02-holdout-m3/CONVERSATION_AUDIO_labels.csv",
+    "predictions": "/home/ung0704/tpcx-ai-team3/results/uc02/sf3/kit-003/predictions/holdout_predictions.csv"
+  },
+  "notes": "scoring_wer = Kit default Scoring data (Driver seed rule); holdout_wer = fixed independent holdout (audio-disjoint from Training); they are reported separately."
+}
+
+##### exit=0 wall=6.481s

@@ -1,0 +1,59 @@
+
+##### 2026-11-30T08:50:13.263+00:00 cwd=/home/ung0704/tpcx-ai-team3/kit
+##### /home/ung0704/tpcx-ai-team3/kit/lib/python-venv/bin/python /home/ung0704/tpcx-ai-team3/benchmark/validate_uc10.py --run-dir /home/ung0704/tpcx-ai-team3/results/uc10/sf1/run-001 --raw /home/ung0704/tpcx-ai-team3/kit/output/m3/sf1/uc10 --hdfs-data m3/sf1/uc10/data --model-url m3/sf1/uc10/run-001/model
+{
+  "serving_predictions": {
+    "rows": 818780,
+    "unique_ids": 735280,
+    "duplicate_id_rows": 83500,
+    "ids_with_conflicting_predictions": 107,
+    "missing_input_ids": 0,
+    "unexpected_ids": 0,
+    "input_rows": 735280,
+    "output_input_row_ratio": 1.1135621803938636,
+    "expected_join_rows": 818780,
+    "actual_equals_expected_join_cardinality": true,
+    "one_to_one": false,
+    "predicted_fraud_ratio": 0.034843303451476584,
+    "bytes": 13829096
+  },
+  "scoring_predictions": {
+    "rows": 1140312,
+    "unique_ids": 1040000,
+    "duplicate_id_rows": 100312,
+    "ids_with_conflicting_predictions": 605,
+    "missing_input_ids": 0,
+    "unexpected_ids": 0,
+    "input_rows": 1040000,
+    "output_input_row_ratio": 1.0964538461538462,
+    "expected_join_rows": 1140312,
+    "actual_equals_expected_join_cardinality": true,
+    "one_to_one": false,
+    "predicted_fraud_ratio": 0.32347725885547113,
+    "bytes": 19258116
+  },
+  "scoring_quality": {
+    "joined_label_prediction_rows": 1140312,
+    "accuracy_recomputed_on_joined_rows": 0.8166308869853163,
+    "accuracy_first_prediction_per_id_diagnostic_only": 0.8161153846153846,
+    "confusion_matrix_tn_fp_fn_tp": [
+      565919,
+      3570,
+      205528,
+      365295
+    ],
+    "precision_fraud": 0.9903216623968119,
+    "recall_fraud": 0.6399444311108697,
+    "kit_metric": {
+      "metric": "accuracy_score",
+      "value": 0.8166308869853163,
+      "threshold": 0.7,
+      "larger_is_better": true,
+      "threshold_met": true,
+      "labels": "/home/ung0704/tpcx-ai-team3/kit/output/m3/sf1/uc10/scoring/financial_transactions_labels.csv",
+      "predictions": "/home/ung0704/tpcx-ai-team3/results/uc10/sf1/run-001/predictions/scoring_predictions.csv"
+    }
+  }
+}
+
+##### exit=0 wall=11.521s

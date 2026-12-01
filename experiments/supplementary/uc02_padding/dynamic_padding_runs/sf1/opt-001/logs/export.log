@@ -1,0 +1,161 @@
+26/11/30 13:02:39 WARN Utils: Your hostname, daeung0704 resolves to a loopback address: 127.0.1.1; using 192.168.64.2 instead (on interface enp0s1)
+26/11/30 13:02:39 WARN Utils: Set SPARK_LOCAL_IP if you need to bind to another address
+26/11/30 13:02:40 INFO SparkContext: Running Spark version 3.5.9
+26/11/30 13:02:40 INFO SparkContext: OS info Linux, 5.15.0-203-generic, aarch64
+26/11/30 13:02:40 INFO SparkContext: Java version 1.8.0_504
+26/11/30 13:02:40 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+26/11/30 13:02:40 INFO ResourceUtils: ==============================================================
+26/11/30 13:02:40 INFO ResourceUtils: No custom resources configured for spark.driver.
+26/11/30 13:02:40 INFO ResourceUtils: ==============================================================
+26/11/30 13:02:40 INFO SparkContext: Submitted application: uc02-opt-export
+26/11/30 13:02:40 INFO ResourceProfile: Default ResourceProfile created, executor resources: Map(cores -> name: cores, amount: 1, script: , vendor: , memory -> name: memory, amount: 1024, script: , vendor: , offHeap -> name: offHeap, amount: 0, script: , vendor: ), task resources: Map(cpus -> name: cpus, amount: 1.0)
+26/11/30 13:02:40 INFO ResourceProfile: Limiting resource is cpu
+26/11/30 13:02:40 INFO ResourceProfileManager: Added ResourceProfile id: 0
+26/11/30 13:02:40 INFO SecurityManager: Changing view acls to: ung0704
+26/11/30 13:02:40 INFO SecurityManager: Changing modify acls to: ung0704
+26/11/30 13:02:40 INFO SecurityManager: Changing view acls groups to: 
+26/11/30 13:02:40 INFO SecurityManager: Changing modify acls groups to: 
+26/11/30 13:02:40 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: ung0704; groups with view permissions: EMPTY; users with modify permissions: ung0704; groups with modify permissions: EMPTY
+26/11/30 13:02:40 INFO Utils: Successfully started service 'sparkDriver' on port 41177.
+26/11/30 13:02:40 INFO SparkEnv: Registering MapOutputTracker
+26/11/30 13:02:40 INFO SparkEnv: Registering BlockManagerMaster
+26/11/30 13:02:40 INFO BlockManagerMasterEndpoint: Using org.apache.spark.storage.DefaultTopologyMapper for getting topology information
+26/11/30 13:02:40 INFO BlockManagerMasterEndpoint: BlockManagerMasterEndpoint up
+26/11/30 13:02:40 INFO SparkEnv: Registering BlockManagerMasterHeartbeat
+26/11/30 13:02:40 INFO DiskBlockManager: Created local directory at /tmp/blockmgr-af261579-f9a6-47b1-b546-0e3c95426b33
+26/11/30 13:02:40 INFO MemoryStore: MemoryStore started with capacity 3.0 GiB
+26/11/30 13:02:40 INFO SparkEnv: Registering OutputCommitCoordinator
+26/11/30 13:02:40 INFO JettyUtils: Start Jetty 0.0.0.0:4040 for SparkUI
+26/11/30 13:02:40 INFO Utils: Successfully started service 'SparkUI' on port 4040.
+26/11/30 13:02:40 INFO Executor: Starting executor ID driver on host 192.168.64.2
+26/11/30 13:02:40 INFO Executor: OS info Linux, 5.15.0-203-generic, aarch64
+26/11/30 13:02:40 INFO Executor: Java version 1.8.0_504
+26/11/30 13:02:40 INFO Executor: Starting executor with user classpath (userClassPathFirst = false): ''
+26/11/30 13:02:40 INFO Executor: Created or updated repl class loader org.apache.spark.util.MutableURLClassLoader@7d87dfe9 for default.
+26/11/30 13:02:40 INFO Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port 46299.
+26/11/30 13:02:40 INFO NettyBlockTransferService: Server created on 192.168.64.2:46299
+26/11/30 13:02:40 INFO BlockManager: Using org.apache.spark.storage.RandomBlockReplicationPolicy for block replication policy
+26/11/30 13:02:40 INFO BlockManagerMaster: Registering BlockManager BlockManagerId(driver, 192.168.64.2, 46299, None)
+26/11/30 13:02:40 INFO BlockManagerMasterEndpoint: Registering block manager 192.168.64.2:46299 with 3.0 GiB RAM, BlockManagerId(driver, 192.168.64.2, 46299, None)
+26/11/30 13:02:40 INFO BlockManagerMaster: Registered BlockManager BlockManagerId(driver, 192.168.64.2, 46299, None)
+26/11/30 13:02:40 INFO BlockManager: Initialized BlockManager: BlockManagerId(driver, 192.168.64.2, 46299, None)
+/home/ung0704/tpcx-ai-team3/runtime/uc02-validated-venv/lib/python3.10/site-packages/librosa/util/files.py:10: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  from pkg_resources import resource_filename
+26/11/30 13:02:43 INFO SharedState: spark.sql.warehouse.dir is not set, but hive.metastore.warehouse.dir is set. Setting spark.sql.warehouse.dir to the value of hive.metastore.warehouse.dir.
+26/11/30 13:02:43 INFO SharedState: Warehouse path is 'hdfs://localhost:9000/user/ung0704/warehouse'.
+26/11/30 13:02:45 INFO MemoryStore: Block broadcast_0 stored as values in memory (estimated size 359.1 KiB, free 3.0 GiB)
+26/11/30 13:02:45 INFO MemoryStore: Block broadcast_0_piece0 stored as bytes in memory (estimated size 33.3 KiB, free 3.0 GiB)
+26/11/30 13:02:45 INFO BlockManagerInfo: Added broadcast_0_piece0 in memory on 192.168.64.2:46299 (size: 33.3 KiB, free: 3.0 GiB)
+26/11/30 13:02:45 INFO SparkContext: Created broadcast 0 from textFile at NativeMethodAccessorImpl.java:0
+26/11/30 13:02:45 INFO FileInputFormat: Total input files to process : 1
+26/11/30 13:02:45 INFO SparkContext: Starting job: runJob at PythonRDD.scala:181
+26/11/30 13:02:45 INFO DAGScheduler: Got job 0 (runJob at PythonRDD.scala:181) with 1 output partitions
+26/11/30 13:02:45 INFO DAGScheduler: Final stage: ResultStage 0 (runJob at PythonRDD.scala:181)
+26/11/30 13:02:45 INFO DAGScheduler: Parents of final stage: List()
+26/11/30 13:02:45 INFO DAGScheduler: Missing parents: List()
+26/11/30 13:02:45 INFO DAGScheduler: Submitting ResultStage 0 (PythonRDD[2] at RDD at PythonRDD.scala:53), which has no missing parents
+26/11/30 13:02:45 INFO MemoryStore: Block broadcast_1 stored as values in memory (estimated size 7.9 KiB, free 3.0 GiB)
+26/11/30 13:02:45 INFO MemoryStore: Block broadcast_1_piece0 stored as bytes in memory (estimated size 4.8 KiB, free 3.0 GiB)
+26/11/30 13:02:45 INFO BlockManagerInfo: Added broadcast_1_piece0 in memory on 192.168.64.2:46299 (size: 4.8 KiB, free: 3.0 GiB)
+26/11/30 13:02:45 INFO SparkContext: Created broadcast 1 from broadcast at DAGScheduler.scala:1611
+26/11/30 13:02:45 INFO DAGScheduler: Submitting 1 missing tasks from ResultStage 0 (PythonRDD[2] at RDD at PythonRDD.scala:53) (first 15 tasks are for partitions Vector(0))
+26/11/30 13:02:45 INFO TaskSchedulerImpl: Adding task set 0.0 with 1 tasks resource profile 0
+26/11/30 13:02:45 INFO TaskSetManager: Starting task 0.0 in stage 0.0 (TID 0) (192.168.64.2, executor driver, partition 0, ANY, 9124 bytes) 
+26/11/30 13:02:45 INFO Executor: Running task 0.0 in stage 0.0 (TID 0)
+26/11/30 13:02:45 INFO HadoopRDD: Input split: hdfs://localhost:9000/user/ung0704/output/model/uc02_sf1_batch8_20261110/uc02.spark.model/metadata/part-00000:0+134217728
+26/11/30 13:02:48 INFO PythonRunner: Times: total = 2436, boot = 211, init = 1737, finish = 488
+26/11/30 13:02:48 INFO MemoryStore: Block taskresult_0 stored as bytes in memory (estimated size 274.4 MiB, free 2.8 GiB)
+26/11/30 13:02:48 INFO BlockManagerInfo: Added taskresult_0 in memory on 192.168.64.2:46299 (size: 274.4 MiB, free: 2.8 GiB)
+26/11/30 13:02:48 INFO Executor: Finished task 0.0 in stage 0.0 (TID 0). 287770341 bytes result sent via BlockManager)
+26/11/30 13:02:48 INFO TransportClientFactory: Successfully created connection to /192.168.64.2:46299 after 14 ms (0 ms spent in bootstraps)
+26/11/30 13:02:48 INFO TaskSetManager: Finished task 0.0 in stage 0.0 (TID 0) in 3155 ms on 192.168.64.2 (executor driver) (1/1)
+26/11/30 13:02:48 INFO TaskSchedulerImpl: Removed TaskSet 0.0, whose tasks have all completed, from pool 
+26/11/30 13:02:48 INFO PythonAccumulatorV2: Connected to AccumulatorServer at host: 127.0.0.1 port: 39435
+26/11/30 13:02:48 INFO BlockManagerInfo: Removed taskresult_0 on 192.168.64.2:46299 in memory (size: 274.4 MiB, free: 3.0 GiB)
+26/11/30 13:02:48 INFO DAGScheduler: ResultStage 0 (runJob at PythonRDD.scala:181) finished in 3.207 s
+26/11/30 13:02:48 INFO DAGScheduler: Job 0 is finished. Cancelling potential speculative or zombie tasks for this job
+26/11/30 13:02:48 INFO TaskSchedulerImpl: Killing all running tasks in stage 0: Stage finished
+26/11/30 13:02:48 INFO DAGScheduler: Job 0 finished: runJob at PythonRDD.scala:181, took 3.225500 s
+26/11/30 13:02:52 INFO deprecation: mapred.output.dir is deprecated. Instead, use mapreduce.output.fileoutputformat.outputdir
+26/11/30 13:02:52 INFO HadoopMapRedCommitProtocol: Using output committer class org.apache.hadoop.mapred.FileOutputCommitter
+26/11/30 13:02:52 INFO FileOutputCommitter: File Output Committer Algorithm version is 1
+26/11/30 13:02:52 INFO FileOutputCommitter: FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+26/11/30 13:02:52 INFO SparkContext: Starting job: runJob at SparkHadoopWriter.scala:83
+26/11/30 13:02:52 INFO DAGScheduler: Got job 1 (runJob at SparkHadoopWriter.scala:83) with 1 output partitions
+26/11/30 13:02:52 INFO DAGScheduler: Final stage: ResultStage 1 (runJob at SparkHadoopWriter.scala:83)
+26/11/30 13:02:52 INFO DAGScheduler: Parents of final stage: List()
+26/11/30 13:02:52 INFO DAGScheduler: Missing parents: List()
+26/11/30 13:02:52 INFO DAGScheduler: Submitting ResultStage 1 (MapPartitionsRDD[6] at saveAsTextFile at NativeMethodAccessorImpl.java:0), which has no missing parents
+26/11/30 13:02:52 INFO MemoryStore: Block broadcast_2 stored as values in memory (estimated size 105.3 KiB, free 3.0 GiB)
+26/11/30 13:02:52 INFO MemoryStore: Block broadcast_2_piece0 stored as bytes in memory (estimated size 39.5 KiB, free 3.0 GiB)
+26/11/30 13:02:52 INFO BlockManagerInfo: Added broadcast_2_piece0 in memory on 192.168.64.2:46299 (size: 39.5 KiB, free: 3.0 GiB)
+26/11/30 13:02:52 INFO BlockManagerInfo: Removed broadcast_1_piece0 on 192.168.64.2:46299 in memory (size: 4.8 KiB, free: 3.0 GiB)
+26/11/30 13:02:52 INFO SparkContext: Created broadcast 2 from broadcast at DAGScheduler.scala:1611
+26/11/30 13:02:52 INFO DAGScheduler: Submitting 1 missing tasks from ResultStage 1 (MapPartitionsRDD[6] at saveAsTextFile at NativeMethodAccessorImpl.java:0) (first 15 tasks are for partitions Vector(0))
+26/11/30 13:02:52 INFO TaskSchedulerImpl: Adding task set 1.0 with 1 tasks resource profile 0
+26/11/30 13:02:52 INFO BlockManagerInfo: Removed broadcast_0_piece0 on 192.168.64.2:46299 in memory (size: 33.3 KiB, free: 3.0 GiB)
+26/11/30 13:02:52 WARN TaskSetManager: Stage 1 contains a task of very large size (93253 KiB). The maximum recommended task size is 1000 KiB.
+26/11/30 13:02:52 INFO TaskSetManager: Starting task 0.0 in stage 1.0 (TID 1) (192.168.64.2, executor driver, partition 0, PROCESS_LOCAL, 95491519 bytes) 
+26/11/30 13:02:52 INFO Executor: Running task 0.0 in stage 1.0 (TID 1)
+26/11/30 13:02:52 INFO HadoopMapRedCommitProtocol: Using output committer class org.apache.hadoop.mapred.FileOutputCommitter
+26/11/30 13:02:52 INFO FileOutputCommitter: File Output Committer Algorithm version is 1
+26/11/30 13:02:52 INFO FileOutputCommitter: FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+26/11/30 13:02:53 INFO PythonRunner: Times: total = 92, boot = 2, init = 40, finish = 50
+26/11/30 13:02:53 INFO FileOutputCommitter: Saved output of task 'attempt_202611301302522064656913901601443_0006_m_000000_0' to hdfs://localhost:9000/user/ung0704/m3/sf1/uc02/opt-001/model/uc02.spark.model/metadata/_temporary/0/task_202611301302522064656913901601443_0006_m_000000
+26/11/30 13:02:53 INFO SparkHadoopMapRedUtil: attempt_202611301302522064656913901601443_0006_m_000000_0: Committed. Elapsed time: 3 ms.
+26/11/30 13:02:53 INFO Executor: Finished task 0.0 in stage 1.0 (TID 1). 1663 bytes result sent to driver
+26/11/30 13:02:53 INFO TaskSetManager: Finished task 0.0 in stage 1.0 (TID 1) in 329 ms on 192.168.64.2 (executor driver) (1/1)
+26/11/30 13:02:53 INFO TaskSchedulerImpl: Removed TaskSet 1.0, whose tasks have all completed, from pool 
+26/11/30 13:02:53 INFO DAGScheduler: ResultStage 1 (runJob at SparkHadoopWriter.scala:83) finished in 0.387 s
+26/11/30 13:02:53 INFO DAGScheduler: Job 1 is finished. Cancelling potential speculative or zombie tasks for this job
+26/11/30 13:02:53 INFO TaskSchedulerImpl: Killing all running tasks in stage 1: Stage finished
+26/11/30 13:02:53 INFO DAGScheduler: Job 1 finished: runJob at SparkHadoopWriter.scala:83, took 0.390435 s
+26/11/30 13:02:53 INFO SparkHadoopWriter: Start to commit write Job job_202611301302522064656913901601443_0006.
+26/11/30 13:02:53 INFO SparkHadoopWriter: Write Job job_202611301302522064656913901601443_0006 committed. Elapsed time: 9 ms.
+26/11/30 13:02:53 INFO MemoryStore: Block broadcast_3 stored as values in memory (estimated size 359.1 KiB, free 3.0 GiB)
+26/11/30 13:02:53 INFO MemoryStore: Block broadcast_3_piece0 stored as bytes in memory (estimated size 33.3 KiB, free 3.0 GiB)
+26/11/30 13:02:53 INFO BlockManagerInfo: Added broadcast_3_piece0 in memory on 192.168.64.2:46299 (size: 33.3 KiB, free: 3.0 GiB)
+26/11/30 13:02:53 INFO SparkContext: Created broadcast 3 from textFile at NativeMethodAccessorImpl.java:0
+26/11/30 13:02:53 INFO FileInputFormat: Total input files to process : 1
+26/11/30 13:02:53 INFO SparkContext: Starting job: runJob at PythonRDD.scala:181
+26/11/30 13:02:53 INFO DAGScheduler: Got job 2 (runJob at PythonRDD.scala:181) with 1 output partitions
+26/11/30 13:02:53 INFO DAGScheduler: Final stage: ResultStage 2 (runJob at PythonRDD.scala:181)
+26/11/30 13:02:53 INFO DAGScheduler: Parents of final stage: List()
+26/11/30 13:02:53 INFO DAGScheduler: Missing parents: List()
+26/11/30 13:02:53 INFO DAGScheduler: Submitting ResultStage 2 (PythonRDD[9] at RDD at PythonRDD.scala:53), which has no missing parents
+26/11/30 13:02:53 INFO MemoryStore: Block broadcast_4 stored as values in memory (estimated size 7.9 KiB, free 3.0 GiB)
+26/11/30 13:02:53 INFO MemoryStore: Block broadcast_4_piece0 stored as bytes in memory (estimated size 4.8 KiB, free 3.0 GiB)
+26/11/30 13:02:53 INFO BlockManagerInfo: Added broadcast_4_piece0 in memory on 192.168.64.2:46299 (size: 4.8 KiB, free: 3.0 GiB)
+26/11/30 13:02:53 INFO SparkContext: Created broadcast 4 from broadcast at DAGScheduler.scala:1611
+26/11/30 13:02:53 INFO DAGScheduler: Submitting 1 missing tasks from ResultStage 2 (PythonRDD[9] at RDD at PythonRDD.scala:53) (first 15 tasks are for partitions Vector(0))
+26/11/30 13:02:53 INFO TaskSchedulerImpl: Adding task set 2.0 with 1 tasks resource profile 0
+26/11/30 13:02:53 INFO TaskSetManager: Starting task 0.0 in stage 2.0 (TID 2) (192.168.64.2, executor driver, partition 0, ANY, 9112 bytes) 
+26/11/30 13:02:53 INFO Executor: Running task 0.0 in stage 2.0 (TID 2)
+26/11/30 13:02:53 INFO HadoopRDD: Input split: hdfs://localhost:9000/user/ung0704/m3/sf1/uc02/opt-001/model/uc02.spark.model/metadata/part-00000:0+95482519
+26/11/30 13:02:53 INFO PythonRunner: Times: total = 240, boot = -235, init = 414, finish = 61
+26/11/30 13:02:53 INFO BlockManagerInfo: Removed broadcast_2_piece0 on 192.168.64.2:46299 in memory (size: 39.5 KiB, free: 3.0 GiB)
+26/11/30 13:02:53 INFO MemoryStore: Block taskresult_2 stored as bytes in memory (estimated size 91.5 MiB, free 2.9 GiB)
+26/11/30 13:02:53 INFO BlockManagerInfo: Added taskresult_2 in memory on 192.168.64.2:46299 (size: 91.5 MiB, free: 2.9 GiB)
+26/11/30 13:02:53 INFO Executor: Finished task 0.0 in stage 2.0 (TID 2). 95950597 bytes result sent via BlockManager)
+26/11/30 13:02:53 INFO TaskSetManager: Finished task 0.0 in stage 2.0 (TID 2) in 366 ms on 192.168.64.2 (executor driver) (1/1)
+26/11/30 13:02:53 INFO TaskSchedulerImpl: Removed TaskSet 2.0, whose tasks have all completed, from pool 
+26/11/30 13:02:53 INFO BlockManagerInfo: Removed taskresult_2 on 192.168.64.2:46299 in memory (size: 91.5 MiB, free: 3.0 GiB)
+26/11/30 13:02:53 INFO DAGScheduler: ResultStage 2 (runJob at PythonRDD.scala:181) finished in 0.370 s
+26/11/30 13:02:53 INFO DAGScheduler: Job 2 is finished. Cancelling potential speculative or zombie tasks for this job
+26/11/30 13:02:53 INFO TaskSchedulerImpl: Killing all running tasks in stage 2: Stage finished
+26/11/30 13:02:53 INFO DAGScheduler: Job 2 finished: runJob at PythonRDD.scala:181, took 0.372350 s
+/home/ung0704/tpcx-ai-team3/runtime/uc02-validated-venv/lib/python3.10/site-packages/keras/layers/core/lambda_layer.py:325: UserWarning: UseCase02 is not loaded, but a Lambda layer uses it. It may cause errors.
+  function = cls._parse_function_from_config(
+exported m3/sf1/uc02/opt-001/model/uc02.spark.model input [(None, 284, 26)] params 17892381
+26/11/30 13:02:56 INFO SparkContext: SparkContext is stopping with exitCode 0.
+26/11/30 13:02:56 INFO SparkUI: Stopped Spark web UI at http://192.168.64.2:4040
+26/11/30 13:02:56 INFO MapOutputTrackerMasterEndpoint: MapOutputTrackerMasterEndpoint stopped!
+26/11/30 13:02:56 INFO MemoryStore: MemoryStore cleared
+26/11/30 13:02:56 INFO BlockManager: BlockManager stopped
+26/11/30 13:02:56 INFO BlockManagerMaster: BlockManagerMaster stopped
+26/11/30 13:02:56 INFO OutputCommitCoordinator$OutputCommitCoordinatorEndpoint: OutputCommitCoordinator stopped!
+26/11/30 13:02:56 INFO SparkContext: Successfully stopped SparkContext
+26/11/30 13:02:58 INFO ShutdownHookManager: Shutdown hook called
+26/11/30 13:02:58 INFO ShutdownHookManager: Deleting directory /tmp/spark-92253090-685d-4fb1-8a7f-6dbcdb8d483c
+26/11/30 13:02:58 INFO ShutdownHookManager: Deleting directory /tmp/spark-92253090-685d-4fb1-8a7f-6dbcdb8d483c/pyspark-de0f9a04-c9d2-4cc1-a36f-b97000b88117
+26/11/30 13:02:58 INFO ShutdownHookManager: Deleting directory /tmp/spark-d80d9ff9-9a8a-478d-9289-d5922c5a54e6

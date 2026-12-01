@@ -1,0 +1,19 @@
+stream,use_case,phase,phase_run,sub_phase,command,metric,std_out,std_err,start_time,end_time,phase_name
+POWER_TEST,0,Phase.LOADING,1,SubPhase.PREPARATION,tools/spark/create_hdfs.sh m3/sf3/uc02/data/training,1.322,"Creating m3/sf3/uc02/data/training...
+",,1796124390.3982575,1796124391.7202163,Phase.LOADING_1
+POWER_TEST,0,Phase.LOADING,1,SubPhase.PREPARATION,tools/spark/create_hdfs.sh m3/sf3/uc02/data/serving,0.934,"Creating m3/sf3/uc02/data/serving...
+",,1796124391.731137,1796124392.6652284,Phase.LOADING_1
+POWER_TEST,0,Phase.LOADING,1,SubPhase.WORK,tools/spark/load_hdfs.sh m3/sf3/uc02/data/training /home/ung0704/tpcx-ai-team3/kit/output/m3/sf3/uc02/training/CONVERSATION_AUDIO.csv /home/ung0704/tpcx-ai-team3/kit/output/m3/sf3/uc02/training/CONVERSATION_AUDIO,4.747,"Loading file /home/ung0704/tpcx-ai-team3/kit/output/m3/sf3/uc02/training/CONVERSATION_AUDIO.csv to m3/sf3/uc02/data/training
+Creating sequence file /home/ung0704/tpcx-ai-team3/kit/output/m3/sf3/uc02/training/CONVERSATION_AUDIO.seq from directory /home/ung0704/tpcx-ai-team3/kit/output/m3/sf3/uc02/training/CONVERSATION_AUDIO
+2026-12-01 11:26:34,471 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+2026-12-01 11:26:34,539 INFO compress.CodecPool: Got brand-new compressor [.deflate]
+Create sequence file for directory: /home/ung0704/tpcx-ai-team3/kit/output/m3/sf3/uc02/training/CONVERSATION_AUDIO
+Loading /home/ung0704/tpcx-ai-team3/kit/output/m3/sf3/uc02/training/CONVERSATION_AUDIO.seq to m3/sf3/uc02/data/training
+",,1796124392.675692,1796124397.4227567,Phase.LOADING_1
+POWER_TEST,0,Phase.LOADING,1,SubPhase.WORK,tools/spark/load_hdfs.sh m3/sf3/uc02/data/serving /home/ung0704/tpcx-ai-team3/kit/output/m3/sf3/uc02/serving/CONVERSATION_AUDIO /home/ung0704/tpcx-ai-team3/kit/output/m3/sf3/uc02/serving/CONVERSATION_AUDIO.csv,2.662,"Creating sequence file /home/ung0704/tpcx-ai-team3/kit/output/m3/sf3/uc02/serving/CONVERSATION_AUDIO.seq from directory /home/ung0704/tpcx-ai-team3/kit/output/m3/sf3/uc02/serving/CONVERSATION_AUDIO
+2026-12-01 11:26:37,682 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+2026-12-01 11:26:37,743 INFO compress.CodecPool: Got brand-new compressor [.deflate]
+Create sequence file for directory: /home/ung0704/tpcx-ai-team3/kit/output/m3/sf3/uc02/serving/CONVERSATION_AUDIO
+Loading /home/ung0704/tpcx-ai-team3/kit/output/m3/sf3/uc02/serving/CONVERSATION_AUDIO.seq to m3/sf3/uc02/data/serving
+Loading file /home/ung0704/tpcx-ai-team3/kit/output/m3/sf3/uc02/serving/CONVERSATION_AUDIO.csv to m3/sf3/uc02/data/serving
+",,1796124397.4338596,1796124400.0955627,Phase.LOADING_1

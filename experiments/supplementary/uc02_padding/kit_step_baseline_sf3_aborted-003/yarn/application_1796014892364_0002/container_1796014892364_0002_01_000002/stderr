@@ -1,0 +1,365 @@
+Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+26/11/30 05:31:23 INFO CoarseGrainedExecutorBackend: Started daemon with process name: 5341@daeung0704
+26/11/30 05:31:23 INFO SignalUtils: Registering signal handler for TERM
+26/11/30 05:31:23 INFO SignalUtils: Registering signal handler for HUP
+26/11/30 05:31:23 INFO SignalUtils: Registering signal handler for INT
+26/11/30 05:31:23 WARN Utils: Your hostname, daeung0704 resolves to a loopback address: 127.0.1.1; using 192.168.64.2 instead (on interface enp0s1)
+26/11/30 05:31:23 WARN Utils: Set SPARK_LOCAL_IP if you need to bind to another address
+26/11/30 05:31:23 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+26/11/30 05:31:23 INFO SecurityManager: Changing view acls to: ung0704
+26/11/30 05:31:23 INFO SecurityManager: Changing modify acls to: ung0704
+26/11/30 05:31:23 INFO SecurityManager: Changing view acls groups to: 
+26/11/30 05:31:23 INFO SecurityManager: Changing modify acls groups to: 
+26/11/30 05:31:23 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: ung0704; groups with view permissions: EMPTY; users with modify permissions: ung0704; groups with modify permissions: EMPTY
+26/11/30 05:31:24 INFO TransportClientFactory: Successfully created connection to /192.168.64.2:44195 after 52 ms (0 ms spent in bootstraps)
+26/11/30 05:31:24 INFO SecurityManager: Changing view acls to: ung0704
+26/11/30 05:31:24 INFO SecurityManager: Changing modify acls to: ung0704
+26/11/30 05:31:24 INFO SecurityManager: Changing view acls groups to: 
+26/11/30 05:31:24 INFO SecurityManager: Changing modify acls groups to: 
+26/11/30 05:31:24 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: ung0704; groups with view permissions: EMPTY; users with modify permissions: ung0704; groups with modify permissions: EMPTY
+26/11/30 05:31:24 INFO TransportClientFactory: Successfully created connection to /192.168.64.2:44195 after 2 ms (0 ms spent in bootstraps)
+26/11/30 05:31:24 INFO DiskBlockManager: Created local directory at /home/ung0704/tpcx-ai-team3/data/yarn/local/usercache/ung0704/appcache/application_1796014892364_0002/blockmgr-334222af-8c1e-406f-8dca-af2921959783
+26/11/30 05:31:24 INFO MemoryStore: MemoryStore started with capacity 3.0 GiB
+26/11/30 05:31:24 INFO YarnCoarseGrainedExecutorBackend: Connecting to driver: spark://CoarseGrainedScheduler@192.168.64.2:44195
+26/11/30 05:31:24 INFO ResourceUtils: ==============================================================
+26/11/30 05:31:24 INFO ResourceUtils: No custom resources configured for spark.executor.
+26/11/30 05:31:24 INFO ResourceUtils: ==============================================================
+26/11/30 05:31:24 INFO YarnCoarseGrainedExecutorBackend: Successfully registered with driver
+26/11/30 05:31:24 INFO Executor: Starting executor ID 1 on host daeung0704
+26/11/30 05:31:24 INFO Executor: OS info Linux, 5.15.0-203-generic, aarch64
+26/11/30 05:31:24 INFO Executor: Java version 1.8.0_504
+26/11/30 05:31:24 INFO Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port 44137.
+26/11/30 05:31:24 INFO NettyBlockTransferService: Server created on daeung0704:44137
+26/11/30 05:31:24 INFO BlockManager: Using org.apache.spark.storage.RandomBlockReplicationPolicy for block replication policy
+26/11/30 05:31:24 INFO BlockManagerMaster: Registering BlockManager BlockManagerId(1, daeung0704, 44137, None)
+26/11/30 05:31:24 INFO BlockManagerMaster: Registered BlockManager BlockManagerId(1, daeung0704, 44137, None)
+26/11/30 05:31:24 INFO BlockManager: Initialized BlockManager: BlockManagerId(1, daeung0704, 44137, None)
+26/11/30 05:31:24 INFO Executor: Starting executor with user classpath (userClassPathFirst = false): 'file:/home/ung0704/tpcx-ai-team3/data/yarn/local/usercache/ung0704/appcache/application_1796014892364_0002/container_1796014892364_0002_01_000002/__app__.jar,file:/home/ung0704/tpcx-ai-team3/data/yarn/local/usercache/ung0704/appcache/application_1796014892364_0002/container_1796014892364_0002_01_000002/config-1.4.2.jar,file:/home/ung0704/tpcx-ai-team3/data/yarn/local/usercache/ung0704/appcache/application_1796014892364_0002/container_1796014892364_0002_01_000002/threeten-extra-0.9.jar,file:/home/ung0704/tpcx-ai-team3/data/yarn/local/usercache/ung0704/appcache/application_1796014892364_0002/container_1796014892364_0002_01_000002/akka-actor_2.12-2.5.32.jar,file:/home/ung0704/tpcx-ai-team3/data/yarn/local/usercache/ung0704/appcache/application_1796014892364_0002/container_1796014892364_0002_01_000002/scallop_2.12-4.1.0.jar,file:/home/ung0704/tpcx-ai-team3/data/yarn/local/usercache/ung0704/appcache/application_1796014892364_0002/container_1796014892364_0002_01_000002/sparkts_2.12-0.4.1.jar,file:/home/ung0704/tpcx-ai-team3/data/yarn/local/usercache/ung0704/appcache/application_1796014892364_0002/container_1796014892364_0002_01_000002/xgboost4j-spark_2.12-1.5.0.jar,file:/home/ung0704/tpcx-ai-team3/data/yarn/local/usercache/ung0704/appcache/application_1796014892364_0002/container_1796014892364_0002_01_000002/xgboost4j_2.12-1.5.0.jar,file:/home/ung0704/tpcx-ai-team3/data/yarn/local/usercache/ung0704/appcache/application_1796014892364_0002/container_1796014892364_0002_01_000002/akka-actor_2.12-2.5.32.jar,file:/home/ung0704/tpcx-ai-team3/data/yarn/local/usercache/ung0704/appcache/application_1796014892364_0002/container_1796014892364_0002_01_000002/__app__.jar,file:/home/ung0704/tpcx-ai-team3/data/yarn/local/usercache/ung0704/appcache/application_1796014892364_0002/container_1796014892364_0002_01_000002/scallop_2.12-4.1.0.jar,file:/home/ung0704/tpcx-ai-team3/data/yarn/local/usercache/ung0704/appcache/application_1796014892364_0002/container_1796014892364_0002_01_000002/xgboost4j_2.12-1.5.0.jar,file:/home/ung0704/tpcx-ai-team3/data/yarn/local/usercache/ung0704/appcache/application_1796014892364_0002/container_1796014892364_0002_01_000002/sparkts_2.12-0.4.1.jar,file:/home/ung0704/tpcx-ai-team3/data/yarn/local/usercache/ung0704/appcache/application_1796014892364_0002/container_1796014892364_0002_01_000002/config-1.4.2.jar,file:/home/ung0704/tpcx-ai-team3/data/yarn/local/usercache/ung0704/appcache/application_1796014892364_0002/container_1796014892364_0002_01_000002/threeten-extra-0.9.jar,file:/home/ung0704/tpcx-ai-team3/data/yarn/local/usercache/ung0704/appcache/application_1796014892364_0002/container_1796014892364_0002_01_000002/xgboost4j-spark_2.12-1.5.0.jar'
+26/11/30 05:31:25 INFO Executor: Created or updated repl class loader org.apache.spark.util.MutableURLClassLoader@fe95e93 for default.
+26/11/30 05:31:25 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 0
+26/11/30 05:31:25 INFO Executor: Running task 0.0 in stage 0.0 (TID 0)
+26/11/30 05:31:25 INFO TorrentBroadcast: Started reading broadcast variable 0 with 1 pieces (estimated total size 4.0 MiB)
+26/11/30 05:31:25 INFO TransportClientFactory: Successfully created connection to /192.168.64.2:39005 after 3 ms (0 ms spent in bootstraps)
+26/11/30 05:31:25 INFO MemoryStore: Block broadcast_0_piece0 stored as bytes in memory (estimated size 39.0 KiB, free 3.0 GiB)
+26/11/30 05:31:25 INFO TorrentBroadcast: Reading broadcast variable 0 took 80 ms
+26/11/30 05:31:25 INFO MemoryStore: Block broadcast_0 stored as values in memory (estimated size 107.2 KiB, free 3.0 GiB)
+26/11/30 05:31:26 INFO Executor: Finished task 0.0 in stage 0.0 (TID 0). 2646 bytes result sent to driver
+26/11/30 05:31:33 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 1
+26/11/30 05:31:33 INFO Executor: Running task 0.0 in stage 1.0 (TID 1)
+26/11/30 05:31:33 INFO TorrentBroadcast: Started reading broadcast variable 2 with 1 pieces (estimated total size 4.0 MiB)
+26/11/30 05:31:33 INFO MemoryStore: Block broadcast_2_piece0 stored as bytes in memory (estimated size 7.8 KiB, free 3.0 GiB)
+26/11/30 05:31:33 INFO TorrentBroadcast: Reading broadcast variable 2 took 13 ms
+26/11/30 05:31:33 INFO MemoryStore: Block broadcast_2 stored as values in memory (estimated size 17.1 KiB, free 3.0 GiB)
+26/11/30 05:31:33 INFO CodeGenerator: Code generated in 274.876873 ms
+26/11/30 05:31:33 INFO FileScanRDD: Reading File path: hdfs://localhost:9000/user/ung0704/m3/sf3/uc02/run-001/model/tmp/preprocessed.parquet/part-00000-19e9b248-3416-4999-b470-a2403af353b3-c000.snappy.parquet, range: 0-19201684, partition values: [empty row]
+26/11/30 05:31:33 INFO TorrentBroadcast: Started reading broadcast variable 1 with 1 pieces (estimated total size 4.0 MiB)
+26/11/30 05:31:33 INFO MemoryStore: Block broadcast_1_piece0 stored as bytes in memory (estimated size 36.8 KiB, free 3.0 GiB)
+26/11/30 05:31:33 INFO TorrentBroadcast: Reading broadcast variable 1 took 11 ms
+26/11/30 05:31:33 INFO MemoryStore: Block broadcast_1 stored as values in memory (estimated size 539.5 KiB, free 3.0 GiB)
+26/11/30 05:31:34 INFO Executor: Finished task 0.0 in stage 1.0 (TID 1). 2172 bytes result sent to driver
+26/11/30 05:31:34 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 2
+26/11/30 05:31:34 INFO Executor: Running task 0.0 in stage 3.0 (TID 2)
+26/11/30 05:31:34 INFO MapOutputTrackerWorker: Updating epoch to 1 and clearing cache
+26/11/30 05:31:34 INFO TorrentBroadcast: Started reading broadcast variable 3 with 1 pieces (estimated total size 4.0 MiB)
+26/11/30 05:31:34 INFO MemoryStore: Block broadcast_3_piece0 stored as bytes in memory (estimated size 6.0 KiB, free 3.0 GiB)
+26/11/30 05:31:34 INFO TorrentBroadcast: Reading broadcast variable 3 took 13 ms
+26/11/30 05:31:34 INFO MemoryStore: Block broadcast_3 stored as values in memory (estimated size 12.5 KiB, free 3.0 GiB)
+26/11/30 05:31:34 INFO MapOutputTrackerWorker: Don't have map outputs for shuffle 0, fetching them
+26/11/30 05:31:34 INFO MapOutputTrackerWorker: Doing the fetch; tracker endpoint = NettyRpcEndpointRef(spark://MapOutputTracker@192.168.64.2:44195)
+26/11/30 05:31:34 INFO MapOutputTrackerWorker: Got the map output locations
+26/11/30 05:31:34 INFO ShuffleBlockFetcherIterator: Getting 1 (60.0 B) non-empty blocks including 1 (60.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/11/30 05:31:34 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 10 ms
+26/11/30 05:31:34 INFO CodeGenerator: Code generated in 10.651275 ms
+26/11/30 05:31:34 INFO Executor: Finished task 0.0 in stage 3.0 (TID 2). 3995 bytes result sent to driver
+26/11/30 05:31:34 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 3
+26/11/30 05:31:34 INFO Executor: Running task 0.0 in stage 4.0 (TID 3)
+26/11/30 05:31:34 INFO TorrentBroadcast: Started reading broadcast variable 5 with 1 pieces (estimated total size 4.0 MiB)
+26/11/30 05:31:34 INFO MemoryStore: Block broadcast_5_piece0 stored as bytes in memory (estimated size 9.9 KiB, free 3.0 GiB)
+26/11/30 05:31:34 INFO TorrentBroadcast: Reading broadcast variable 5 took 29 ms
+26/11/30 05:31:34 INFO MemoryStore: Block broadcast_5 stored as values in memory (estimated size 27.2 KiB, free 3.0 GiB)
+26/11/30 05:31:34 INFO CodeGenerator: Code generated in 61.640166 ms
+26/11/30 05:31:34 INFO FileScanRDD: Reading File path: hdfs://localhost:9000/user/ung0704/m3/sf3/uc02/run-001/model/tmp/preprocessed.parquet/part-00000-19e9b248-3416-4999-b470-a2403af353b3-c000.snappy.parquet, range: 0-19201684, partition values: [empty row]
+26/11/30 05:31:34 INFO TorrentBroadcast: Started reading broadcast variable 4 with 1 pieces (estimated total size 4.0 MiB)
+26/11/30 05:31:34 INFO MemoryStore: Block broadcast_4_piece0 stored as bytes in memory (estimated size 37.5 KiB, free 3.0 GiB)
+26/11/30 05:31:34 INFO TorrentBroadcast: Reading broadcast variable 4 took 9 ms
+26/11/30 05:31:34 INFO MemoryStore: Block broadcast_4 stored as values in memory (estimated size 539.5 KiB, free 3.0 GiB)
+26/11/30 05:31:34 INFO CodecPool: Got brand-new decompressor [.snappy]
+26/11/30 05:31:35 INFO Executor: Finished task 0.0 in stage 4.0 (TID 3). 2031 bytes result sent to driver
+26/11/30 05:31:35 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 4
+26/11/30 05:31:35 INFO Executor: Running task 0.0 in stage 6.0 (TID 4)
+26/11/30 05:31:35 INFO MapOutputTrackerWorker: Updating epoch to 2 and clearing cache
+26/11/30 05:31:35 INFO TorrentBroadcast: Started reading broadcast variable 6 with 1 pieces (estimated total size 4.0 MiB)
+26/11/30 05:31:35 INFO MemoryStore: Block broadcast_6_piece0 stored as bytes in memory (estimated size 14.0 KiB, free 3.0 GiB)
+26/11/30 05:31:35 INFO TorrentBroadcast: Reading broadcast variable 6 took 11 ms
+26/11/30 05:31:35 INFO MemoryStore: Block broadcast_6 stored as values in memory (estimated size 34.4 KiB, free 3.0 GiB)
+26/11/30 05:31:35 INFO MapOutputTrackerWorker: Don't have map outputs for shuffle 1, fetching them
+26/11/30 05:31:35 INFO MapOutputTrackerWorker: Doing the fetch; tracker endpoint = NettyRpcEndpointRef(spark://MapOutputTracker@192.168.64.2:44195)
+26/11/30 05:31:35 INFO MapOutputTrackerWorker: Got the map output locations
+26/11/30 05:31:35 INFO ShuffleBlockFetcherIterator: Getting 1 (16.7 MiB) non-empty blocks including 1 (16.7 MiB) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/11/30 05:31:35 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/11/30 05:31:35 INFO CodeGenerator: Code generated in 33.739573 ms
+26/11/30 05:31:36 INFO PythonRunner: Times: total = 937, boot = 469, init = 466, finish = 2
+26/11/30 05:31:36 INFO Executor: Finished task 0.0 in stage 6.0 (TID 4). 83864 bytes result sent to driver
+26/11/30 05:31:36 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 5
+26/11/30 05:31:36 INFO Executor: Running task 0.0 in stage 8.0 (TID 5)
+26/11/30 05:31:36 INFO TorrentBroadcast: Started reading broadcast variable 7 with 1 pieces (estimated total size 4.0 MiB)
+26/11/30 05:31:36 INFO MemoryStore: Block broadcast_7_piece0 stored as bytes in memory (estimated size 18.9 KiB, free 3.0 GiB)
+26/11/30 05:31:36 INFO TorrentBroadcast: Reading broadcast variable 7 took 6 ms
+26/11/30 05:31:36 INFO MemoryStore: Block broadcast_7 stored as values in memory (estimated size 46.6 KiB, free 3.0 GiB)
+26/11/30 05:31:36 INFO ShuffleBlockFetcherIterator: Getting 1 (16.7 MiB) non-empty blocks including 1 (16.7 MiB) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/11/30 05:31:36 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/11/30 05:31:36 INFO CodeGenerator: Code generated in 14.6548 ms
+26/11/30 05:31:38 INFO PythonRunner: Times: total = 1799, boot = 2, init = 413, finish = 1384
+26/11/30 05:31:38 INFO PythonRunner: Times: total = 2050, boot = 10, init = 410, finish = 1630
+26/11/30 05:31:38 INFO Executor: Finished task 0.0 in stage 8.0 (TID 5). 4310 bytes result sent to driver
+26/11/30 05:31:38 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 6
+26/11/30 05:31:38 INFO Executor: Running task 0.0 in stage 10.0 (TID 6)
+26/11/30 05:31:38 INFO TorrentBroadcast: Started reading broadcast variable 8 with 1 pieces (estimated total size 4.0 MiB)
+26/11/30 05:31:38 INFO MemoryStore: Block broadcast_8_piece0 stored as bytes in memory (estimated size 18.9 KiB, free 3.0 GiB)
+26/11/30 05:31:38 INFO TorrentBroadcast: Reading broadcast variable 8 took 6 ms
+26/11/30 05:31:38 INFO MemoryStore: Block broadcast_8 stored as values in memory (estimated size 46.6 KiB, free 3.0 GiB)
+26/11/30 05:31:38 INFO ShuffleBlockFetcherIterator: Getting 1 (16.7 MiB) non-empty blocks including 1 (16.7 MiB) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/11/30 05:31:38 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/11/30 05:31:38 INFO CodeGenerator: Code generated in 17.300359 ms
+26/11/30 05:31:39 INFO PythonRunner: Times: total = 977, boot = -332, init = 403, finish = 906
+26/11/30 05:31:39 INFO PythonRunner: Times: total = 969, boot = -89, init = 153, finish = 905
+26/11/30 05:31:39 INFO Executor: Finished task 0.0 in stage 10.0 (TID 6). 4310 bytes result sent to driver
+26/11/30 05:31:40 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 7
+26/11/30 05:31:40 INFO Executor: Running task 0.0 in stage 12.0 (TID 7)
+26/11/30 05:31:40 INFO TorrentBroadcast: Started reading broadcast variable 9 with 1 pieces (estimated total size 4.0 MiB)
+26/11/30 05:31:40 INFO MemoryStore: Block broadcast_9_piece0 stored as bytes in memory (estimated size 92.1 KiB, free 3.0 GiB)
+26/11/30 05:31:40 INFO TorrentBroadcast: Reading broadcast variable 9 took 9 ms
+26/11/30 05:31:40 INFO MemoryStore: Block broadcast_9 stored as values in memory (estimated size 253.8 KiB, free 3.0 GiB)
+26/11/30 05:31:40 INFO FileOutputCommitter: File Output Committer Algorithm version is 1
+26/11/30 05:31:40 INFO FileOutputCommitter: FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+26/11/30 05:31:40 INFO SQLHadoopMapReduceCommitProtocol: Using user defined output committer class org.apache.parquet.hadoop.ParquetOutputCommitter
+26/11/30 05:31:40 INFO FileOutputCommitter: File Output Committer Algorithm version is 1
+26/11/30 05:31:40 INFO FileOutputCommitter: FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+26/11/30 05:31:40 INFO SQLHadoopMapReduceCommitProtocol: Using output committer class org.apache.parquet.hadoop.ParquetOutputCommitter
+26/11/30 05:31:40 INFO CodecConfig: Compression: SNAPPY
+26/11/30 05:31:40 INFO CodecConfig: Compression: SNAPPY
+26/11/30 05:31:40 INFO ParquetOutputFormat: ParquetRecordWriter [block size: 134217728b, row group padding size: 8388608b, validating: false]
+26/11/30 05:31:40 INFO ParquetWriteSupport: Initialized Parquet WriteSupport with Catalyst schema:
+{
+  "type" : "struct",
+  "fields" : [ {
+    "name" : "features",
+    "type" : {
+      "type" : "array",
+      "elementType" : "double",
+      "containsNull" : true
+    },
+    "nullable" : true,
+    "metadata" : { }
+  }, {
+    "name" : "transcript_seq",
+    "type" : {
+      "type" : "array",
+      "elementType" : "double",
+      "containsNull" : true
+    },
+    "nullable" : true,
+    "metadata" : { }
+  }, {
+    "name" : "features_length",
+    "type" : "long",
+    "nullable" : true,
+    "metadata" : { }
+  }, {
+    "name" : "labels_len",
+    "type" : "long",
+    "nullable" : true,
+    "metadata" : { }
+  } ]
+}
+and corresponding Parquet message type:
+message spark_schema {
+  optional group features (LIST) {
+    repeated group list {
+      optional double element;
+    }
+  }
+  optional group transcript_seq (LIST) {
+    repeated group list {
+      optional double element;
+    }
+  }
+  optional int64 features_length;
+  optional int64 labels_len;
+}
+
+       
+26/11/30 05:31:40 INFO CodecPool: Got brand-new compressor [.snappy]
+26/11/30 05:31:40 INFO ShuffleBlockFetcherIterator: Getting 1 (16.7 MiB) non-empty blocks including 1 (16.7 MiB) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/11/30 05:31:40 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 1 ms
+26/11/30 05:31:41 INFO PythonRunner: Times: total = 1265, boot = -429, init = 504, finish = 1190
+26/11/30 05:31:41 INFO FileOutputCommitter: Saved output of task 'attempt_202611300531391395409463531036080_0012_m_000000_7' to hdfs://localhost:9000/user/ung0704/m3/sf3/uc02/run-001/model/intermediate_train_data.0/_temporary/0/task_202611300531391395409463531036080_0012_m_000000
+26/11/30 05:31:41 INFO SparkHadoopMapRedUtil: attempt_202611300531391395409463531036080_0012_m_000000_7: Committed. Elapsed time: 8 ms.
+26/11/30 05:31:41 INFO Executor: Finished task 0.0 in stage 12.0 (TID 7). 5521 bytes result sent to driver
+26/11/30 05:31:41 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 8
+26/11/30 05:31:41 INFO Executor: Running task 0.0 in stage 13.0 (TID 8)
+26/11/30 05:31:41 INFO TorrentBroadcast: Started reading broadcast variable 10 with 1 pieces (estimated total size 4.0 MiB)
+26/11/30 05:31:41 INFO MemoryStore: Block broadcast_10_piece0 stored as bytes in memory (estimated size 39.0 KiB, free 3.0 GiB)
+26/11/30 05:31:41 INFO TorrentBroadcast: Reading broadcast variable 10 took 6 ms
+26/11/30 05:31:41 INFO MemoryStore: Block broadcast_10 stored as values in memory (estimated size 107.2 KiB, free 3.0 GiB)
+26/11/30 05:31:41 INFO Executor: Finished task 0.0 in stage 13.0 (TID 8). 1900 bytes result sent to driver
+26/11/30 05:31:42 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 9
+26/11/30 05:31:42 INFO Executor: Running task 0.0 in stage 15.0 (TID 9)
+26/11/30 05:31:42 INFO TorrentBroadcast: Started reading broadcast variable 11 with 1 pieces (estimated total size 4.0 MiB)
+26/11/30 05:31:42 INFO MemoryStore: Block broadcast_11_piece0 stored as bytes in memory (estimated size 92.0 KiB, free 3.0 GiB)
+26/11/30 05:31:42 INFO TorrentBroadcast: Reading broadcast variable 11 took 6 ms
+26/11/30 05:31:42 INFO MemoryStore: Block broadcast_11 stored as values in memory (estimated size 253.7 KiB, free 3.0 GiB)
+26/11/30 05:31:42 INFO FileOutputCommitter: File Output Committer Algorithm version is 1
+26/11/30 05:31:42 INFO FileOutputCommitter: FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+26/11/30 05:31:42 INFO SQLHadoopMapReduceCommitProtocol: Using user defined output committer class org.apache.parquet.hadoop.ParquetOutputCommitter
+26/11/30 05:31:42 INFO FileOutputCommitter: File Output Committer Algorithm version is 1
+26/11/30 05:31:42 INFO FileOutputCommitter: FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+26/11/30 05:31:42 INFO SQLHadoopMapReduceCommitProtocol: Using output committer class org.apache.parquet.hadoop.ParquetOutputCommitter
+26/11/30 05:31:42 INFO CodecConfig: Compression: SNAPPY
+26/11/30 05:31:42 INFO CodecConfig: Compression: SNAPPY
+26/11/30 05:31:42 INFO ParquetOutputFormat: ParquetRecordWriter [block size: 134217728b, row group padding size: 8388608b, validating: false]
+26/11/30 05:31:42 INFO ParquetWriteSupport: Initialized Parquet WriteSupport with Catalyst schema:
+{
+  "type" : "struct",
+  "fields" : [ {
+    "name" : "features",
+    "type" : {
+      "type" : "array",
+      "elementType" : "double",
+      "containsNull" : true
+    },
+    "nullable" : true,
+    "metadata" : { }
+  }, {
+    "name" : "transcript_seq",
+    "type" : {
+      "type" : "array",
+      "elementType" : "double",
+      "containsNull" : true
+    },
+    "nullable" : true,
+    "metadata" : { }
+  }, {
+    "name" : "features_length",
+    "type" : "long",
+    "nullable" : true,
+    "metadata" : { }
+  }, {
+    "name" : "labels_len",
+    "type" : "long",
+    "nullable" : true,
+    "metadata" : { }
+  } ]
+}
+and corresponding Parquet message type:
+message spark_schema {
+  optional group features (LIST) {
+    repeated group list {
+      optional double element;
+    }
+  }
+  optional group transcript_seq (LIST) {
+    repeated group list {
+      optional double element;
+    }
+  }
+  optional int64 features_length;
+  optional int64 labels_len;
+}
+
+       
+26/11/30 05:31:42 INFO ShuffleBlockFetcherIterator: Getting 1 (16.7 MiB) non-empty blocks including 1 (16.7 MiB) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/11/30 05:31:42 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 0 ms
+26/11/30 05:31:43 INFO PythonRunner: Times: total = 1209, boot = -2132, init = 2518, finish = 823
+26/11/30 05:31:43 INFO FileOutputCommitter: Saved output of task 'attempt_202611300531416519306892159940812_0015_m_000000_9' to hdfs://localhost:9000/user/ung0704/m3/sf3/uc02/run-001/model/intermediate_val_data.0/_temporary/0/task_202611300531416519306892159940812_0015_m_000000
+26/11/30 05:31:43 INFO SparkHadoopMapRedUtil: attempt_202611300531416519306892159940812_0015_m_000000_9: Committed. Elapsed time: 6 ms.
+26/11/30 05:31:43 INFO Executor: Finished task 0.0 in stage 15.0 (TID 9). 5478 bytes result sent to driver
+26/11/30 05:31:43 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 10
+26/11/30 05:31:43 INFO Executor: Running task 0.0 in stage 16.0 (TID 10)
+26/11/30 05:31:43 INFO TorrentBroadcast: Started reading broadcast variable 12 with 1 pieces (estimated total size 4.0 MiB)
+26/11/30 05:31:43 INFO MemoryStore: Block broadcast_12_piece0 stored as bytes in memory (estimated size 39.0 KiB, free 3.0 GiB)
+26/11/30 05:31:43 INFO TorrentBroadcast: Reading broadcast variable 12 took 6 ms
+26/11/30 05:31:43 INFO MemoryStore: Block broadcast_12 stored as values in memory (estimated size 107.2 KiB, free 3.0 GiB)
+26/11/30 05:31:43 INFO Executor: Finished task 0.0 in stage 16.0 (TID 10). 1900 bytes result sent to driver
+26/11/30 05:31:45 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 11
+26/11/30 05:31:45 INFO Executor: Running task 0.0 in stage 17.0 (TID 11)
+26/11/30 05:31:45 INFO TorrentBroadcast: Started reading broadcast variable 13 with 1 pieces (estimated total size 4.0 MiB)
+26/11/30 05:31:45 INFO MemoryStore: Block broadcast_13_piece0 stored as bytes in memory (estimated size 4.1 KiB, free 3.0 GiB)
+26/11/30 05:31:45 INFO TorrentBroadcast: Reading broadcast variable 13 took 8 ms
+26/11/30 05:31:45 INFO MemoryStore: Block broadcast_13 stored as values in memory (estimated size 6.3 KiB, free 3.0 GiB)
+[0]<stdout>:Pinning current process to the GPU.
+[0]<stdout>:Shared lib path is pointing to: <CDLL '/home/ung0704/tpcx-ai-team3/runtime/uc02-validated-venv/lib/python3.10/site-packages/horovod/tensorflow/mpi_lib.cpython-310-aarch64-linux-gnu.so', handle aaaad8ea52e0 at 0xffff3308c070>
+[0]<stdout>:Training parameters: Epochs: 25, Scaled lr: 0.0010000000474974513, Shuffle: True, random_seed: None
+[0]<stdout>:Train rows: 629, Train batch size: 8, Train_steps_per_epoch: 79
+[0]<stdout>:Val rows: 169, Val batch size: 8, Val_steps_per_epoch: 22
+[0]<stdout>:Checkpoint file: hdfs:///user/ung0704/m3/sf3/uc02/run-001/model/runs/keras_1796016703, Logs dir: hdfs:///user/ung0704/m3/sf3/uc02/run-001/model/runs/keras_1796016703/logs
+[0]<stdout>:
+[0]<stdout>:data_module: <class 'horovod.spark.keras.datamodule.PetastormDataModule'>
+[0]<stderr>:/home/ung0704/tpcx-ai-team3/runtime/uc02-validated-venv/lib/python3.10/site-packages/petastorm/hdfs/namenode.py:270: FutureWarning: pyarrow.hdfs.connect is deprecated as of 2.0.0, please use pyarrow.fs.HadoopFileSystem instead.
+[0]<stderr>:  return pyarrow.hdfs.connect(hostname, url.port or 8020, **kwargs)
+[0]<stderr>:2026-11-30 05:31:53,749 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+[0]<stderr>:/home/ung0704/tpcx-ai-team3/runtime/uc02-validated-venv/lib/python3.10/site-packages/petastorm/etl/dataset_metadata.py:402: FutureWarning: Specifying the 'metadata_nthreads' argument is deprecated as of pyarrow 8.0.0, and the argument will be removed in a future version
+[0]<stderr>:  dataset = pq.ParquetDataset(path_or_paths, filesystem=fs, validate_schema=False, metadata_nthreads=10)
+[0]<stderr>:/home/ung0704/tpcx-ai-team3/runtime/uc02-validated-venv/lib/python3.10/site-packages/petastorm/etl/dataset_metadata.py:362: FutureWarning: 'ParquetDataset.common_metadata' attribute is deprecated as of pyarrow 5.0.0 and will be removed in a future version.
+[0]<stderr>:  if not dataset.common_metadata:
+[0]<stderr>:/home/ung0704/tpcx-ai-team3/runtime/uc02-validated-venv/lib/python3.10/site-packages/petastorm/reader.py:420: FutureWarning: Specifying the 'metadata_nthreads' argument is deprecated as of pyarrow 8.0.0, and the argument will be removed in a future version
+[0]<stderr>:  self.dataset = pq.ParquetDataset(dataset_path, filesystem=pyarrow_filesystem,
+[0]<stderr>:/home/ung0704/tpcx-ai-team3/runtime/uc02-validated-venv/lib/python3.10/site-packages/petastorm/unischema.py:317: FutureWarning: 'ParquetDataset.pieces' attribute is deprecated as of pyarrow 5.0.0 and will be removed in a future version. Specify 'use_legacy_dataset=False' while constructing the ParquetDataset, and then use the '.fragments' attribute instead.
+[0]<stderr>:  meta = parquet_dataset.pieces[0].get_metadata()
+[0]<stderr>:/home/ung0704/tpcx-ai-team3/runtime/uc02-validated-venv/lib/python3.10/site-packages/petastorm/unischema.py:321: FutureWarning: 'ParquetDataset.partitions' attribute is deprecated as of pyarrow 5.0.0 and will be removed in a future version. Specify 'use_legacy_dataset=False' while constructing the ParquetDataset, and then use the '.partitioning' attribute instead.
+[0]<stderr>:  for partition in (parquet_dataset.partitions or []):
+[0]<stderr>:/home/ung0704/tpcx-ai-team3/runtime/uc02-validated-venv/lib/python3.10/site-packages/petastorm/etl/dataset_metadata.py:253: FutureWarning: 'ParquetDataset.metadata' attribute is deprecated as of pyarrow 5.0.0 and will be removed in a future version.
+[0]<stderr>:  metadata = dataset.metadata
+[0]<stderr>:/home/ung0704/tpcx-ai-team3/runtime/uc02-validated-venv/lib/python3.10/site-packages/petastorm/etl/dataset_metadata.py:254: FutureWarning: 'ParquetDataset.common_metadata' attribute is deprecated as of pyarrow 5.0.0 and will be removed in a future version.
+[0]<stderr>:  common_metadata = dataset.common_metadata
+[0]<stderr>:/home/ung0704/tpcx-ai-team3/runtime/uc02-validated-venv/lib/python3.10/site-packages/petastorm/etl/dataset_metadata.py:350: FutureWarning: 'ParquetDataset.pieces' attribute is deprecated as of pyarrow 5.0.0 and will be removed in a future version. Specify 'use_legacy_dataset=False' while constructing the ParquetDataset, and then use the '.fragments' attribute instead.
+[0]<stderr>:  futures_list = [thread_pool.submit(_split_piece, piece, dataset.fs.open) for piece in dataset.pieces]
+[0]<stderr>:/home/ung0704/tpcx-ai-team3/runtime/uc02-validated-venv/lib/python3.10/site-packages/petastorm/etl/dataset_metadata.py:350: FutureWarning: 'ParquetDataset.fs' attribute is deprecated as of pyarrow 5.0.0 and will be removed in a future version. Specify 'use_legacy_dataset=False' while constructing the ParquetDataset, and then use the '.filesystem' attribute instead.
+[0]<stderr>:  futures_list = [thread_pool.submit(_split_piece, piece, dataset.fs.open) for piece in dataset.pieces]
+[0]<stderr>:/home/ung0704/tpcx-ai-team3/runtime/uc02-validated-venv/lib/python3.10/site-packages/petastorm/etl/dataset_metadata.py:334: FutureWarning: ParquetDatasetPiece is deprecated as of pyarrow 5.0.0 and will be removed in a future version.
+[0]<stderr>:  return [pq.ParquetDatasetPiece(piece.path, open_file_func=fs_open,
+[0]<stderr>:/home/ung0704/tpcx-ai-team3/runtime/uc02-validated-venv/lib/python3.10/site-packages/petastorm/hdfs/namenode.py:270: FutureWarning: pyarrow.hdfs.connect is deprecated as of 2.0.0, please use pyarrow.fs.HadoopFileSystem instead.
+[0]<stderr>:  return pyarrow.hdfs.connect(hostname, url.port or 8020, **kwargs)
+[0]<stderr>:/home/ung0704/tpcx-ai-team3/runtime/uc02-validated-venv/lib/python3.10/site-packages/petastorm/etl/dataset_metadata.py:402: FutureWarning: Specifying the 'metadata_nthreads' argument is deprecated as of pyarrow 8.0.0, and the argument will be removed in a future version
+[0]<stderr>:  dataset = pq.ParquetDataset(path_or_paths, filesystem=fs, validate_schema=False, metadata_nthreads=10)
+[0]<stderr>:/home/ung0704/tpcx-ai-team3/runtime/uc02-validated-venv/lib/python3.10/site-packages/petastorm/etl/dataset_metadata.py:362: FutureWarning: 'ParquetDataset.common_metadata' attribute is deprecated as of pyarrow 5.0.0 and will be removed in a future version.
+[0]<stderr>:  if not dataset.common_metadata:
+[0]<stderr>:/home/ung0704/tpcx-ai-team3/runtime/uc02-validated-venv/lib/python3.10/site-packages/petastorm/reader.py:420: FutureWarning: Specifying the 'metadata_nthreads' argument is deprecated as of pyarrow 8.0.0, and the argument will be removed in a future version
+[0]<stderr>:  self.dataset = pq.ParquetDataset(dataset_path, filesystem=pyarrow_filesystem,
+[0]<stderr>:/home/ung0704/tpcx-ai-team3/runtime/uc02-validated-venv/lib/python3.10/site-packages/petastorm/unischema.py:317: FutureWarning: 'ParquetDataset.pieces' attribute is deprecated as of pyarrow 5.0.0 and will be removed in a future version. Specify 'use_legacy_dataset=False' while constructing the ParquetDataset, and then use the '.fragments' attribute instead.
+[0]<stderr>:  meta = parquet_dataset.pieces[0].get_metadata()
+[0]<stderr>:/home/ung0704/tpcx-ai-team3/runtime/uc02-validated-venv/lib/python3.10/site-packages/petastorm/unischema.py:321: FutureWarning: 'ParquetDataset.partitions' attribute is deprecated as of pyarrow 5.0.0 and will be removed in a future version. Specify 'use_legacy_dataset=False' while constructing the ParquetDataset, and then use the '.partitioning' attribute instead.
+[0]<stderr>:  for partition in (parquet_dataset.partitions or []):
+[0]<stderr>:/home/ung0704/tpcx-ai-team3/runtime/uc02-validated-venv/lib/python3.10/site-packages/petastorm/etl/dataset_metadata.py:253: FutureWarning: 'ParquetDataset.metadata' attribute is deprecated as of pyarrow 5.0.0 and will be removed in a future version.
+[0]<stderr>:  metadata = dataset.metadata
+[0]<stderr>:/home/ung0704/tpcx-ai-team3/runtime/uc02-validated-venv/lib/python3.10/site-packages/petastorm/etl/dataset_metadata.py:254: FutureWarning: 'ParquetDataset.common_metadata' attribute is deprecated as of pyarrow 5.0.0 and will be removed in a future version.
+[0]<stderr>:  common_metadata = dataset.common_metadata
+[0]<stderr>:/home/ung0704/tpcx-ai-team3/runtime/uc02-validated-venv/lib/python3.10/site-packages/petastorm/etl/dataset_metadata.py:350: FutureWarning: 'ParquetDataset.pieces' attribute is deprecated as of pyarrow 5.0.0 and will be removed in a future version. Specify 'use_legacy_dataset=False' while constructing the ParquetDataset, and then use the '.fragments' attribute instead.
+[0]<stderr>:  futures_list = [thread_pool.submit(_split_piece, piece, dataset.fs.open) for piece in dataset.pieces]
+[0]<stderr>:/home/ung0704/tpcx-ai-team3/runtime/uc02-validated-venv/lib/python3.10/site-packages/petastorm/etl/dataset_metadata.py:350: FutureWarning: 'ParquetDataset.fs' attribute is deprecated as of pyarrow 5.0.0 and will be removed in a future version. Specify 'use_legacy_dataset=False' while constructing the ParquetDataset, and then use the '.filesystem' attribute instead.
+[0]<stderr>:  futures_list = [thread_pool.submit(_split_piece, piece, dataset.fs.open) for piece in dataset.pieces]
+[0]<stderr>:/home/ung0704/tpcx-ai-team3/runtime/uc02-validated-venv/lib/python3.10/site-packages/petastorm/etl/dataset_metadata.py:334: FutureWarning: ParquetDatasetPiece is deprecated as of pyarrow 5.0.0 and will be removed in a future version.
+[0]<stderr>:  return [pq.ParquetDatasetPiece(piece.path, open_file_func=fs_open,
+[0]<stderr>:/home/ung0704/tpcx-ai-team3/runtime/uc02-validated-venv/lib/python3.10/site-packages/petastorm/arrow_reader_worker.py:140: FutureWarning: 'ParquetDataset.fs' attribute is deprecated as of pyarrow 5.0.0 and will be removed in a future version. Specify 'use_legacy_dataset=False' while constructing the ParquetDataset, and then use the '.filesystem' attribute instead.
+[0]<stderr>:  parquet_file = ParquetFile(self._dataset.fs.open(piece.path))
+[0]<stderr>:/home/ung0704/tpcx-ai-team3/runtime/uc02-validated-venv/lib/python3.10/site-packages/petastorm/arrow_reader_worker.py:288: FutureWarning: 'ParquetDataset.partitions' attribute is deprecated as of pyarrow 5.0.0 and will be removed in a future version. Specify 'use_legacy_dataset=False' while constructing the ParquetDataset, and then use the '.partitioning' attribute instead.
+[0]<stderr>:  partition_names = self._dataset.partitions.partition_names if self._dataset.partitions else set()
+[0]<stderr>:/home/ung0704/tpcx-ai-team3/runtime/uc02-validated-venv/lib/python3.10/site-packages/petastorm/arrow_reader_worker.py:291: FutureWarning: 'ParquetDataset.partitions' attribute is deprecated as of pyarrow 5.0.0 and will be removed in a future version. Specify 'use_legacy_dataset=False' while constructing the ParquetDataset, and then use the '.partitioning' attribute instead.
+[0]<stderr>:  table = piece.read(columns=column_names - partition_names, partitions=self._dataset.partitions)
+[0]<stderr>:WARNING:tensorflow:From /home/ung0704/tpcx-ai-team3/runtime/uc02-validated-venv/lib/python3.10/site-packages/horovod/spark/keras/util.py:71: unbatch (from tensorflow.python.data.experimental.ops.batching) is deprecated and will be removed in a future version.
+[0]<stderr>:Instructions for updating:
+[0]<stderr>:Use `tf.data.Dataset.unbatch()`.
+[0]<stdout>:Epoch 1/25
+[0]<stdout>:[0]<stdout>: 1/79 [..............................] - ETA: 20:18 - loss: 235.1832[0]<stdout>: 2/79 [..............................] - ETA: 12:13 - loss: 215.0880[0]<stdout>: 3/79 [>.............................] - ETA: 12:05 - loss: 216.3909[0]<stdout>: 4/79 [>.............................] - ETA: 11:45 - loss: 198.1427[0]<stdout>: 5/79 [>.............................] - ETA: 11:35 - loss: 185.8967[0]<stdout>: 6/79 [=>............................] - ETA: 11:24 - loss: 174.7500[0]<stdout>: 7/79 [=>............................] - ETA: 11:20 - loss: 167.5976[0]<stdout>: 8/79 [==>...........................] - ETA: 11:09 - loss: 160.2586[0]<stdout>: 9/79 [==>...........................] - ETA: 10:55 - loss: 154.5620[0]<stdout>:10/79 [==>...........................] - ETA: 10:43 - loss: 149.8232[0]<stdout>:11/79 [===>..........................] - ETA: 10:32 - loss: 143.2034[0]<stdout>:12/79 [===>..........................] - ETA: 10:20 - loss: 137.8558[0]<stdout>:13/79 [===>..........................] - ETA: 10:18 - loss: 134.2859[0]<stdout>:14/79 [====>.........................] - ETA: 10:52 - loss: 131.6015[0]<stdout>:15/79 [====>.........................] - ETA: 11:15 - loss: 127.3491[0]<stdout>:16/79 [=====>........................] - ETA: 11:01 - loss: 123.7057[0]<stdout>:17/79 [=====>........................] - ETA: 11:03 - loss: 120.5698[0]<stdout>:18/79 [=====>........................] - ETA: 11:12 - loss: 118.3882[0]<stdout>:19/79 [======>.......................] - ETA: 11:34 - loss: 115.3270[0]<stdout>:20/79 [======>.......................] - ETA: 11:17 - loss: 115.8292[0]<stdout>:21/79 [======>.......................] - ETA: 11:01 - loss: 113.7280[0]<stdout>:22/79 [=======>......................] - ETA: 10:46 - loss: 111.5308[0]<stdout>:23/79 [=======>......................] - ETA: 10:39 - loss: 109.7132[0]<stdout>:24/79 [========>.....................] - ETA: 10:29 - loss: 108.0010[0]<stdout>:25/79 [========>.....................] - ETA: 10:51 - loss: 106.3941[0]<stdout>:26/79 [========>.....................] - ETA: 10:43 - loss: 104.9608[0]<stdout>:27/79 [=========>....................] - ETA: 10:27 - loss: 103.5006[0]<stdout>:28/79 [=========>....................] - ETA: 10:24 - loss: 102.9633[0]<stdout>:29/79 [==========>...................] - ETA: 10:46 - loss: 101.1833[0]<stdout>:30/79 [==========>...................] - ETA: 10:41 - loss: 100.2906[0]<stdout>:31/79 [==========>...................] - ETA: 10:31 - loss: 98.9819 [0]<stdout>:32/79 [===========>..................] - ETA: 10:17 - loss: 97.5207[0]<stdout>:33/79 [===========>..................] - ETA: 10:03 - loss: 96.3301[0]<stdout>:34/79 [===========>..................] - ETA: 9:45 - loss: 95.4602 [0]<stdout>:35/79 [============>.................] - ETA: 9:29 - loss: 94.2151[0]<stdout>:36/79 [============>.................] - ETA: 9:11 - loss: 94.1234[0]<stdout>:37/79 [=============>................] - ETA: 8:54 - loss: 93.2834[0]<stdout>:38/79 [=============>................] - ETA: 8:38 - loss: 92.3787[0]<stdout>:39/79 [=============>................] - ETA: 8:26 - loss: 92.1112[0]<stdout>:40/79 [==============>...............] - ETA: 8:18 - loss: 91.4867[0]<stdout>:41/79 [==============>...............] - ETA: 8:06 - loss: 90.6061[0]<stdout>:42/79 [==============>...............] - ETA: 7:52 - loss: 89.6641[0]<stdout>:43/79 [===============>..............] - ETA: 7:38 - loss: 89.4578[0]<stdout>:44/79 [===============>..............] - ETA: 7:22 - loss: 88.9513[0]<stdout>:45/79 [================>.............] - ETA: 7:07 - loss: 88.4894[0]<stdout>:46/79 [================>.............] - ETA: 6:53 - loss: 88.0860[0]<stdout>:47/79 [================>.............] - ETA: 6:40 - loss: 87.6192[0]<stdout>:48/79 [=================>............] - ETA: 6:26 - loss: 87.4492[0]<stdout>:49/79 [=================>............] - ETA: 6:11 - loss: 87.1068[0]<stdout>:50/79 [=================>............] - ETA: 5:57 - loss: 87.1476[0]<stdout>:51/79 [==================>...........] - ETA: 5:43 - loss: 87.6305[0]<stdout>:52/79 [==================>...........] - ETA: 5:29 - loss: 87.2545[0]<stdout>:53/79 [===================>..........] - ETA: 5:15 - loss: 86.7772[0]<stdout>:54/79 [===================>..........] - ETA: 5:01 - loss: 86.5170[0]<stdout>:55/79 [===================>..........] - ETA: 4:48 - loss: 86.1897[0]<stdout>:56/79 [====================>.........] - ETA: 4:35 - loss: 85.9950[0]<stdout>:57/79 [====================>.........] - ETA: 4:22 - loss: 85.5086[0]<stdout>:58/79 [=====================>........] - ETA: 4:10 - loss: 84.9050[0]<stdout>:59/79 [=====================>........] - ETA: 3:59 - loss: 84.6498[0]<stdout>:60/79 [=====================>........] - ETA: 3:47 - loss: 84.1992[0]<stdout>:61/79 [======================>.......] - ETA: 3:35 - loss: 83.8465[0]<stdout>:62/79 [======================>.......] - ETA: 3:23 - loss: 83.5007[0]<stdout>:63/79 [======================>.......] - ETA: 3:11 - loss: 83.0279[0]<stdout>:64/79 [=======================>......] - ETA: 2:59 - loss: 82.9747[0]<stdout>:65/79 [=======================>......] - ETA: 2:47 - loss: 82.3219[0]<stdout>:66/79 [========================>.....] - ETA: 2:34 - loss: 81.9360[0]<stdout>:67/79 [========================>.....] - ETA: 2:22 - loss: 81.4479[0]<stdout>:68/79 [========================>.....] - ETA: 2:10 - loss: 81.3663[0]<stdout>:69/79 [=========================>....] - ETA: 1:58 - loss: 81.4122[0]<stdout>:70/79 [=========================>....] - ETA: 1:46 - loss: 81.1995[0]<stdout>:71/79 [=========================>....] - ETA: 1:33 - loss: 81.2913[0]<stderr>:/home/ung0704/tpcx-ai-team3/runtime/uc02-validated-venv/lib/python3.10/site-packages/petastorm/tf_utils.py:378: UserWarning: Running multiple iterations over make_petastorm_dataset is not recommend for performance issue. Use Reader's num_epochs contructor arguments to set number of iterations,or use tf.data.Dataset's cache() function to cache data of first iteration beforecalling 'repeat' method of Datset class.
+[0]<stderr>:  warnings.warn(_RESET_READER_WARN, category=UserWarning)
+[0]<stdout>:72/79 [==========================>...] - ETA: 1:21 - loss: 81.2878[0]<stdout>:73/79 [==========================>...] - ETA: 1:10 - loss: 81.0376[0]<stdout>:74/79 [===========================>..] - ETA: 58s - loss: 81.3085 [0]<stdout>:75/79 [===========================>..] - ETA: 46s - loss: 81.0862[0]<stdout>:76/79 [===========================>..] - ETA: 34s - loss: 81.2304[0]<stdout>:77/79 [============================>.] - ETA: 23s - loss: 81.2321[0]<stdout>:78/79 [============================>.] - ETA: 11s - loss: 80.7658[0]<stderr>:WARNING:absl:Function `_wrapped_model` contains input name(s) X with unsupported characters which will be renamed to x in the SavedModel.
+[0]<stderr>:WARNING:absl:Found untraced functions such as _update_step_xla, lstm_cell_1_layer_call_fn, lstm_cell_1_layer_call_and_return_conditional_losses, lstm_cell_2_layer_call_fn, lstm_cell_2_layer_call_and_return_conditional_losses while saving (showing 5 of 5). These functions will not be directly callable after loading.
+[0]<stdout>:79/79 [==============================] - ETA: 0s - loss: 80.5899 Syncing local dir /tmp/tmpntnota_k to hdfs dir hdfs:///user/ung0704/m3/sf3/uc02/run-001/model/runs/keras_1796016703
+[0]<stderr>:/home/ung0704/tpcx-ai-team3/runtime/uc02-validated-venv/lib/python3.10/site-packages/horovod/spark/common/store.py:513: FutureWarning: pyarrow.hdfs.connect is deprecated as of 2.0.0, please use pyarrow.fs.HadoopFileSystem instead.
+[0]<stderr>:  return pa.hdfs.connect(**hdfs_kwargs)
+[0]<stdout>:[0]<stdout>:79/79 [==============================] - 980s 12s/step - loss: 80.5899 - val_loss: 64.6616
+[0]<stdout>:Epoch 2/25
+[0]<stdout>:[0]<stdout>: 1/79 [..............................] - ETA: 15:28 - loss: 88.6506[0]<stdout>: 2/79 [..............................] - ETA: 12:51 - loss: 73.7550[0]<stdout>: 3/79 [>.............................] - ETA: 12:57 - loss: 80.0946[0]<stdout>: 4/79 [>.............................] - ETA: 12:49 - loss: 74.5660[0]<stdout>: 5/79 [>.............................] - ETA: 12:49 - loss: 70.8037[0]<stdout>: 6/79 [=>............................] - ETA: 12:48 - loss: 71.2945[0]<stdout>: 7/79 [=>............................] - ETA: 12:35 - loss: 72.0467[0]<stdout>: 8/79 [==>...........................] - ETA: 12:11 - loss: 71.4916[0]<stdout>: 9/79 [==>...........................] - ETA: 11:48 - loss: 71.3363[0]<stdout>:10/79 [==>...........................] - ETA: 11:30 - loss: 70.0249[0]<stdout>:11/79 [===>..........................] - ETA: 11:16 - loss: 68.0294[0]<stdout>:12/79 [===>..........................] - ETA: 11:05 - loss: 67.6326[0]<stdout>:13/79 [===>..........................] - ETA: 10:50 - loss: 66.8268[0]<stdout>:14/79 [====>.........................] - ETA: 10:37 - loss: 66.4891[0]<stdout>:15/79 [====>.........................] - ETA: 10:23 - loss: 65.0941[0]<stdout>:16/79 [=====>........................] - ETA: 10:10 - loss: 65.3161[0]<stdout>:17/79 [=====>........................] - ETA: 9:58 - loss: 65.6562 [0]<stdout>:18/79 [=====>........................] - ETA: 9:47 - loss: 66.2633[0]<stdout>:19/79 [======>.......................] - ETA: 9:35 - loss: 66.1410[0]<stdout>:20/79 [======>.......................] - ETA: 9:23 - loss: 66.0442[0]<stdout>:21/79 [======>.......................] - ETA: 9:15 - loss: 67.2646[0]<stdout>:22/79 [=======>......................] - ETA: 9:07 - loss: 66.9828[0]<stdout>:23/79 [=======>......................] - ETA: 8:57 - loss: 66.4656[0]<stdout>:24/79 [========>.....................] - ETA: 8:47 - loss: 65.8639[0]<stdout>:25/79 [========>.....................] - ETA: 8:37 - loss: 65.5158[0]<stdout>:26/79 [========>.....................] - ETA: 8:27 - loss: 65.2577[0]<stdout>:27/79 [=========>....................] - ETA: 8:19 - loss: 65.4090[0]<stdout>:28/79 [=========>....................] - ETA: 8:10 - loss: 65.5118[0]<stdout>:29/79 [==========>...................] - ETA: 8:00 - loss: 64.8981[0]<stdout>:30/79 [==========>...................] - ETA: 7:50 - loss: 64.7091[0]<stdout>:31/79 [==========>...................] - ETA: 7:40 - loss: 64.3794[0]<stdout>:32/79 [===========>..................] - ETA: 7:37 - loss: 64.1453[0]<stdout>:33/79 [===========>..................] - ETA: 7:29 - loss: 63.9612[0]<stdout>:34/79 [===========>..................] - ETA: 7:18 - loss: 63.4819[0]<stdout>:35/79 [============>.................] - ETA: 7:08 - loss: 63.2474[0]<stdout>:36/79 [============>.................] - ETA: 7:00 - loss: 63.0430[0]<stdout>:37/79 [=============>................] - ETA: 6:51 - loss: 63.0403[0]<stdout>:38/79 [=============>................] - ETA: 6:42 - loss: 62.6700[0]<stdout>:39/79 [=============>................] - ETA: 6:33 - loss: 62.4160[0]<stdout>:40/79 [==============>...............] - ETA: 6:22 - loss: 62.4378[0]<stdout>:41/79 [==============>...............] - ETA: 6:13 - loss: 62.7397[0]<stdout>:42/79 [==============>...............] - ETA: 6:06 - loss: 63.1086[0]<stdout>:43/79 [===============>..............] - ETA: 6:01 - loss: 63.2217[0]<stdout>:44/79 [===============>..............] - ETA: 5:50 - loss: 63.1223[0]<stdout>:45/79 [================>.............] - ETA: 5:39 - loss: 62.9316[0]<stdout>:46/79 [================>.............] - ETA: 5:28 - loss: 62.8477[0]<stdout>:47/79 [================>.............] - ETA: 5:17 - loss: 63.1894[0]<stdout>:48/79 [=================>............] - ETA: 5:06 - loss: 62.9368[0]<stdout>:49/79 [=================>............] - ETA: 4:55 - loss: 63.1217[0]<stdout>:50/79 [=================>............] - ETA: 4:45 - loss: 62.6946[0]<stdout>:51/79 [==================>...........] - ETA: 4:34 - loss: 62.4147[0]<stdout>:52/79 [==================>...........] - ETA: 4:24 - loss: 62.3938[0]<stdout>:53/79 [===================>..........] - ETA: 4:13 - loss: 62.0849[0]<stdout>:54/79 [===================>..........] - ETA: 4:04 - loss: 62.0601[0]<stdout>:55/79 [===================>..........] - ETA: 3:54 - loss: 61.8789[0]<stdout>:56/79 [====================>.........] - ETA: 3:44 - loss: 61.6773[0]<stdout>:57/79 [====================>.........] - ETA: 3:35 - loss: 61.5199[0]<stdout>:58/79 [=====================>........] - ETA: 3:25 - loss: 61.1749[0]<stdout>:59/79 [=====================>........] - ETA: 3:16 - loss: 60.9570[0]<stdout>:60/79 [=====================>........] - ETA: 3:08 - loss: 60.8432[0]<stdout>:61/79 [======================>.......] - ETA: 3:01 - loss: 60.7226[0]<stdout>:62/79 [======================>.......] - ETA: 2:51 - loss: 60.4724[0]<stdout>:63/79 [======================>.......] - ETA: 2:41 - loss: 60.3042[0]<stdout>:64/79 [=======================>......] - ETA: 2:31 - loss: 60.0872[0]<stdout>:65/79 [=======================>......] - ETA: 2:21 - loss: 59.8331[0]<stdout>:66/79 [========================>.....] - ETA: 2:11 - loss: 59.6654[0]<stdout>:67/79 [========================>.....] - ETA: 2:01 - loss: 59.5889[0]<stdout>:68/79 [========================>.....] - ETA: 1:51 - loss: 59.5885[0]<stdout>:69/79 [=========================>....] - ETA: 1:41 - loss: 59.299626/11/30 06:15:54 ERROR CoarseGrainedExecutorBackend: RECEIVED SIGNAL TERM
+26/11/30 06:15:54 INFO MemoryStore: MemoryStore cleared
+26/11/30 06:15:54 INFO BlockManager: BlockManager stopped
+26/11/30 06:15:54 INFO ShutdownHookManager: Shutdown hook called

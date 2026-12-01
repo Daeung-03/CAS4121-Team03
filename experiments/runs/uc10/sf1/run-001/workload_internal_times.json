@@ -1,0 +1,44 @@
+{
+  "scoring": [
+    {
+      "timer": "load time",
+      "seconds": 1.47559499
+    },
+    {
+      "timer": "pre-process time",
+      "seconds": 0.683005437
+    },
+    {
+      "timer": "serve time",
+      "seconds": 0.138623714
+    }
+  ],
+  "serving": [
+    {
+      "timer": "load time",
+      "seconds": 3.276589718
+    },
+    {
+      "timer": "pre-process time",
+      "seconds": 1.627758542
+    },
+    {
+      "timer": "serve time",
+      "seconds": 0.157370742
+    }
+  ],
+  "training": [
+    {
+      "timer": "load time",
+      "seconds": 1.761107335
+    },
+    {
+      "timer": "pre-process time",
+      "seconds": 0.720370964
+    },
+    {
+      "timer": "train time",
+      "seconds": 33.447560817
+    }
+  ]
+}

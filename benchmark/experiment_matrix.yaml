@@ -1,0 +1,41 @@
+# Milestone 3 final experiment conditions (one run per condition).
+# The executable form of this matrix is benchmark/queue_m3.txt (benchmark/run_queue.sh queue_m3.txt);
+# results are in experiments/runs/<workload>/sf<N>/<run_id>/ and are aggregated by analysis/aggregate_results.py.
+
+common:
+  vm: UTM Ubuntu 22.04.5 ARM64, 5 vCPU, 15.6 GiB RAM, no swap
+  hadoop: HDFS 1 NameNode + 1 DataNode (replication 1); YARN 1 ResourceManager + 1 NodeManager (8192 MiB, 4 vcores)
+  spark: Spark 3.5.9, YARN client mode, driver 2g
+  kit: TPCx-AI v2.0.0, workload code unmodified (UseCase02.py, UC10 workload-assembly_2.12-0.1.jar)
+  kit_config: config/kit-spark3-base.yaml (config/make_kit_configs.sh); per run only data/model/output paths,
+              Spark event logging and (resource test) executor cores are changed by run_benchmark.py
+  data_generation: PDGF on the host (linux/amd64 container); nominal SF 1/3/10 -> Kit internal SF 0.5/2.125/12.875
+  data_seed_policy: Kit Driver rule (Training 1234, Serving 1235, Scoring 1234 + int(internal SF) = 1234/1236/1246)
+  stages: [load, scoring_load, training, serving, scoring, holdout (UC02 only), validate]
+  timing: Kit Driver SubPhase.WORK for load/training/serving; subprocess wall time for scoring/holdout inference
+  cache_policy: sync + drop_caches=3 before every measured stage (not included in stage time)
+
+uc02:
+  training_engine: 1 executor x 1 core x 6g (+1g overhead), spark.default.parallelism=1, 1 Horovod worker
+  serving_engine: 1 executor x 2 cores x 6g (+1g overhead), batch 32 (Kit default)
+  hyperparameters: {epochs: 25, batch: 8, optimizer: Adam (Kit default learning rate), padding: Kit default}
+  holdout: 100 WAV, audio- and transcript-disjoint from the SF1/SF3/SF10 Training sets (benchmark/prepare_holdout.py)
+  quality_threshold: WER <= 0.5 (TPCx-AI Clause 7.3.10)
+
+uc10:
+  engines: 1 executor x 2 cores x 6g (+1g overhead) for training and serving
+  model: Kit Scala UC10 (Spark MLlib LogisticRegression, Kit defaults)
+  quality_threshold: accuracy >= 0.7 (TPCx-AI Clause 7.3.10)
+
+data_scalability:
+  - {workload: uc10, sf: 1,  run_id: run-001}
+  - {workload: uc10, sf: 3,  run_id: run-001}
+  - {workload: uc10, sf: 10, run_id: run-001}
+  - {workload: uc02, sf: 1,  run_id: kit-001, tag: kit-default}
+  - {workload: uc02, sf: 3,  run_id: kit-003, tag: kit-default}
+  - {workload: uc02, sf: 10, run_id: kit-001, tag: kit-default}
+
+uc10_resource_test:        # supplementary, Section 3.4 of the report
+  - {workload: uc10, sf: 3, executor_cores: 1, run_id: res-c1-001, stages: [training, serving]}
+  - {workload: uc10, sf: 3, executor_cores: 2, run_id: run-001, reuse: data_scalability uc10 sf3}
+  - {workload: uc10, sf: 3, executor_cores: 4, run_id: res-c4-001, stages: [training, serving]}

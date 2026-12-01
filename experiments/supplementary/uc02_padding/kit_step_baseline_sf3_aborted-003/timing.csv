@@ -1,0 +1,11 @@
+run_id,workload,sf,stage,substage,start_iso,end_iso,start_epoch,end_epoch,wall_s,kit_work_s,kit_prep_s,exit_code,status,scope,note
+run-001,uc02,3,load,drop_caches,2026-11-30T05:29:16.431+00:00,2026-11-30T05:29:16.515+00:00,1796016556.431,1796016556.515,0.084,,,0,success,sync + drop_caches=3 before stage (not part of stage time),
+run-001,uc02,3,load,kit_driver_LOADING,2026-11-30T05:29:16.517+00:00,2026-11-30T05:29:34.738+00:00,1796016556.517,1796016574.738,18.221,11.910,3.367,0,success,Kit Driver LOADING (training+serving): create dirs + load_hdfs.sh (dir2seq for UC02),
+run-001,uc02,3,scoring_load,drop_caches,2026-11-30T05:29:34.921+00:00,2026-11-30T05:29:35.036+00:00,1796016574.922,1796016575.036,0.114,,,0,success,sync + drop_caches=3 before stage (not part of stage time),
+run-001,uc02,3,scoring_load,create+load_hdfs,2026-11-30T05:29:35.037+00:00,2026-11-30T05:29:40.948+00:00,1796016575.037,1796016580.948,5.911,,,0,success,Kit hdfs datastore create + load_hdfs.sh for this split (Driver SCORING_LOADING equivalent),
+run-001,uc02,3,training,drop_caches,2026-11-30T05:29:40.948+00:00,2026-11-30T05:29:41.007+00:00,1796016580.949,1796016581.007,0.059,,,0,success,sync + drop_caches=3 before stage (not part of stage time),
+run-001,uc02,3,training,kit_driver_TRAINING,2026-11-30T05:29:41.009+00:00,2026-11-30T06:15:59.835+00:00,1796016581.009,1796019359.835,2778.826,,,2,failed,Kit Driver TRAINING: spark-submit wall time (load+preprocess+train+model save),
+run-001,uc02,3,serving,skipped,2026-11-30T06:15:59.840+00:00,2026-11-30T06:15:59.840+00:00,1796019359.841,1796019359.841,0.000,,,-1,failed,not executed: earlier failure,
+run-001,uc02,3,scoring,skipped,2026-11-30T06:15:59.840+00:00,2026-11-30T06:15:59.840+00:00,1796019359.841,1796019359.841,0.000,,,-1,failed,not executed: earlier failure,
+run-001,uc02,3,holdout,skipped,2026-11-30T06:15:59.840+00:00,2026-11-30T06:15:59.840+00:00,1796019359.841,1796019359.841,0.000,,,-1,failed,not executed: earlier failure,
+run-001,uc02,3,validate,integrity_quality,2026-11-30T06:15:59.841+00:00,2026-11-30T06:16:10.088+00:00,1796019359.842,1796019370.089,10.247,,,0,success,validation script (not part of benchmark time),

@@ -1,0 +1,4 @@
+# Host-side analysis (analysis/*.py: aggregation and figures). Versions used on the Mac host (/usr/bin/python3 3.9.6).
+numpy==2.0.2
+pandas==2.3.3
+matplotlib==3.9.4

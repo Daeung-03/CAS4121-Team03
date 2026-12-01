@@ -1,0 +1,122 @@
+26/11/30 07:44:47 WARN Utils: Your hostname, daeung0704 resolves to a loopback address: 127.0.1.1; using 192.168.64.2 instead (on interface enp0s1)
+26/11/30 07:44:47 WARN Utils: Set SPARK_LOCAL_IP if you need to bind to another address
+26/11/30 07:44:48 INFO SparkContext: Running Spark version 3.5.9
+26/11/30 07:44:48 INFO SparkContext: OS info Linux, 5.15.0-203-generic, aarch64
+26/11/30 07:44:48 INFO SparkContext: Java version 1.8.0_504
+26/11/30 07:44:48 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+26/11/30 07:44:48 INFO ResourceUtils: ==============================================================
+26/11/30 07:44:48 INFO ResourceUtils: No custom resources configured for spark.driver.
+26/11/30 07:44:48 INFO ResourceUtils: ==============================================================
+26/11/30 07:44:48 INFO SparkContext: Submitted application: uc02-opt-export
+26/11/30 07:44:48 INFO ResourceProfile: Default ResourceProfile created, executor resources: Map(cores -> name: cores, amount: 1, script: , vendor: , memory -> name: memory, amount: 1024, script: , vendor: , offHeap -> name: offHeap, amount: 0, script: , vendor: ), task resources: Map(cpus -> name: cpus, amount: 1.0)
+26/11/30 07:44:48 INFO ResourceProfile: Limiting resource is cpu
+26/11/30 07:44:48 INFO ResourceProfileManager: Added ResourceProfile id: 0
+26/11/30 07:44:48 INFO SecurityManager: Changing view acls to: ung0704
+26/11/30 07:44:48 INFO SecurityManager: Changing modify acls to: ung0704
+26/11/30 07:44:48 INFO SecurityManager: Changing view acls groups to: 
+26/11/30 07:44:48 INFO SecurityManager: Changing modify acls groups to: 
+26/11/30 07:44:48 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: ung0704; groups with view permissions: EMPTY; users with modify permissions: ung0704; groups with modify permissions: EMPTY
+26/11/30 07:44:48 INFO Utils: Successfully started service 'sparkDriver' on port 42627.
+26/11/30 07:44:48 INFO SparkEnv: Registering MapOutputTracker
+26/11/30 07:44:48 INFO SparkEnv: Registering BlockManagerMaster
+26/11/30 07:44:48 INFO BlockManagerMasterEndpoint: Using org.apache.spark.storage.DefaultTopologyMapper for getting topology information
+26/11/30 07:44:48 INFO BlockManagerMasterEndpoint: BlockManagerMasterEndpoint up
+26/11/30 07:44:48 INFO SparkEnv: Registering BlockManagerMasterHeartbeat
+26/11/30 07:44:48 INFO DiskBlockManager: Created local directory at /tmp/blockmgr-8542e8c7-c420-479d-a7e9-984e27f3f167
+26/11/30 07:44:48 INFO MemoryStore: MemoryStore started with capacity 912.3 MiB
+26/11/30 07:44:48 INFO SparkEnv: Registering OutputCommitCoordinator
+26/11/30 07:44:48 INFO JettyUtils: Start Jetty 0.0.0.0:4040 for SparkUI
+26/11/30 07:44:48 INFO Utils: Successfully started service 'SparkUI' on port 4040.
+26/11/30 07:44:48 INFO Executor: Starting executor ID driver on host 192.168.64.2
+26/11/30 07:44:48 INFO Executor: OS info Linux, 5.15.0-203-generic, aarch64
+26/11/30 07:44:48 INFO Executor: Java version 1.8.0_504
+26/11/30 07:44:48 INFO Executor: Starting executor with user classpath (userClassPathFirst = false): ''
+26/11/30 07:44:48 INFO Executor: Created or updated repl class loader org.apache.spark.util.MutableURLClassLoader@79738b52 for default.
+26/11/30 07:44:48 INFO Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port 34853.
+26/11/30 07:44:48 INFO NettyBlockTransferService: Server created on 192.168.64.2:34853
+26/11/30 07:44:48 INFO BlockManager: Using org.apache.spark.storage.RandomBlockReplicationPolicy for block replication policy
+26/11/30 07:44:48 INFO BlockManagerMaster: Registering BlockManager BlockManagerId(driver, 192.168.64.2, 34853, None)
+26/11/30 07:44:48 INFO BlockManagerMasterEndpoint: Registering block manager 192.168.64.2:34853 with 912.3 MiB RAM, BlockManagerId(driver, 192.168.64.2, 34853, None)
+26/11/30 07:44:48 INFO BlockManagerMaster: Registered BlockManager BlockManagerId(driver, 192.168.64.2, 34853, None)
+26/11/30 07:44:48 INFO BlockManager: Initialized BlockManager: BlockManagerId(driver, 192.168.64.2, 34853, None)
+/home/ung0704/tpcx-ai-team3/runtime/uc02-validated-venv/lib/python3.10/site-packages/librosa/util/files.py:10: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  from pkg_resources import resource_filename
+26/11/30 07:44:49 INFO SharedState: spark.sql.warehouse.dir is not set, but hive.metastore.warehouse.dir is set. Setting spark.sql.warehouse.dir to the value of hive.metastore.warehouse.dir.
+26/11/30 07:44:50 INFO SharedState: Warehouse path is 'hdfs://localhost:9000/user/ung0704/warehouse'.
+26/11/30 07:44:52 INFO MemoryStore: Block broadcast_0 stored as values in memory (estimated size 359.1 KiB, free 911.9 MiB)
+26/11/30 07:44:52 INFO MemoryStore: Block broadcast_0_piece0 stored as bytes in memory (estimated size 33.3 KiB, free 911.9 MiB)
+26/11/30 07:44:52 INFO BlockManagerInfo: Added broadcast_0_piece0 in memory on 192.168.64.2:34853 (size: 33.3 KiB, free: 912.3 MiB)
+26/11/30 07:44:52 INFO SparkContext: Created broadcast 0 from textFile at NativeMethodAccessorImpl.java:0
+26/11/30 07:44:52 INFO FileInputFormat: Total input files to process : 1
+26/11/30 07:44:52 INFO SparkContext: Starting job: runJob at PythonRDD.scala:181
+26/11/30 07:44:52 INFO DAGScheduler: Got job 0 (runJob at PythonRDD.scala:181) with 1 output partitions
+26/11/30 07:44:52 INFO DAGScheduler: Final stage: ResultStage 0 (runJob at PythonRDD.scala:181)
+26/11/30 07:44:52 INFO DAGScheduler: Parents of final stage: List()
+26/11/30 07:44:52 INFO DAGScheduler: Missing parents: List()
+26/11/30 07:44:52 INFO DAGScheduler: Submitting ResultStage 0 (PythonRDD[2] at RDD at PythonRDD.scala:53), which has no missing parents
+26/11/30 07:44:52 INFO MemoryStore: Block broadcast_1 stored as values in memory (estimated size 7.9 KiB, free 911.9 MiB)
+26/11/30 07:44:52 INFO MemoryStore: Block broadcast_1_piece0 stored as bytes in memory (estimated size 4.8 KiB, free 911.9 MiB)
+26/11/30 07:44:52 INFO BlockManagerInfo: Added broadcast_1_piece0 in memory on 192.168.64.2:34853 (size: 4.8 KiB, free: 912.3 MiB)
+26/11/30 07:44:52 INFO SparkContext: Created broadcast 1 from broadcast at DAGScheduler.scala:1611
+26/11/30 07:44:52 INFO DAGScheduler: Submitting 1 missing tasks from ResultStage 0 (PythonRDD[2] at RDD at PythonRDD.scala:53) (first 15 tasks are for partitions Vector(0))
+26/11/30 07:44:52 INFO TaskSchedulerImpl: Adding task set 0.0 with 1 tasks resource profile 0
+26/11/30 07:44:52 INFO TaskSetManager: Starting task 0.0 in stage 0.0 (TID 0) (192.168.64.2, executor driver, partition 0, ANY, 9124 bytes) 
+26/11/30 07:44:52 INFO Executor: Running task 0.0 in stage 0.0 (TID 0)
+26/11/30 07:44:52 INFO HadoopRDD: Input split: hdfs://localhost:9000/user/ung0704/output/model/uc02_sf1_batch8_20261110/uc02.spark.model/metadata/part-00000:0+134217728
+26/11/30 07:44:54 ERROR Utils: Uncaught exception in thread stdout writer for /home/ung0704/tpcx-ai-team3/runtime/uc02-validated-venv/bin/python
+java.lang.OutOfMemoryError: Java heap space
+	at java.util.Arrays.copyOfRange(Arrays.java:3664)
+	at java.lang.String.<init>(String.java:207)
+	at java.nio.HeapCharBuffer.toString(HeapCharBuffer.java:585)
+	at java.nio.CharBuffer.toString(CharBuffer.java:1261)
+	at org.apache.hadoop.io.Text.decode(Text.java:412)
+	at org.apache.hadoop.io.Text.decode(Text.java:389)
+	at org.apache.hadoop.io.Text.toString(Text.java:280)
+	at org.apache.spark.SparkContext.$anonfun$textFile$2(SparkContext.scala:1053)
+	at org.apache.spark.SparkContext$$Lambda$1505/1357620596.apply(Unknown Source)
+	at scala.collection.Iterator$$anon$10.next(Iterator.scala:461)
+	at scala.collection.Iterator.foreach(Iterator.scala:943)
+	at scala.collection.Iterator.foreach$(Iterator.scala:943)
+	at scala.collection.AbstractIterator.foreach(Iterator.scala:1431)
+	at org.apache.spark.api.python.PythonRDD$.writeIteratorToStream(PythonRDD.scala:322)
+	at org.apache.spark.api.python.PythonRunner$$anon$2.writeIteratorToStream(PythonRunner.scala:751)
+	at org.apache.spark.api.python.BasePythonRunner$WriterThread.$anonfun$run$1(PythonRunner.scala:451)
+	at org.apache.spark.api.python.BasePythonRunner$WriterThread$$Lambda$1541/1499539003.apply(Unknown Source)
+	at org.apache.spark.util.Utils$.logUncaughtExceptions(Utils.scala:1928)
+	at org.apache.spark.api.python.BasePythonRunner$WriterThread.run(PythonRunner.scala:282)
+Exception in thread "stdout writer for /home/ung0704/tpcx-ai-team3/runtime/uc02-validated-venv/bin/python" java.lang.OutOfMemoryError: Java heap space
+	at java.util.Arrays.copyOfRange(Arrays.java:3664)
+	at java.lang.String.<init>(String.java:207)
+	at java.nio.HeapCharBuffer.toString(HeapCharBuffer.java:585)
+	at java.nio.CharBuffer.toString(CharBuffer.java:1261)
+	at org.apache.hadoop.io.Text.decode(Text.java:412)
+	at org.apache.hadoop.io.Text.decode(Text.java:389)
+	at org.apache.hadoop.io.Text.toString(Text.java:280)
+	at org.apache.spark.SparkContext.$anonfun$textFile$2(SparkContext.scala:1053)
+	at org.apache.spark.SparkContext$$Lambda$1505/1357620596.apply(Unknown Source)
+	at scala.collection.Iterator$$anon$10.next(Iterator.scala:461)
+	at scala.collection.Iterator.foreach(Iterator.scala:943)
+	at scala.collection.Iterator.foreach$(Iterator.scala:943)
+	at scala.collection.AbstractIterator.foreach(Iterator.scala:1431)
+	at org.apache.spark.api.python.PythonRDD$.writeIteratorToStream(PythonRDD.scala:322)
+	at org.apache.spark.api.python.PythonRunner$$anon$2.writeIteratorToStream(PythonRunner.scala:751)
+	at org.apache.spark.api.python.BasePythonRunner$WriterThread.$anonfun$run$1(PythonRunner.scala:451)
+	at org.apache.spark.api.python.BasePythonRunner$WriterThread$$Lambda$1541/1499539003.apply(Unknown Source)
+	at org.apache.spark.util.Utils$.logUncaughtExceptions(Utils.scala:1928)
+	at org.apache.spark.api.python.BasePythonRunner$WriterThread.run(PythonRunner.scala:282)
+26/11/30 08:23:31 INFO SparkContext: Invoking stop() from shutdown hook
+26/11/30 08:23:31 INFO SparkContext: SparkContext is stopping with exitCode 0.
+26/11/30 08:23:31 INFO SparkUI: Stopped Spark web UI at http://192.168.64.2:4040
+26/11/30 08:23:31 INFO DAGScheduler: ResultStage 0 (runJob at PythonRDD.scala:181) failed in 2319.185 s due to Stage cancelled because SparkContext was shut down
+26/11/30 08:23:31 INFO DAGScheduler: Job 0 failed: runJob at PythonRDD.scala:181, took 2319.201487 s
+26/11/30 08:23:31 INFO MapOutputTrackerMasterEndpoint: MapOutputTrackerMasterEndpoint stopped!
+26/11/30 08:23:31 INFO MemoryStore: MemoryStore cleared
+26/11/30 08:23:31 INFO BlockManager: BlockManager stopped
+26/11/30 08:23:31 ERROR Executor: Exception in task 0.0 in stage 0.0 (TID 0): Python worker exited unexpectedly (crashed)
+26/11/30 08:23:31 INFO BlockManagerMaster: BlockManagerMaster stopped
+26/11/30 08:23:31 INFO OutputCommitCoordinator$OutputCommitCoordinatorEndpoint: OutputCommitCoordinator stopped!
+26/11/30 08:23:31 INFO SparkContext: Successfully stopped SparkContext
+26/11/30 08:23:31 INFO ShutdownHookManager: Shutdown hook called
+26/11/30 08:23:31 INFO ShutdownHookManager: Deleting directory /tmp/spark-8e832515-492d-4235-8539-96b1a745c1c3
+26/11/30 08:23:31 INFO ShutdownHookManager: Deleting directory /tmp/spark-3d0abd45-5f4e-447d-9edb-236064a65584
+26/11/30 08:23:31 INFO ShutdownHookManager: Deleting directory /tmp/spark-8e832515-492d-4235-8539-96b1a745c1c3/pyspark-55010463-53e7-48e2-a2b7-c6c47abccf07

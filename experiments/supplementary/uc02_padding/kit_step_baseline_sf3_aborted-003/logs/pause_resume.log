@@ -1,0 +1,5 @@
+PAUSED pid=5554 at 2026-11-30T05:59:52.386Z
+STOP 5554  0.0 /bin/sh -c env HOROVOD_HOSTNAME=daeung0704-a43d0258d5a403475830083590f05ccf
+STOP 5557  452 /home/ung0704/tpcx-ai-team3/runtime/uc02-validated-venv/bin/python -m horov
+all horovod task procs stopped at 2026-11-30T06:00:07.052Z
+DECISION 2026-11-30T06:15:52Z: switch to optimisation experiment (dynamic padding 316 s/epoch incl. validation vs Kit ~830 s); Kit run terminated, not resumed

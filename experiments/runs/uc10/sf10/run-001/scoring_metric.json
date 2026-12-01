@@ -1,0 +1,9 @@
+{
+  "metric": "accuracy_score",
+  "value": 0.8164490961121389,
+  "threshold": 0.7,
+  "larger_is_better": true,
+  "threshold_met": true,
+  "labels": "/home/ung0704/tpcx-ai-team3/kit/output/m3/sf10/uc10/scoring/financial_transactions_labels.csv",
+  "predictions": "/home/ung0704/tpcx-ai-team3/results/uc10/sf10/run-001/predictions/scoring_predictions.csv"
+}

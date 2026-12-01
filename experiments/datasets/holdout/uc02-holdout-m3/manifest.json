@@ -1,0 +1,836 @@
+{
+  "type": "milestone3_fixed_independent_uc02_holdout_not_default_driver_scoring",
+  "selection_rule": "first 100 unique WAV sha256 absent from all Training sets (SF1 M2, SF1/SF3/SF10 M3), ordered by predeclared seed then original row id; no prediction-based selection",
+  "rows": 100,
+  "unique_hashes": 100,
+  "overlap_with_training_audio": {
+    "sf1_m2": 0,
+    "sf1_m3": 0,
+    "sf3_m3": 0,
+    "sf10_m3": 0
+  },
+  "rows_whose_transcript_text_appears_in_any_training": 0,
+  "rejected_training_overlap": 83,
+  "rejected_repeated": 1,
+  "batches": [
+    {
+      "seed": 20261110,
+      "dir": "/Users/hugeung/Documents/26-2/\ube45\ub370\uc774\ud130/Team_Project/.work/uc02-holdout-20261110/candidates/20261110",
+      "records": 100
+    },
+    {
+      "seed": 20261111,
+      "dir": "/Users/hugeung/Documents/26-2/\ube45\ub370\uc774\ud130/Team_Project/.work/uc02-holdout-20261110/candidates/20261111",
+      "records": 100
+    }
+  ],
+  "shared_with_milestone2_holdout": 71,
+  "milestone2_holdout_overlap_with_training": {
+    "sf1_m2": 0,
+    "sf1_m3": 0,
+    "sf3_m3": 10,
+    "sf10_m3": 29
+  },
+  "selected": [
+    {
+      "wav_filename": "CONVERSATION_AUDIO/wavs/1.wav",
+      "transcript": "last years",
+      "source_seed": 20261110,
+      "source_file": "CONVERSATION_AUDIO/wavs/1.wav",
+      "sha256": "f92d693c086624e233a62bb598f98e10e0b83e8c28c42422254e6d9b06da1c94",
+      "transcript_in_any_training": false
+    },
+    {
+      "wav_filename": "CONVERSATION_AUDIO/wavs/2.wav",
+      "transcript": "paper comes in different years",
+      "source_seed": 20261110,
+      "source_file": "CONVERSATION_AUDIO/wavs/8.wav",
+      "sha256": "8cc19e39c17b58a6523f8911d73e49ad31a81494583691f70137ea40aaf1e02e",
+      "transcript_in_any_training": false
+    },
+    {
+      "wav_filename": "CONVERSATION_AUDIO/wavs/3.wav",
+      "transcript": "future of the story is not straight",
+      "source_seed": 20261110,
+      "source_file": "CONVERSATION_AUDIO/wavs/9.wav",
+      "sha256": "efde028eb8a9633a494f73b91cfb1771a780a1fb8b74e5de369f54d98fd2714e",
+      "transcript_in_any_training": false
+    },
+    {
+      "wav_filename": "CONVERSATION_AUDIO/wavs/4.wav",
+      "transcript": "sponge on the roof",
+      "source_seed": 20261110,
+      "source_file": "CONVERSATION_AUDIO/wavs/10.wav",
+      "sha256": "69eb9fda68d98ca7257912553b5383f39e4f6fa4a47aa7822b5e1fb0aa072883",
+      "transcript_in_any_training": false
+    },
+    {
+      "wav_filename": "CONVERSATION_AUDIO/wavs/5.wav",
+      "transcript": "black and blue and brown",
+      "source_seed": 20261110,
+      "source_file": "CONVERSATION_AUDIO/wavs/11.wav",
+      "sha256": "bf544a61b3834ee675416fd0794d07df1e595505f7ee885d1de247ddd1302966",
+      "transcript_in_any_training": false
+    },
+    {
+      "wav_filename": "CONVERSATION_AUDIO/wavs/6.wav",
+      "transcript": "body hair and dark in color",
+      "source_seed": 20261110,
+      "source_file": "CONVERSATION_AUDIO/wavs/12.wav",
+      "sha256": "f7759d2dfe5806ea3ee7e43ab3b5dd97619ce8abeefe794331b61511e26395ce",
+      "transcript_in_any_training": false
+    },
+    {
+      "wav_filename": "CONVERSATION_AUDIO/wavs/7.wav",
+      "transcript": "horse skin is used in all military bands",
+      "source_seed": 20261110,
+      "source_file": "CONVERSATION_AUDIO/wavs/13.wav",
+      "sha256": "e12b3b444b7e4f6fb966eb60431a7a9abeb82b5dae3373a5608cbc266b92c864",
+      "transcript_in_any_training": false
+    },
+    {
+      "wav_filename": "CONVERSATION_AUDIO/wavs/8.wav",
+      "transcript": "late for the price mark",
+      "source_seed": 20261110,
+      "source_file": "CONVERSATION_AUDIO/wavs/15.wav",
+      "sha256": "f053e89600c700b77a96173b9577c72b3a8af2554b8e3f0e5f645e48f703dac3",
+      "transcript_in_any_training": false
+    },
+    {
+      "wav_filename": "CONVERSATION_AUDIO/wavs/9.wav",
+      "transcript": "how to touch",
+      "source_seed": 20261110,
+      "source_file": "CONVERSATION_AUDIO/wavs/20.wav",
+      "sha256": "b6ca4cddc2239978ab5c8effbdcaf7254590b71feefcf266d9481e2e2462c726",
+      "transcript_in_any_training": false
+    },
+    {
+      "wav_filename": "CONVERSATION_AUDIO/wavs/10.wav",
+      "transcript": "fear of the curves changes over time the substance is washed out and play",
+      "source_seed": 20261110,
+      "source_file": "CONVERSATION_AUDIO/wavs/21.wav",
+      "sha256": "49244f9df953e0062188bc76e346ac582fda5d1a4047e001e4c95795f0a00797",
+      "transcript_in_any_training": false
+    },
+    {
+      "wav_filename": "CONVERSATION_AUDIO/wavs/11.wav",
+      "transcript": "take off all",
+      "source_seed": 20261110,
+      "source_file": "CONVERSATION_AUDIO/wavs/22.wav",
+      "sha256": "f441eb564fdd972bdd11502cee0e4d83bee3f9ad1f18b40b229644971dc7b73d",
+      "transcript_in_any_training": false
+    },
+    {
+      "wav_filename": "CONVERSATION_AUDIO/wavs/12.wav",
+      "transcript": "female rats are",
+      "source_seed": 20261110,
+      "source_file": "CONVERSATION_AUDIO/wavs/23.wav",
+      "sha256": "a4baa6513d60acf242136ff7c3d2f6c9706b606c3cda6060bee317d6d29abe3d",
+      "transcript_in_any_training": false
+    },
+    {
+      "wav_filename": "CONVERSATION_AUDIO/wavs/13.wav",
+      "transcript": "edge of bad boy",
+      "source_seed": 20261110,
+      "source_file": "CONVERSATION_AUDIO/wavs/24.wav",
+      "sha256": "fdc3c51e8a9441797e1a4a10d6f78ba61c22ac4978baed77680e5151a42721ed",
+      "transcript_in_any_training": false
+    },
+    {
+      "wav_filename": "CONVERSATION_AUDIO/wavs/14.wav",
+      "transcript": "but there was warm air coming out of mind",
+      "source_seed": 20261110,
+      "source_file": "CONVERSATION_AUDIO/wavs/28.wav",
+      "sha256": "249353d013dce98d537997b59b1cc07c5a0a6ec5518e05b1ee107b1434431fc3",
+      "transcript_in_any_training": false
+    },
+    {
+      "wav_filename": "CONVERSATION_AUDIO/wavs/15.wav",
+      "transcript": "steel is between the wars",
+      "source_seed": 20261110,
+      "source_file": "CONVERSATION_AUDIO/wavs/29.wav",
+      "sha256": "8ef05bff6bf65a505f40f719e6dfa3094920a5a4d71ca87e24a1e907cb0621d8",
+      "transcript_in_any_training": false
+    },
+    {
+      "wav_filename": "CONVERSATION_AUDIO/wavs/16.wav",
+      "transcript": "where the laws come from this organization",
+      "source_seed": 20261110,
+      "source_file": "CONVERSATION_AUDIO/wavs/31.wav",
+      "sha256": "7e7b1b945a84f1507a4aa5afe2c482920b9473accc30123d9e87591ae56bdf5f",
+      "transcript_in_any_training": false
+    },
+    {
+      "wav_filename": "CONVERSATION_AUDIO/wavs/17.wav",
+      "transcript": "who sent the letter",
+      "source_seed": 20261110,
+      "source_file": "CONVERSATION_AUDIO/wavs/32.wav",
+      "sha256": "b23e643798c68449c8e44d6682b41dca9d0790aa6649e38de0aada77a130daec",
+      "transcript_in_any_training": false
+    },
+    {
+      "wav_filename": "CONVERSATION_AUDIO/wavs/18.wav",
+      "transcript": "education is branch for women",
+      "source_seed": 20261110,
+      "source_file": "CONVERSATION_AUDIO/wavs/33.wav",
+      "sha256": "14b9615a474e36de8161f2e7e51625b3af9029cf84c97b5bda0f1f76a953338e",
+      "transcript_in_any_training": false
+    },
+    {
+      "wav_filename": "CONVERSATION_AUDIO/wavs/19.wav",
+      "transcript": "air forces is part of all kinds of sponges",
+      "source_seed": 20261110,
+      "source_file": "CONVERSATION_AUDIO/wavs/35.wav",
+      "sha256": "4f7de17762a4549ab110f59cfe1d7a0b0305a46217dcde0181cceee90d006ee9",
+      "transcript_in_any_training": false
+    },
+    {
+      "wav_filename": "CONVERSATION_AUDIO/wavs/20.wav",
+      "transcript": "while sleeping in water the animals go through towns roads and farms",
+      "source_seed": 20261110,
+      "source_file": "CONVERSATION_AUDIO/wavs/36.wav",
+      "sha256": "7d865dd61b98c979d40ab3f65ae0a5ba9a1d2450cc27c85f55bd92c968a3d82c",
+      "transcript_in_any_training": false
+    },
+    {
+      "wav_filename": "CONVERSATION_AUDIO/wavs/21.wav",
+      "transcript": "army ants do not go from arms to hands",
+      "source_seed": 20261110,
+      "source_file": "CONVERSATION_AUDIO/wavs/38.wav",
+      "sha256": "94b353d4cabd191772478c1aa21a1c0dfb3972c57913430c94d40f56c2fa0d66",
+      "transcript_in_any_training": false
+    },
+    {
+      "wav_filename": "CONVERSATION_AUDIO/wavs/22.wav",
+      "transcript": "he made other changes",
+      "source_seed": 20261110,
+      "source_file": "CONVERSATION_AUDIO/wavs/43.wav",
+      "sha256": "7b565fe6d42f0ea997d8ec9c7a9b26e3a7b40c909857110177e10bd1c6e8c0ab",
+      "transcript_in_any_training": false
+    },
+    {
+      "wav_filename": "CONVERSATION_AUDIO/wavs/23.wav",
+      "transcript": "edge of the new line is about long",
+      "source_seed": 20261110,
+      "source_file": "CONVERSATION_AUDIO/wavs/44.wav",
+      "sha256": "4dc3fbedb2193ec72ec0a467658beaadc6e48482e79055e441a82c3977c329ca",
+      "transcript_in_any_training": false
+    },
+    {
+      "wav_filename": "CONVERSATION_AUDIO/wavs/24.wav",
+      "transcript": "to the train station",
+      "source_seed": 20261110,
+      "source_file": "CONVERSATION_AUDIO/wavs/45.wav",
+      "sha256": "c4ea5543be1936eebada5d860827136f60081083b9e0588d81fe774a6331e2b4",
+      "transcript_in_any_training": false
+    },
+    {
+      "wav_filename": "CONVERSATION_AUDIO/wavs/25.wav",
+      "transcript": "only the red hair",
+      "source_seed": 20261110,
+      "source_file": "CONVERSATION_AUDIO/wavs/50.wav",
+      "sha256": "881223c85a7f9daebe267cbe5b2e3a4b580792b7a6a99bebd1b7f6ca33dbb438",
+      "transcript_in_any_training": false
+    },
+    {
+      "wav_filename": "CONVERSATION_AUDIO/wavs/26.wav",
+      "transcript": "was in prison",
+      "source_seed": 20261110,
+      "source_file": "CONVERSATION_AUDIO/wavs/51.wav",
+      "sha256": "73f25baddde049cb1a1570549a7fd2883e11d4f330602a2e591f52e794a32420",
+      "transcript_in_any_training": false
+    },
+    {
+      "wav_filename": "CONVERSATION_AUDIO/wavs/27.wav",
+      "transcript": "garden forks were made of metal",
+      "source_seed": 20261110,
+      "source_file": "CONVERSATION_AUDIO/wavs/52.wav",
+      "sha256": "13cdae2071baffbdc75bfd7b1e602df37a3d3a8c0ac47b011d75cdc34b0a591c",
+      "transcript_in_any_training": false
+    },
+    {
+      "wav_filename": "CONVERSATION_AUDIO/wavs/28.wav",
+      "transcript": "when you have to work well",
+      "source_seed": 20261110,
+      "source_file": "CONVERSATION_AUDIO/wavs/53.wav",
+      "sha256": "f19bb177d7982ce7e46770307a7ae40aff97a1da5ae3fe4b8d485e2b922a1cd8",
+      "transcript_in_any_training": false
+    },
+    {
+      "wav_filename": "CONVERSATION_AUDIO/wavs/29.wav",
+      "transcript": "friends with memory",
+      "source_seed": 20261110,
+      "source_file": "CONVERSATION_AUDIO/wavs/54.wav",
+      "sha256": "99fca03b6e7a28d217e389e54e92fc856367af07f578beab60d3b6a1703b1327",
+      "transcript_in_any_training": false
+    },
+    {
+      "wav_filename": "CONVERSATION_AUDIO/wavs/30.wav",
+      "transcript": "about girl",
+      "source_seed": 20261110,
+      "source_file": "CONVERSATION_AUDIO/wavs/58.wav",
+      "sha256": "c328430db4df5fd7276f1c55554f121a8a93f795c7c5eb583f4bb377fe3a4ae8",
+      "transcript_in_any_training": false
+    },
+    {
+      "wav_filename": "CONVERSATION_AUDIO/wavs/31.wav",
+      "transcript": "structure of earth",
+      "source_seed": 20261110,
+      "source_file": "CONVERSATION_AUDIO/wavs/60.wav",
+      "sha256": "08411145dbadba71505f58968509960a404310a7df4fa29e7c1f7a11675d3be7",
+      "transcript_in_any_training": false
+    },
+    {
+      "wav_filename": "CONVERSATION_AUDIO/wavs/32.wav",
+      "transcript": "where the name is from",
+      "source_seed": 20261110,
+      "source_file": "CONVERSATION_AUDIO/wavs/64.wav",
+      "sha256": "cd54e6d5efdbba49437a70d40e77bfe0ca4a487b4ce3d98470d996d6f8842a96",
+      "transcript_in_any_training": false
+    },
+    {
+      "wav_filename": "CONVERSATION_AUDIO/wavs/33.wav",
+      "transcript": "to have and have not",
+      "source_seed": 20261110,
+      "source_file": "CONVERSATION_AUDIO/wavs/67.wav",
+      "sha256": "48e62d37bc0743acfd6092f7367f99fa818d59623b5e5ddbc610a8582ed07609",
+      "transcript_in_any_training": false
+    },
+    {
+      "wav_filename": "CONVERSATION_AUDIO/wavs/34.wav",
+      "transcript": "green is test for chemicals",
+      "source_seed": 20261110,
+      "source_file": "CONVERSATION_AUDIO/wavs/68.wav",
+      "sha256": "14b68998c526153edffc14be346fc8fcede0a85ae4476395ca3e89161e742aae",
+      "transcript_in_any_training": false
+    },
+    {
+      "wav_filename": "CONVERSATION_AUDIO/wavs/35.wav",
+      "transcript": "black holes do not fly",
+      "source_seed": 20261110,
+      "source_file": "CONVERSATION_AUDIO/wavs/70.wav",
+      "sha256": "849bff606eb8c709c74b544feebbcaac8131e02b4c52f40d4d1e24e4d36253ea",
+      "transcript_in_any_training": false
+    },
+    {
+      "wav_filename": "CONVERSATION_AUDIO/wavs/36.wav",
+      "transcript": "by this time the quality of the",
+      "source_seed": 20261110,
+      "source_file": "CONVERSATION_AUDIO/wavs/71.wav",
+      "sha256": "9e94e6ccaee9a9f5344230689cc98e8fdc039d8c683eb88417e97a33a12f0d09",
+      "transcript_in_any_training": false
+    },
+    {
+      "wav_filename": "CONVERSATION_AUDIO/wavs/37.wav",
+      "transcript": "still he had to do this",
+      "source_seed": 20261110,
+      "source_file": "CONVERSATION_AUDIO/wavs/72.wav",
+      "sha256": "3b4ca48f8cf897347d2c47109b7057ef579485d5c01cccbca6863ac4eec5505c",
+      "transcript_in_any_training": false
+    },
+    {
+      "wav_filename": "CONVERSATION_AUDIO/wavs/38.wav",
+      "transcript": "different sizes are used to make strong leather",
+      "source_seed": 20261110,
+      "source_file": "CONVERSATION_AUDIO/wavs/73.wav",
+      "sha256": "818102bcee4296a4e29859fc018babd4cd6ba4d7c49e3cd276cb80e35fa29afa",
+      "transcript_in_any_training": false
+    },
+    {
+      "wav_filename": "CONVERSATION_AUDIO/wavs/39.wav",
+      "transcript": "food and",
+      "source_seed": 20261110,
+      "source_file": "CONVERSATION_AUDIO/wavs/74.wav",
+      "sha256": "2dc8ae66636e4aa7cebe5a8d90cf49bd039da2a51cde854f265a68c1e286538e",
+      "transcript_in_any_training": false
+    },
+    {
+      "wav_filename": "CONVERSATION_AUDIO/wavs/40.wav",
+      "transcript": "hearing is soft metal",
+      "source_seed": 20261110,
+      "source_file": "CONVERSATION_AUDIO/wavs/75.wav",
+      "sha256": "143159e94b008c8be8b782d45c16113b44641cf033ce5947737436e075e5232f",
+      "transcript_in_any_training": false
+    },
+    {
+      "wav_filename": "CONVERSATION_AUDIO/wavs/41.wav",
+      "transcript": "simple machines increase or change the direction of plant",
+      "source_seed": 20261110,
+      "source_file": "CONVERSATION_AUDIO/wavs/76.wav",
+      "sha256": "863a6a4a1a1957e00710e7cadae4fe19c8d1a1d7ba021e0c7a6d18c2418f596b",
+      "transcript_in_any_training": false
+    },
+    {
+      "wav_filename": "CONVERSATION_AUDIO/wavs/42.wav",
+      "transcript": "again names that did not get any money from the apple tree",
+      "source_seed": 20261110,
+      "source_file": "CONVERSATION_AUDIO/wavs/78.wav",
+      "sha256": "1f4c1fb5aa41bf41c9f6f33af7c76b3a07956bb55d7ab6047911e1cc74048d35",
+      "transcript_in_any_training": false
+    },
+    {
+      "wav_filename": "CONVERSATION_AUDIO/wavs/43.wav",
+      "transcript": "for some years",
+      "source_seed": 20261110,
+      "source_file": "CONVERSATION_AUDIO/wavs/81.wav",
+      "sha256": "605325348d3ae8e90ae610c175eb3bd0e321e8567b347b01f485832c0a43295b",
+      "transcript_in_any_training": false
+    },
+    {
+      "wav_filename": "CONVERSATION_AUDIO/wavs/44.wav",
+      "transcript": "against the grain",
+      "source_seed": 20261110,
+      "source_file": "CONVERSATION_AUDIO/wavs/82.wav",
+      "sha256": "9cb0ac4d9f949605066de73eb9682eec36b204002a9582595293b95e52d4d85a",
+      "transcript_in_any_training": false
+    },
+    {
+      "wav_filename": "CONVERSATION_AUDIO/wavs/45.wav",
+      "transcript": "as things are",
+      "source_seed": 20261110,
+      "source_file": "CONVERSATION_AUDIO/wavs/87.wav",
+      "sha256": "7a948a46bcdf948ec1cdc119578716dbd528ad4bf708487687d0896e250b4670",
+      "transcript_in_any_training": false
+    },
+    {
+      "wav_filename": "CONVERSATION_AUDIO/wavs/46.wav",
+      "transcript": "water distribution company",
+      "source_seed": 20261110,
+      "source_file": "CONVERSATION_AUDIO/wavs/89.wav",
+      "sha256": "e1d635f257d2cfadf2fc3e54c701a1f38fa4872d8a6bec62df611a1978fe67af",
+      "transcript_in_any_training": false
+    },
+    {
+      "wav_filename": "CONVERSATION_AUDIO/wavs/47.wav",
+      "transcript": "he plays for river plate",
+      "source_seed": 20261110,
+      "source_file": "CONVERSATION_AUDIO/wavs/91.wav",
+      "sha256": "dbb5edf155f607d29b78ca0d35314113d9644971fbbc4294348bad23eea194d0",
+      "transcript_in_any_training": false
+    },
+    {
+      "wav_filename": "CONVERSATION_AUDIO/wavs/48.wav",
+      "transcript": "normal distributions are group of plants",
+      "source_seed": 20261110,
+      "source_file": "CONVERSATION_AUDIO/wavs/92.wav",
+      "sha256": "bf4cdf2e960d0ab02f35d43b3830e522489636eaa55edd3558e29587f604d4cc",
+      "transcript_in_any_training": false
+    },
+    {
+      "wav_filename": "CONVERSATION_AUDIO/wavs/49.wav",
+      "transcript": "knife in",
+      "source_seed": 20261110,
+      "source_file": "CONVERSATION_AUDIO/wavs/93.wav",
+      "sha256": "28ed1d7ee678f42abf7ee5b4d793cdbc92be21f3d9f41b6b6d09761c4be0d9fe",
+      "transcript_in_any_training": false
+    },
+    {
+      "wav_filename": "CONVERSATION_AUDIO/wavs/50.wav",
+      "transcript": "wool",
+      "source_seed": 20261110,
+      "source_file": "CONVERSATION_AUDIO/wavs/95.wav",
+      "sha256": "b117d55caab4569d0660260d05e3be43fdfa7a14d30f666e4d7f5831f3063dc4",
+      "transcript_in_any_training": false
+    },
+    {
+      "wav_filename": "CONVERSATION_AUDIO/wavs/51.wav",
+      "transcript": "change of heart street",
+      "source_seed": 20261110,
+      "source_file": "CONVERSATION_AUDIO/wavs/97.wav",
+      "sha256": "33202cf9d4c5e4a8a64940838e1ba284915d25e87e263eda7f108609875afc33",
+      "transcript_in_any_training": false
+    },
+    {
+      "wav_filename": "CONVERSATION_AUDIO/wavs/52.wav",
+      "transcript": "use of metals",
+      "source_seed": 20261110,
+      "source_file": "CONVERSATION_AUDIO/wavs/98.wav",
+      "sha256": "a7bf13265e5451476f01dd4ccef54319aa161e870fd31d218fbfc043b2820c60",
+      "transcript_in_any_training": false
+    },
+    {
+      "wav_filename": "CONVERSATION_AUDIO/wavs/53.wav",
+      "transcript": "wine comes in different parts of this level of industry agreement",
+      "source_seed": 20261111,
+      "source_file": "CONVERSATION_AUDIO/wavs/1.wav",
+      "sha256": "8972614c9f1883296972f059ece48578804ae32c8eab820b5cf263992300f148",
+      "transcript_in_any_training": false
+    },
+    {
+      "wav_filename": "CONVERSATION_AUDIO/wavs/54.wav",
+      "transcript": "range and",
+      "source_seed": 20261111,
+      "source_file": "CONVERSATION_AUDIO/wavs/2.wav",
+      "sha256": "9bd7607ba82a219cff16142ee7bea63b4f2bbcf82dcf90fa931d9a398638bed5",
+      "transcript_in_any_training": false
+    },
+    {
+      "wav_filename": "CONVERSATION_AUDIO/wavs/55.wav",
+      "transcript": "girl on the line was made",
+      "source_seed": 20261111,
+      "source_file": "CONVERSATION_AUDIO/wavs/3.wav",
+      "sha256": "a0e43127e53919a7c51dba55d86ae7e30a39cd6ee61029863899c98b603dc6a0",
+      "transcript_in_any_training": false
+    },
+    {
+      "wav_filename": "CONVERSATION_AUDIO/wavs/56.wav",
+      "transcript": "new laws were changed new ways taken up",
+      "source_seed": 20261111,
+      "source_file": "CONVERSATION_AUDIO/wavs/5.wav",
+      "sha256": "9e906c40108443b120e037accf3caa603c34d6fc72baa9fa7ab5dcb28c5cd6e8",
+      "transcript_in_any_training": false
+    },
+    {
+      "wav_filename": "CONVERSATION_AUDIO/wavs/57.wav",
+      "transcript": "how ice is formed from",
+      "source_seed": 20261111,
+      "source_file": "CONVERSATION_AUDIO/wavs/6.wav",
+      "sha256": "81958857aa6d8ca0d859325582ed2e3e8e7b3dff1f2a70e2f184fb072723a923",
+      "transcript_in_any_training": false
+    },
+    {
+      "wav_filename": "CONVERSATION_AUDIO/wavs/58.wav",
+      "transcript": "out of",
+      "source_seed": 20261111,
+      "source_file": "CONVERSATION_AUDIO/wavs/7.wav",
+      "sha256": "8549de9f7ba5b1d1949a9fa5c4b3e7f2f5fa21ef64c38950d3f2ebd8ba20012a",
+      "transcript_in_any_training": false
+    },
+    {
+      "wav_filename": "CONVERSATION_AUDIO/wavs/59.wav",
+      "transcript": "band on the river then turns south",
+      "source_seed": 20261111,
+      "source_file": "CONVERSATION_AUDIO/wavs/8.wav",
+      "sha256": "9f0b5488adde8836accc7d6130ae2ccc8fa007d4022a6b2f947b7e8feabe1a76",
+      "transcript_in_any_training": false
+    },
+    {
+      "wav_filename": "CONVERSATION_AUDIO/wavs/60.wav",
+      "transcript": "growth of the war is now healthy",
+      "source_seed": 20261111,
+      "source_file": "CONVERSATION_AUDIO/wavs/11.wav",
+      "sha256": "1fb2b5b78067b01c241d752219a46b84847e5dc1a477a00d690aa0a72ebeda9c",
+      "transcript_in_any_training": false
+    },
+    {
+      "wav_filename": "CONVERSATION_AUDIO/wavs/61.wav",
+      "transcript": "fire is color for the heart of stone",
+      "source_seed": 20261111,
+      "source_file": "CONVERSATION_AUDIO/wavs/12.wav",
+      "sha256": "ac5c05541469838cfdd8e08d1a42c5bb1a07db0e0a0997edaf0a3490357c6d62",
+      "transcript_in_any_training": false
+    },
+    {
+      "wav_filename": "CONVERSATION_AUDIO/wavs/62.wav",
+      "transcript": "like the sun gives off",
+      "source_seed": 20261111,
+      "source_file": "CONVERSATION_AUDIO/wavs/13.wav",
+      "sha256": "1fe19569dd3d19e9bc9698dcbb713e42de73f5f055291d95c50fc7e6726735e0",
+      "transcript_in_any_training": false
+    },
+    {
+      "wav_filename": "CONVERSATION_AUDIO/wavs/63.wav",
+      "transcript": "use as tight end",
+      "source_seed": 20261111,
+      "source_file": "CONVERSATION_AUDIO/wavs/15.wav",
+      "sha256": "b189037c50ead753749739dc903b608fd4f8d948d5719ae70de529b82d104503",
+      "transcript_in_any_training": false
+    },
+    {
+      "wav_filename": "CONVERSATION_AUDIO/wavs/64.wav",
+      "transcript": "by number of churches in the family were poor",
+      "source_seed": 20261111,
+      "source_file": "CONVERSATION_AUDIO/wavs/17.wav",
+      "sha256": "9a10cd11b032753cc80cf50ccca9a5fe3dcbdf70f7d941d071fbd42401c84d42",
+      "transcript_in_any_training": false
+    },
+    {
+      "wav_filename": "CONVERSATION_AUDIO/wavs/65.wav",
+      "transcript": "meat was taken to the body parts of this waste poisoned the land is flat in most places",
+      "source_seed": 20261111,
+      "source_file": "CONVERSATION_AUDIO/wavs/18.wav",
+      "sha256": "d52982f7a137bf42b0a1051a90c76e6e942cb1b308138df56b38ad0fe22ef97e",
+      "transcript_in_any_training": false
+    },
+    {
+      "wav_filename": "CONVERSATION_AUDIO/wavs/66.wav",
+      "transcript": "fear of the free",
+      "source_seed": 20261111,
+      "source_file": "CONVERSATION_AUDIO/wavs/19.wav",
+      "sha256": "383519d6225a681a24e62034a9be7e1459c06dd9b9c410e86c037a2103715527",
+      "transcript_in_any_training": false
+    },
+    {
+      "wav_filename": "CONVERSATION_AUDIO/wavs/67.wav",
+      "transcript": "balance of",
+      "source_seed": 20261111,
+      "source_file": "CONVERSATION_AUDIO/wavs/21.wav",
+      "sha256": "7544939d1ab08f090ffa734f4369ab04799dd2d892e0d4c7889cd5fa134ef139",
+      "transcript_in_any_training": false
+    },
+    {
+      "wav_filename": "CONVERSATION_AUDIO/wavs/68.wav",
+      "transcript": "amount of substance",
+      "source_seed": 20261111,
+      "source_file": "CONVERSATION_AUDIO/wavs/22.wav",
+      "sha256": "507c1315a95c52624e16996251d9ec8c7e0c78a74af588fd3847422836f32e2a",
+      "transcript_in_any_training": false
+    },
+    {
+      "wav_filename": "CONVERSATION_AUDIO/wavs/69.wav",
+      "transcript": "selection of the song was made",
+      "source_seed": 20261111,
+      "source_file": "CONVERSATION_AUDIO/wavs/24.wav",
+      "sha256": "059e28d2d079847735a80f2c81f74223f99738e8054085cd30c438510e62d70e",
+      "transcript_in_any_training": false
+    },
+    {
+      "wav_filename": "CONVERSATION_AUDIO/wavs/70.wav",
+      "transcript": "white river air",
+      "source_seed": 20261111,
+      "source_file": "CONVERSATION_AUDIO/wavs/26.wav",
+      "sha256": "c9758a921fedb34810eabd417566acfcf062917c562e58a330f073c60cfa03e6",
+      "transcript_in_any_training": false
+    },
+    {
+      "wav_filename": "CONVERSATION_AUDIO/wavs/71.wav",
+      "transcript": "because of the nation",
+      "source_seed": 20261111,
+      "source_file": "CONVERSATION_AUDIO/wavs/31.wav",
+      "sha256": "97e0ffc62a1223fd248d955a7c0d86e3e93d8351aaff82d2e35baaef502c4383",
+      "transcript_in_any_training": false
+    },
+    {
+      "wav_filename": "CONVERSATION_AUDIO/wavs/72.wav",
+      "transcript": "while sleeping in water the animals go through different stages",
+      "source_seed": 20261111,
+      "source_file": "CONVERSATION_AUDIO/wavs/35.wav",
+      "sha256": "3821253e12bfc9f01acfc3992b2ec3ea2fbf076f08b1f7182f79757fbee50831",
+      "transcript_in_any_training": false
+    },
+    {
+      "wav_filename": "CONVERSATION_AUDIO/wavs/73.wav",
+      "transcript": "gold is very clean",
+      "source_seed": 20261111,
+      "source_file": "CONVERSATION_AUDIO/wavs/36.wav",
+      "sha256": "0182e930cd1b36eb6786b60fa5f2772f267b34d245610d654bab2e1a3083a08c",
+      "transcript_in_any_training": false
+    },
+    {
+      "wav_filename": "CONVERSATION_AUDIO/wavs/74.wav",
+      "transcript": "in earlier times",
+      "source_seed": 20261111,
+      "source_file": "CONVERSATION_AUDIO/wavs/37.wav",
+      "sha256": "b7b665e13cf25eea1ce570db7f704ef33f6fe55ef4a6742f9b3353fbe3658f26",
+      "transcript_in_any_training": false
+    },
+    {
+      "wav_filename": "CONVERSATION_AUDIO/wavs/75.wav",
+      "transcript": "paper comes in different sizes for different liquids",
+      "source_seed": 20261111,
+      "source_file": "CONVERSATION_AUDIO/wavs/38.wav",
+      "sha256": "846d5f6beedef6808094b3d0d3cc250dc818d9565961b01ce3ea5cedbd5f5d03",
+      "transcript_in_any_training": false
+    },
+    {
+      "wav_filename": "CONVERSATION_AUDIO/wavs/76.wav",
+      "transcript": "early years",
+      "source_seed": 20261111,
+      "source_file": "CONVERSATION_AUDIO/wavs/39.wav",
+      "sha256": "94c5b397385f3c9073bdf53132eaa60c80b7fe5891cfd988ed65d16b8a84b469",
+      "transcript_in_any_training": false
+    },
+    {
+      "wav_filename": "CONVERSATION_AUDIO/wavs/77.wav",
+      "transcript": "island of",
+      "source_seed": 20261111,
+      "source_file": "CONVERSATION_AUDIO/wavs/41.wav",
+      "sha256": "0f18a38611f246835cff7521f5366c12c59a1ff2b7af301d1c197d3a8eb2adba",
+      "transcript_in_any_training": false
+    },
+    {
+      "wav_filename": "CONVERSATION_AUDIO/wavs/78.wav",
+      "transcript": "steel is used in cooking to separate liquids from solids",
+      "source_seed": 20261111,
+      "source_file": "CONVERSATION_AUDIO/wavs/45.wav",
+      "sha256": "503ea253313843453c5dccce2bcf0400d47ada5ec736b5ae21d110cf0f2129ac",
+      "transcript_in_any_training": false
+    },
+    {
+      "wav_filename": "CONVERSATION_AUDIO/wavs/79.wav",
+      "transcript": "meat was taken to the south part has mountains",
+      "source_seed": 20261111,
+      "source_file": "CONVERSATION_AUDIO/wavs/47.wav",
+      "sha256": "cac3eaa3aaa130a37ec1e325e4cb724d416c62404c38adc8b2191c50b006bbac",
+      "transcript_in_any_training": false
+    },
+    {
+      "wav_filename": "CONVERSATION_AUDIO/wavs/80.wav",
+      "transcript": "control of the group roll deep",
+      "source_seed": 20261111,
+      "source_file": "CONVERSATION_AUDIO/wavs/48.wav",
+      "sha256": "1a45ccb5f3485324c48afc9235677f290f0738a0b7cf2f96544071eba89158e6",
+      "transcript_in_any_training": false
+    },
+    {
+      "wav_filename": "CONVERSATION_AUDIO/wavs/81.wav",
+      "transcript": "system of units of distance are",
+      "source_seed": 20261111,
+      "source_file": "CONVERSATION_AUDIO/wavs/51.wav",
+      "sha256": "23c26d90a0cbb15243d3de41e9389476d0b7eb05f545b524e38ee9733bfd4d1d",
+      "transcript_in_any_training": false
+    },
+    {
+      "wav_filename": "CONVERSATION_AUDIO/wavs/82.wav",
+      "transcript": "cause of death",
+      "source_seed": 20261111,
+      "source_file": "CONVERSATION_AUDIO/wavs/52.wav",
+      "sha256": "5e44cd2618998ba4a3a563e1d565eca779fb147b8d6cd7dfc04905fe184cf4af",
+      "transcript_in_any_training": false
+    },
+    {
+      "wav_filename": "CONVERSATION_AUDIO/wavs/83.wav",
+      "transcript": "hand is the point",
+      "source_seed": 20261111,
+      "source_file": "CONVERSATION_AUDIO/wavs/54.wav",
+      "sha256": "23a53757f629c6a9fdc4f58f1e7163a90a5b5ea2af0b35ac2fcab6909be81f9f",
+      "transcript_in_any_training": false
+    },
+    {
+      "wav_filename": "CONVERSATION_AUDIO/wavs/84.wav",
+      "transcript": "ready to",
+      "source_seed": 20261111,
+      "source_file": "CONVERSATION_AUDIO/wavs/55.wav",
+      "sha256": "1c47fc421ebe518d6b85e8687854dec638851567d3340e9fd193a48beea21bb7",
+      "transcript_in_any_training": false
+    },
+    {
+      "wav_filename": "CONVERSATION_AUDIO/wavs/85.wav",
+      "transcript": "still he had no money",
+      "source_seed": 20261111,
+      "source_file": "CONVERSATION_AUDIO/wavs/57.wav",
+      "sha256": "24920140f0533fc4f6c5aef196e0d48edd3059d8e1970083e7b08462c16076db",
+      "transcript_in_any_training": false
+    },
+    {
+      "wav_filename": "CONVERSATION_AUDIO/wavs/86.wav",
+      "transcript": "public high school",
+      "source_seed": 20261111,
+      "source_file": "CONVERSATION_AUDIO/wavs/59.wav",
+      "sha256": "8a3bb27e6802621a9172dd467788afd9deaef7d307e7ea2906648adc507b5e9e",
+      "transcript_in_any_training": false
+    },
+    {
+      "wav_filename": "CONVERSATION_AUDIO/wavs/87.wav",
+      "transcript": "heat is moved from the pot is drunk as right",
+      "source_seed": 20261111,
+      "source_file": "CONVERSATION_AUDIO/wavs/60.wav",
+      "sha256": "8a9e2b0b5137d34f71a9ea972c789ab7e61211cd6e45e0f85207448a426da6e9",
+      "transcript_in_any_training": false
+    },
+    {
+      "wav_filename": "CONVERSATION_AUDIO/wavs/88.wav",
+      "transcript": "against the law is private law",
+      "source_seed": 20261111,
+      "source_file": "CONVERSATION_AUDIO/wavs/63.wav",
+      "sha256": "a8e982ea02237422b6f8150853a9e59d762444d8d14a49d2e99cc11a85c221ce",
+      "transcript_in_any_training": false
+    },
+    {
+      "wav_filename": "CONVERSATION_AUDIO/wavs/89.wav",
+      "transcript": "off from the moon in the food chain increased",
+      "source_seed": 20261111,
+      "source_file": "CONVERSATION_AUDIO/wavs/64.wav",
+      "sha256": "3a8fb5251f8c12d938d775b0844697e22fd710333d395caa967ed659566c8f26",
+      "transcript_in_any_training": false
+    },
+    {
+      "wav_filename": "CONVERSATION_AUDIO/wavs/90.wav",
+      "transcript": "for house",
+      "source_seed": 20261111,
+      "source_file": "CONVERSATION_AUDIO/wavs/65.wav",
+      "sha256": "ab8dd0d46e339c85ce17009072f2ba3bf9659593d4763491e86be543f72bd4d2",
+      "transcript_in_any_training": false
+    },
+    {
+      "wav_filename": "CONVERSATION_AUDIO/wavs/91.wav",
+      "transcript": "fear of the head and throat are black",
+      "source_seed": 20261111,
+      "source_file": "CONVERSATION_AUDIO/wavs/67.wav",
+      "sha256": "97ef88a0a41947af1ebf2adb6cfe9b1c5ff6669f917b99d5009659b16333a8a8",
+      "transcript_in_any_training": false
+    },
+    {
+      "wav_filename": "CONVERSATION_AUDIO/wavs/92.wav",
+      "transcript": "only the male is about",
+      "source_seed": 20261111,
+      "source_file": "CONVERSATION_AUDIO/wavs/70.wav",
+      "sha256": "39ae8f1ba3ed073a3a93a27308ed24aba86a2ac3445063ad448381c766156227",
+      "transcript_in_any_training": false
+    },
+    {
+      "wav_filename": "CONVERSATION_AUDIO/wavs/93.wav",
+      "transcript": "early conditions on earth",
+      "source_seed": 20261111,
+      "source_file": "CONVERSATION_AUDIO/wavs/71.wav",
+      "sha256": "234661c6616d0e73f18c7e3e81c69bef039476dd7c1ba3fc54960863c1086ad0",
+      "transcript_in_any_training": false
+    },
+    {
+      "wav_filename": "CONVERSATION_AUDIO/wavs/94.wav",
+      "transcript": "first rail bridge",
+      "source_seed": 20261111,
+      "source_file": "CONVERSATION_AUDIO/wavs/73.wav",
+      "sha256": "4ccbc492a663006f933063ac68e05ddbf8df9bf4795275693faae477645be706",
+      "transcript_in_any_training": false
+    },
+    {
+      "wav_filename": "CONVERSATION_AUDIO/wavs/95.wav",
+      "transcript": "against",
+      "source_seed": 20261111,
+      "source_file": "CONVERSATION_AUDIO/wavs/74.wav",
+      "sha256": "88f57fa45c41808e02424f89fcb78479038d6b7286cce7dfbea7d2eba6caa0da",
+      "transcript_in_any_training": false
+    },
+    {
+      "wav_filename": "CONVERSATION_AUDIO/wavs/96.wav",
+      "transcript": "damage is light moves like snake",
+      "source_seed": 20261111,
+      "source_file": "CONVERSATION_AUDIO/wavs/76.wav",
+      "sha256": "028e98f1e1bc979ab9e4fb65b0304214afb9839eace84707fde3c3acfefa5c82",
+      "transcript_in_any_training": false
+    },
+    {
+      "wav_filename": "CONVERSATION_AUDIO/wavs/97.wav",
+      "transcript": "of this",
+      "source_seed": 20261111,
+      "source_file": "CONVERSATION_AUDIO/wavs/77.wav",
+      "sha256": "447f158dc57c529b03dd8a9bde1e630a5fcd098e6367b129cc4a1e304aded510",
+      "transcript_in_any_training": false
+    },
+    {
+      "wav_filename": "CONVERSATION_AUDIO/wavs/98.wav",
+      "transcript": "before armies were only formed when there was no interest in the milk separates from the hands",
+      "source_seed": 20261111,
+      "source_file": "CONVERSATION_AUDIO/wavs/78.wav",
+      "sha256": "8c20c359857e19d47fb4a0d2511176d93e56c85ebd620afd03fb87362c65cd7f",
+      "transcript_in_any_training": false
+    },
+    {
+      "wav_filename": "CONVERSATION_AUDIO/wavs/99.wav",
+      "transcript": "rule of law is private property",
+      "source_seed": 20261111,
+      "source_file": "CONVERSATION_AUDIO/wavs/83.wav",
+      "sha256": "0585738f2fe030a759fb6f5cd941748393a36c73470e075e027c1bead1cc718b",
+      "transcript_in_any_training": false
+    },
+    {
+      "wav_filename": "CONVERSATION_AUDIO/wavs/100.wav",
+      "transcript": "before and after",
+      "source_seed": 20261111,
+      "source_file": "CONVERSATION_AUDIO/wavs/84.wav",
+      "sha256": "876afa80da515b11436c3d61c504757a393fe1080a19fd86f9773ab8f6ccdb64",
+      "transcript_in_any_training": false
+    }
+  ]
+}

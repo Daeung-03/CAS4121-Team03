@@ -1,0 +1,33 @@
+{
+  "args": {
+    "parquet": "sf3_preprocessed.parquet",
+    "mode": "dynamic",
+    "batch": 16,
+    "pool_batches": 16,
+    "intra": 0,
+    "inter": 0,
+    "steps": 13,
+    "epochs": 1,
+    "validate": false,
+    "seed": 790526,
+    "out": "E_dyn_b16.json",
+    "save_weights": ""
+  },
+  "tf": "2.12.1",
+  "train_samples": 629,
+  "steps_per_epoch": 40,
+  "padded_frames_epoch": 71466,
+  "real_frames_epoch": 65066,
+  "max_T": 338,
+  "steps_run": 13,
+  "fit_seconds": 52.9,
+  "step_s_mean_excl_first": 3.874,
+  "samples_per_s_excl_first": 4.13,
+  "epochs": [
+    {
+      "epoch": 1,
+      "seconds": 52.85761433300058,
+      "loss": 125.89637756347656
+    }
+  ]
+}

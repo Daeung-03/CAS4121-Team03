@@ -1,0 +1,13 @@
+
+##### 2026-11-30T08:51:03.551+00:00 cwd=/home/ung0704/tpcx-ai-team3/kit
+##### tools/spark/create_hdfs.sh m3/sf3/uc10/data/scoring
+Creating m3/sf3/uc10/data/scoring...
+
+##### exit=0 wall=1.448s
+
+##### 2026-11-30T08:51:04.999+00:00 cwd=/home/ung0704/tpcx-ai-team3/kit
+##### tools/spark/load_hdfs.sh m3/sf3/uc10/data/scoring /home/ung0704/tpcx-ai-team3/kit/output/m3/sf3/uc10/scoring/financial_transactions.csv /home/ung0704/tpcx-ai-team3/kit/output/m3/sf3/uc10/scoring/financial_account.csv
+Loading file /home/ung0704/tpcx-ai-team3/kit/output/m3/sf3/uc10/scoring/financial_transactions.csv to m3/sf3/uc10/data/scoring
+Loading file /home/ung0704/tpcx-ai-team3/kit/output/m3/sf3/uc10/scoring/financial_account.csv to m3/sf3/uc10/data/scoring
+
+##### exit=0 wall=2.537s

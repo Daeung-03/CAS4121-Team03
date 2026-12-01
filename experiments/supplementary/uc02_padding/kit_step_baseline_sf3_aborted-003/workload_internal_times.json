@@ -1,0 +1,20 @@
+{
+  "training": [
+    {
+      "timer": "load time",
+      "seconds": 14.979807691999895
+    },
+    {
+      "timer": "pre-process time",
+      "seconds": 36.93958217199997
+    },
+    {
+      "timer": "load time",
+      "seconds": 14.979807691999895
+    },
+    {
+      "timer": "pre-process time",
+      "seconds": 36.93958217199997
+    }
+  ]
+}

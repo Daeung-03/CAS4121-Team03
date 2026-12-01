@@ -1,0 +1,1373 @@
+stream,use_case,phase,phase_run,sub_phase,command,metric,std_out,std_err,start_time,end_time,phase_name
+POWER_TEST,10,Phase.TRAINING,1,SubPhase.PREPARATION,tools/spark/create_hdfs.sh m3/sf3/uc10/res-c1-001/model,1.527,"Creating m3/sf3/uc10/res-c1-001/model...
+",,1796029157.5771916,1796029159.1041067,Phase.TRAINING_1
+POWER_TEST,10,Phase.TRAINING,1,SubPhase.WORK,"spark-submit --conf spark.executor.extraJavaOptions='-Xss128m' --conf spark.executorEnv.NUMBA_CACHE_DIR=/tmp --conf spark.kryoserializer.buffer.max=1g --conf spark.rpc.message.maxSize=1024 --deploy-mode client --driver-java-options '-Xss128m' --driver-memory 2g --master yarn --conf spark.eventLog.enabled=true --conf spark.eventLog.dir=file:///home/ung0704/tpcx-ai-team3/data/spark-events --conf spark.eventLog.compress=false --num-executors 1 --executor-cores 1 --executor-memory 6g --conf spark.executor.memoryOverhead=1g --jars '/home/ung0704/tpcx-ai-team3/kit/lib/config-1.4.2.jar,/home/ung0704/tpcx-ai-team3/kit/lib/threeten-extra-0.9.jar,/home/ung0704/tpcx-ai-team3/kit/lib/scala_2.12/akka-actor_2.12-2.5.32.jar,/home/ung0704/tpcx-ai-team3/kit/lib/scala_2.12/scallop_2.12-4.1.0.jar,/home/ung0704/tpcx-ai-team3/kit/lib/scala_2.12/sparkts_2.12-0.4.1.jar,/home/ung0704/tpcx-ai-team3/kit/lib/scala_2.12/xgboost4j-spark_2.12-1.5.0.jar,/home/ung0704/tpcx-ai-team3/kit/lib/scala_2.12/xgboost4j_2.12-1.5.0.jar' --class org.tpc.tpcxai.UseCase10 lib/workload-assembly_2.12-0.1.jar --stage training --workdir m3/sf3/uc10/res-c1-001/model m3/sf3/uc10/data/training/financial_account.csv m3/sf3/uc10/data/training/financial_transactions.csv",81.674,"26/11/30 08:59:20 WARN Utils: Your hostname, daeung0704 resolves to a loopback address: 127.0.1.1; using 192.168.64.2 instead (on interface enp0s1)
+26/11/30 08:59:20 WARN Utils: Set SPARK_LOCAL_IP if you need to bind to another address
+26/11/30 08:59:20 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+26/11/30 08:59:20 INFO SparkContext: Running Spark version 3.5.9
+26/11/30 08:59:20 INFO SparkContext: OS info Linux, 5.15.0-203-generic, aarch64
+26/11/30 08:59:20 INFO SparkContext: Java version 1.8.0_504
+26/11/30 08:59:20 INFO ResourceUtils: ==============================================================
+26/11/30 08:59:20 INFO ResourceUtils: No custom resources configured for spark.driver.
+26/11/30 08:59:20 INFO ResourceUtils: ==============================================================
+26/11/30 08:59:20 INFO SparkContext: Submitted application: UseCase10$
+26/11/30 08:59:20 INFO ResourceProfile: Default ResourceProfile created, executor resources: Map(memoryOverhead -> name: memoryOverhead, amount: 1024, script: , vendor: , cores -> name: cores, amount: 1, script: , vendor: , memory -> name: memory, amount: 6144, script: , vendor: , offHeap -> name: offHeap, amount: 0, script: , vendor: ), task resources: Map(cpus -> name: cpus, amount: 1.0)
+26/11/30 08:59:20 INFO ResourceProfile: Limiting resource is cpus at 1 tasks per executor
+26/11/30 08:59:20 INFO ResourceProfileManager: Added ResourceProfile id: 0
+26/11/30 08:59:20 INFO SecurityManager: Changing view acls to: ung0704
+26/11/30 08:59:20 INFO SecurityManager: Changing modify acls to: ung0704
+26/11/30 08:59:20 INFO SecurityManager: Changing view acls groups to: 
+26/11/30 08:59:20 INFO SecurityManager: Changing modify acls groups to: 
+26/11/30 08:59:20 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: ung0704; groups with view permissions: EMPTY; users with modify permissions: ung0704; groups with modify permissions: EMPTY
+26/11/30 08:59:20 INFO Utils: Successfully started service 'sparkDriver' on port 33741.
+26/11/30 08:59:20 INFO SparkEnv: Registering MapOutputTracker
+26/11/30 08:59:20 INFO SparkEnv: Registering BlockManagerMaster
+26/11/30 08:59:20 INFO BlockManagerMasterEndpoint: Using org.apache.spark.storage.DefaultTopologyMapper for getting topology information
+26/11/30 08:59:20 INFO BlockManagerMasterEndpoint: BlockManagerMasterEndpoint up
+26/11/30 08:59:20 INFO SparkEnv: Registering BlockManagerMasterHeartbeat
+26/11/30 08:59:20 INFO DiskBlockManager: Created local directory at /tmp/blockmgr-339b0cf7-9534-4aa0-b85d-f1a76aa5d60b
+26/11/30 08:59:20 INFO MemoryStore: MemoryStore started with capacity 912.3 MiB
+26/11/30 08:59:20 INFO SparkEnv: Registering OutputCommitCoordinator
+26/11/30 08:59:20 INFO JettyUtils: Start Jetty 0.0.0.0:4040 for SparkUI
+26/11/30 08:59:21 INFO Utils: Successfully started service 'SparkUI' on port 4040.
+26/11/30 08:59:21 INFO SparkContext: Added JAR file:/home/ung0704/tpcx-ai-team3/kit/lib/workload-assembly_2.12-0.1.jar at spark://192.168.64.2:33741/jars/workload-assembly_2.12-0.1.jar with timestamp 1796029160568
+26/11/30 08:59:21 INFO DefaultNoHARMFailoverProxyProvider: Connecting to ResourceManager at localhost/127.0.0.1:8032
+26/11/30 08:59:21 INFO Configuration: resource-types.xml not found
+26/11/30 08:59:21 INFO ResourceUtils: Unable to find 'resource-types.xml'.
+26/11/30 08:59:21 INFO Client: Verifying our application has not requested more than the maximum memory capability of the cluster (8192 MB per container)
+26/11/30 08:59:21 INFO Client: Will allocate AM container, with 896 MB memory including 384 MB overhead
+26/11/30 08:59:21 INFO Client: Setting up container launch context for our AM
+26/11/30 08:59:21 INFO Client: Setting up the launch environment for our AM container
+26/11/30 08:59:21 INFO Client: Preparing resources for our AM container
+26/11/30 08:59:21 WARN Client: Neither spark.yarn.jars nor spark.yarn.archive is set, falling back to uploading libraries under SPARK_HOME.
+26/11/30 08:59:22 INFO Client: Uploading resource file:/tmp/spark-93483bf2-7134-4f8b-b77d-9d41b1799b00/__spark_libs__3153286831672067282.zip -> hdfs://localhost:9000/user/ung0704/.sparkStaging/application_1796014892364_0017/__spark_libs__3153286831672067282.zip
+26/11/30 08:59:23 INFO Client: Uploading resource file:/home/ung0704/tpcx-ai-team3/kit/lib/config-1.4.2.jar -> hdfs://localhost:9000/user/ung0704/.sparkStaging/application_1796014892364_0017/config-1.4.2.jar
+26/11/30 08:59:24 INFO Client: Uploading resource file:/home/ung0704/tpcx-ai-team3/kit/lib/threeten-extra-0.9.jar -> hdfs://localhost:9000/user/ung0704/.sparkStaging/application_1796014892364_0017/threeten-extra-0.9.jar
+26/11/30 08:59:24 INFO Client: Uploading resource file:/home/ung0704/tpcx-ai-team3/kit/lib/scala_2.12/akka-actor_2.12-2.5.32.jar -> hdfs://localhost:9000/user/ung0704/.sparkStaging/application_1796014892364_0017/akka-actor_2.12-2.5.32.jar
+26/11/30 08:59:24 INFO Client: Uploading resource file:/home/ung0704/tpcx-ai-team3/kit/lib/scala_2.12/scallop_2.12-4.1.0.jar -> hdfs://localhost:9000/user/ung0704/.sparkStaging/application_1796014892364_0017/scallop_2.12-4.1.0.jar
+26/11/30 08:59:24 INFO Client: Uploading resource file:/home/ung0704/tpcx-ai-team3/kit/lib/scala_2.12/sparkts_2.12-0.4.1.jar -> hdfs://localhost:9000/user/ung0704/.sparkStaging/application_1796014892364_0017/sparkts_2.12-0.4.1.jar
+26/11/30 08:59:24 INFO Client: Uploading resource file:/home/ung0704/tpcx-ai-team3/kit/lib/scala_2.12/xgboost4j-spark_2.12-1.5.0.jar -> hdfs://localhost:9000/user/ung0704/.sparkStaging/application_1796014892364_0017/xgboost4j-spark_2.12-1.5.0.jar
+26/11/30 08:59:24 INFO Client: Uploading resource file:/home/ung0704/tpcx-ai-team3/kit/lib/scala_2.12/xgboost4j_2.12-1.5.0.jar -> hdfs://localhost:9000/user/ung0704/.sparkStaging/application_1796014892364_0017/xgboost4j_2.12-1.5.0.jar
+26/11/30 08:59:24 INFO Client: Uploading resource file:/tmp/spark-93483bf2-7134-4f8b-b77d-9d41b1799b00/__spark_conf__6408139420623861829.zip -> hdfs://localhost:9000/user/ung0704/.sparkStaging/application_1796014892364_0017/__spark_conf__.zip
+26/11/30 08:59:25 INFO SecurityManager: Changing view acls to: ung0704
+26/11/30 08:59:25 INFO SecurityManager: Changing modify acls to: ung0704
+26/11/30 08:59:25 INFO SecurityManager: Changing view acls groups to: 
+26/11/30 08:59:25 INFO SecurityManager: Changing modify acls groups to: 
+26/11/30 08:59:25 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: ung0704; groups with view permissions: EMPTY; users with modify permissions: ung0704; groups with modify permissions: EMPTY
+26/11/30 08:59:25 INFO Client: Submitting application application_1796014892364_0017 to ResourceManager
+26/11/30 08:59:25 INFO YarnClientImpl: Submitted application application_1796014892364_0017
+26/11/30 08:59:26 INFO Client: Application report for application_1796014892364_0017 (state: ACCEPTED)
+26/11/30 08:59:26 INFO Client: 
+	 client token: N/A
+	 diagnostics: AM container is launched, waiting for AM container to Register with RM
+	 ApplicationMaster host: N/A
+	 ApplicationMaster RPC port: -1
+	 queue: root.default
+	 start time: 1796029165020
+	 final status: UNDEFINED
+	 tracking URL: http://daeung0704:8088/proxy/application_1796014892364_0017/
+	 user: ung0704
+26/11/30 08:59:27 INFO YarnClientSchedulerBackend: Add WebUI Filter. org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter, Map(PROXY_HOSTS -> daeung0704, PROXY_URI_BASES -> http://daeung0704:8088/proxy/application_1796014892364_0017), /proxy/application_1796014892364_0017
+26/11/30 08:59:27 INFO YarnSchedulerBackend$YarnSchedulerEndpoint: ApplicationMaster registered as NettyRpcEndpointRef(spark-client://YarnAM)
+26/11/30 08:59:28 INFO Client: Application report for application_1796014892364_0017 (state: RUNNING)
+26/11/30 08:59:28 INFO Client: 
+	 client token: N/A
+	 diagnostics: N/A
+	 ApplicationMaster host: 192.168.64.2
+	 ApplicationMaster RPC port: -1
+	 queue: root.default
+	 start time: 1796029165020
+	 final status: UNDEFINED
+	 tracking URL: http://daeung0704:8088/proxy/application_1796014892364_0017/
+	 user: ung0704
+26/11/30 08:59:28 INFO YarnClientSchedulerBackend: Application application_1796014892364_0017 has started running.
+26/11/30 08:59:28 INFO Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port 45767.
+26/11/30 08:59:28 INFO NettyBlockTransferService: Server created on 192.168.64.2:45767
+26/11/30 08:59:28 INFO BlockManager: Using org.apache.spark.storage.RandomBlockReplicationPolicy for block replication policy
+26/11/30 08:59:28 INFO BlockManagerMaster: Registering BlockManager BlockManagerId(driver, 192.168.64.2, 45767, None)
+26/11/30 08:59:28 INFO BlockManagerMasterEndpoint: Registering block manager 192.168.64.2:45767 with 912.3 MiB RAM, BlockManagerId(driver, 192.168.64.2, 45767, None)
+26/11/30 08:59:28 INFO BlockManagerMaster: Registered BlockManager BlockManagerId(driver, 192.168.64.2, 45767, None)
+26/11/30 08:59:28 INFO BlockManager: Initialized BlockManager: BlockManagerId(driver, 192.168.64.2, 45767, None)
+26/11/30 08:59:28 INFO SingleEventLogFileWriter: Logging events to file:/home/ung0704/tpcx-ai-team3/data/spark-events/application_1796014892364_0017.inprogress
+26/11/30 08:59:28 INFO ServerInfo: Adding filter to /jobs: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/11/30 08:59:28 INFO ServerInfo: Adding filter to /jobs/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/11/30 08:59:28 INFO ServerInfo: Adding filter to /jobs/job: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/11/30 08:59:28 INFO ServerInfo: Adding filter to /jobs/job/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/11/30 08:59:28 INFO ServerInfo: Adding filter to /stages: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/11/30 08:59:28 INFO ServerInfo: Adding filter to /stages/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/11/30 08:59:28 INFO ServerInfo: Adding filter to /stages/stage: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/11/30 08:59:28 INFO ServerInfo: Adding filter to /stages/stage/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/11/30 08:59:28 INFO ServerInfo: Adding filter to /stages/pool: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/11/30 08:59:28 INFO ServerInfo: Adding filter to /stages/pool/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/11/30 08:59:28 INFO ServerInfo: Adding filter to /storage: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/11/30 08:59:28 INFO ServerInfo: Adding filter to /storage/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/11/30 08:59:28 INFO ServerInfo: Adding filter to /storage/rdd: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/11/30 08:59:28 INFO ServerInfo: Adding filter to /storage/rdd/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/11/30 08:59:28 INFO ServerInfo: Adding filter to /environment: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/11/30 08:59:28 INFO ServerInfo: Adding filter to /environment/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/11/30 08:59:28 INFO ServerInfo: Adding filter to /executors: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/11/30 08:59:28 INFO ServerInfo: Adding filter to /executors/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/11/30 08:59:28 INFO ServerInfo: Adding filter to /executors/threadDump: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/11/30 08:59:28 INFO ServerInfo: Adding filter to /executors/threadDump/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/11/30 08:59:28 INFO ServerInfo: Adding filter to /static: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/11/30 08:59:28 INFO ServerInfo: Adding filter to /: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/11/30 08:59:28 INFO ServerInfo: Adding filter to /api: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/11/30 08:59:28 INFO ServerInfo: Adding filter to /jobs/job/kill: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/11/30 08:59:28 INFO ServerInfo: Adding filter to /stages/stage/kill: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/11/30 08:59:28 INFO ServerInfo: Adding filter to /metrics/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/11/30 08:59:30 INFO YarnSchedulerBackend$YarnDriverEndpoint: Registered executor NettyRpcEndpointRef(spark-client://Executor) (192.168.64.2:38400) with ID 1,  ResourceProfileId 0
+26/11/30 08:59:30 INFO BlockManagerMasterEndpoint: Registering block manager daeung0704:36455 with 3.0 GiB RAM, BlockManagerId(1, daeung0704, 36455, None)
+26/11/30 08:59:30 INFO YarnClientSchedulerBackend: SchedulerBackend is ready for scheduling beginning after reached minRegisteredResourcesRatio: 0.8
+26/11/30 08:59:30 INFO SharedState: spark.sql.warehouse.dir is not set, but hive.metastore.warehouse.dir is set. Setting spark.sql.warehouse.dir to the value of hive.metastore.warehouse.dir.
+26/11/30 08:59:30 INFO SharedState: Warehouse path is 'hdfs://localhost:9000/user/ung0704/warehouse'.
+26/11/30 08:59:30 INFO ServerInfo: Adding filter to /SQL: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/11/30 08:59:30 INFO ServerInfo: Adding filter to /SQL/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/11/30 08:59:30 INFO ServerInfo: Adding filter to /SQL/execution: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/11/30 08:59:30 INFO ServerInfo: Adding filter to /SQL/execution/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/11/30 08:59:30 INFO ServerInfo: Adding filter to /static/sql: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/11/30 08:59:30 INFO InMemoryFileIndex: It took 20 ms to list leaf files for 1 paths.
+26/11/30 08:59:31 INFO InMemoryFileIndex: It took 1 ms to list leaf files for 1 paths.
+load time:	PT0.917525061S
+pre-process time:	PT0.460446589S
+26/11/30 08:59:31 INFO Instrumentation: [d7f890ca] Stage class: LogisticRegression
+26/11/30 08:59:31 INFO Instrumentation: [d7f890ca] Stage uid: logreg_06b99de1e488
+26/11/30 08:59:31 INFO FileSourceStrategy: Pushed Filters: IsNotNull(senderID)
+26/11/30 08:59:31 INFO FileSourceStrategy: Post-Scan Filters: isnotnull(senderID#2)
+26/11/30 08:59:31 INFO FileSourceStrategy: Pushed Filters: IsNotNull(fa_customer_sk)
+26/11/30 08:59:31 INFO FileSourceStrategy: Post-Scan Filters: isnotnull(fa_customer_sk#14)
+26/11/30 08:59:32 INFO CodeGenerator: Code generated in 101.792885 ms
+26/11/30 08:59:32 INFO MemoryStore: Block broadcast_0 stored as values in memory (estimated size 356.9 KiB, free 912.0 MiB)
+26/11/30 08:59:32 INFO MemoryStore: Block broadcast_0_piece0 stored as bytes in memory (estimated size 36.2 KiB, free 911.9 MiB)
+26/11/30 08:59:32 INFO BlockManagerInfo: Added broadcast_0_piece0 in memory on 192.168.64.2:45767 (size: 36.2 KiB, free: 912.3 MiB)
+26/11/30 08:59:32 INFO SparkContext: Created broadcast 0 from $anonfun$withThreadLocalCaptured$1 at FutureTask.java:266
+26/11/30 08:59:32 INFO FileSourceScanExec: Planning scan with bin packing, max size: 4194304 bytes, open cost is considered as scanning 4194304 bytes.
+26/11/30 08:59:32 INFO SparkContext: Starting job: $anonfun$withThreadLocalCaptured$1 at FutureTask.java:266
+26/11/30 08:59:32 INFO DAGScheduler: Got job 0 ($anonfun$withThreadLocalCaptured$1 at FutureTask.java:266) with 1 output partitions
+26/11/30 08:59:32 INFO DAGScheduler: Final stage: ResultStage 0 ($anonfun$withThreadLocalCaptured$1 at FutureTask.java:266)
+26/11/30 08:59:32 INFO DAGScheduler: Parents of final stage: List()
+26/11/30 08:59:32 INFO DAGScheduler: Missing parents: List()
+26/11/30 08:59:32 INFO DAGScheduler: Submitting ResultStage 0 (MapPartitionsRDD[3] at $anonfun$withThreadLocalCaptured$1 at FutureTask.java:266), which has no missing parents
+26/11/30 08:59:32 INFO MemoryStore: Block broadcast_1 stored as values in memory (estimated size 15.5 KiB, free 911.9 MiB)
+26/11/30 08:59:32 INFO MemoryStore: Block broadcast_1_piece0 stored as bytes in memory (estimated size 7.6 KiB, free 911.9 MiB)
+26/11/30 08:59:32 INFO BlockManagerInfo: Added broadcast_1_piece0 in memory on 192.168.64.2:45767 (size: 7.6 KiB, free: 912.3 MiB)
+26/11/30 08:59:32 INFO SparkContext: Created broadcast 1 from broadcast at DAGScheduler.scala:1611
+26/11/30 08:59:32 INFO DAGScheduler: Submitting 1 missing tasks from ResultStage 0 (MapPartitionsRDD[3] at $anonfun$withThreadLocalCaptured$1 at FutureTask.java:266) (first 15 tasks are for partitions Vector(0))
+26/11/30 08:59:32 INFO YarnScheduler: Adding task set 0.0 with 1 tasks resource profile 0
+26/11/30 08:59:32 INFO TaskSetManager: Starting task 0.0 in stage 0.0 (TID 0) (daeung0704, executor 1, partition 0, NODE_LOCAL, 9844 bytes) 
+26/11/30 08:59:32 INFO BlockManagerInfo: Added broadcast_1_piece0 in memory on daeung0704:36455 (size: 7.6 KiB, free: 3.0 GiB)
+26/11/30 08:59:32 INFO BlockManagerInfo: Added broadcast_0_piece0 in memory on daeung0704:36455 (size: 36.2 KiB, free: 3.0 GiB)
+26/11/30 08:59:33 INFO TaskSetManager: Finished task 0.0 in stage 0.0 (TID 0) in 893 ms on daeung0704 (executor 1) (1/1)
+26/11/30 08:59:33 INFO YarnScheduler: Removed TaskSet 0.0, whose tasks have all completed, from pool 
+26/11/30 08:59:33 INFO DAGScheduler: ResultStage 0 ($anonfun$withThreadLocalCaptured$1 at FutureTask.java:266) finished in 0.918 s
+26/11/30 08:59:33 INFO DAGScheduler: Job 0 is finished. Cancelling potential speculative or zombie tasks for this job
+26/11/30 08:59:33 INFO YarnScheduler: Killing all running tasks in stage 0: Stage finished
+26/11/30 08:59:33 INFO DAGScheduler: Job 0 finished: $anonfun$withThreadLocalCaptured$1 at FutureTask.java:266, took 0.936917 s
+26/11/30 08:59:33 INFO CodeGenerator: Code generated in 4.970089 ms
+26/11/30 08:59:33 INFO MemoryStore: Block broadcast_2_piece0 stored as bytes in memory (estimated size 385.4 KiB, free 911.5 MiB)
+26/11/30 08:59:33 INFO BlockManagerInfo: Added broadcast_2_piece0 in memory on 192.168.64.2:45767 (size: 385.4 KiB, free: 911.9 MiB)
+26/11/30 08:59:33 INFO SparkContext: Created broadcast 2 from $anonfun$withThreadLocalCaptured$1 at FutureTask.java:266
+26/11/30 08:59:33 INFO FileSourceStrategy: Pushed Filters: IsNotNull(senderID)
+26/11/30 08:59:33 INFO FileSourceStrategy: Post-Scan Filters: isnotnull(senderID#2)
+26/11/30 08:59:33 INFO CodeGenerator: Code generated in 39.688961 ms
+26/11/30 08:59:33 INFO MemoryStore: Block broadcast_3 stored as values in memory (estimated size 356.9 KiB, free 911.2 MiB)
+26/11/30 08:59:33 INFO MemoryStore: Block broadcast_3_piece0 stored as bytes in memory (estimated size 36.2 KiB, free 911.1 MiB)
+26/11/30 08:59:33 INFO BlockManagerInfo: Added broadcast_3_piece0 in memory on 192.168.64.2:45767 (size: 36.2 KiB, free: 911.8 MiB)
+26/11/30 08:59:33 INFO SparkContext: Created broadcast 3 from rdd at Instrumentation.scala:62
+26/11/30 08:59:33 INFO FileSourceScanExec: Planning scan with bin packing, max size: 134217728 bytes, open cost is considered as scanning 4194304 bytes.
+26/11/30 08:59:33 INFO Instrumentation: [d7f890ca] training: numPartitions=9 storageLevel=StorageLevel(1 replicas)
+26/11/30 08:59:33 INFO Instrumentation: [d7f890ca] {""labelCol"":""isFraud"",""featuresCol"":""featureVector"",""predictionCol"":""prediction"",""regParam"":0.0}
+26/11/30 08:59:33 INFO FileSourceStrategy: Pushed Filters: IsNotNull(senderID)
+26/11/30 08:59:33 INFO FileSourceStrategy: Post-Scan Filters: isnotnull(senderID#2)
+26/11/30 08:59:33 INFO FileSourceStrategy: Pushed Filters: IsNotNull(fa_customer_sk)
+26/11/30 08:59:33 INFO FileSourceStrategy: Post-Scan Filters: isnotnull(fa_customer_sk#14)
+26/11/30 08:59:33 INFO MemoryStore: Block broadcast_4 stored as values in memory (estimated size 356.9 KiB, free 910.8 MiB)
+26/11/30 08:59:33 INFO MemoryStore: Block broadcast_4_piece0 stored as bytes in memory (estimated size 36.2 KiB, free 910.7 MiB)
+26/11/30 08:59:33 INFO BlockManagerInfo: Added broadcast_4_piece0 in memory on 192.168.64.2:45767 (size: 36.2 KiB, free: 911.8 MiB)
+26/11/30 08:59:33 INFO SparkContext: Created broadcast 4 from $anonfun$withThreadLocalCaptured$1 at FutureTask.java:266
+26/11/30 08:59:33 INFO FileSourceScanExec: Planning scan with bin packing, max size: 4194304 bytes, open cost is considered as scanning 4194304 bytes.
+26/11/30 08:59:33 INFO SparkContext: Starting job: $anonfun$withThreadLocalCaptured$1 at FutureTask.java:266
+26/11/30 08:59:33 INFO DAGScheduler: Got job 1 ($anonfun$withThreadLocalCaptured$1 at FutureTask.java:266) with 1 output partitions
+26/11/30 08:59:33 INFO DAGScheduler: Final stage: ResultStage 1 ($anonfun$withThreadLocalCaptured$1 at FutureTask.java:266)
+26/11/30 08:59:33 INFO DAGScheduler: Parents of final stage: List()
+26/11/30 08:59:33 INFO DAGScheduler: Missing parents: List()
+26/11/30 08:59:33 INFO DAGScheduler: Submitting ResultStage 1 (MapPartitionsRDD[13] at $anonfun$withThreadLocalCaptured$1 at FutureTask.java:266), which has no missing parents
+26/11/30 08:59:33 INFO MemoryStore: Block broadcast_5 stored as values in memory (estimated size 15.5 KiB, free 910.7 MiB)
+26/11/30 08:59:33 INFO MemoryStore: Block broadcast_5_piece0 stored as bytes in memory (estimated size 7.6 KiB, free 910.7 MiB)
+26/11/30 08:59:33 INFO BlockManagerInfo: Added broadcast_5_piece0 in memory on 192.168.64.2:45767 (size: 7.6 KiB, free: 911.8 MiB)
+26/11/30 08:59:33 INFO SparkContext: Created broadcast 5 from broadcast at DAGScheduler.scala:1611
+26/11/30 08:59:33 INFO DAGScheduler: Submitting 1 missing tasks from ResultStage 1 (MapPartitionsRDD[13] at $anonfun$withThreadLocalCaptured$1 at FutureTask.java:266) (first 15 tasks are for partitions Vector(0))
+26/11/30 08:59:33 INFO YarnScheduler: Adding task set 1.0 with 1 tasks resource profile 0
+26/11/30 08:59:33 INFO TaskSetManager: Starting task 0.0 in stage 1.0 (TID 1) (daeung0704, executor 1, partition 0, NODE_LOCAL, 9844 bytes) 
+26/11/30 08:59:33 INFO BlockManagerInfo: Added broadcast_5_piece0 in memory on daeung0704:36455 (size: 7.6 KiB, free: 3.0 GiB)
+26/11/30 08:59:33 INFO BlockManagerInfo: Added broadcast_4_piece0 in memory on daeung0704:36455 (size: 36.2 KiB, free: 3.0 GiB)
+26/11/30 08:59:33 INFO TaskSetManager: Finished task 0.0 in stage 1.0 (TID 1) in 61 ms on daeung0704 (executor 1) (1/1)
+26/11/30 08:59:33 INFO YarnScheduler: Removed TaskSet 1.0, whose tasks have all completed, from pool 
+26/11/30 08:59:33 INFO DAGScheduler: ResultStage 1 ($anonfun$withThreadLocalCaptured$1 at FutureTask.java:266) finished in 0.063 s
+26/11/30 08:59:33 INFO DAGScheduler: Job 1 is finished. Cancelling potential speculative or zombie tasks for this job
+26/11/30 08:59:33 INFO YarnScheduler: Killing all running tasks in stage 1: Stage finished
+26/11/30 08:59:33 INFO DAGScheduler: Job 1 finished: $anonfun$withThreadLocalCaptured$1 at FutureTask.java:266, took 0.065246 s
+26/11/30 08:59:33 INFO MemoryStore: Block broadcast_6_piece0 stored as bytes in memory (estimated size 385.4 KiB, free 910.4 MiB)
+26/11/30 08:59:33 INFO BlockManagerInfo: Added broadcast_6_piece0 in memory on 192.168.64.2:45767 (size: 385.4 KiB, free: 911.4 MiB)
+26/11/30 08:59:33 INFO SparkContext: Created broadcast 6 from $anonfun$withThreadLocalCaptured$1 at FutureTask.java:266
+26/11/30 08:59:33 INFO FileSourceStrategy: Pushed Filters: IsNotNull(senderID)
+26/11/30 08:59:33 INFO FileSourceStrategy: Post-Scan Filters: isnotnull(senderID#2)
+26/11/30 08:59:33 INFO CodeGenerator: Code generated in 34.596329 ms
+26/11/30 08:59:33 INFO MemoryStore: Block broadcast_7 stored as values in memory (estimated size 356.9 KiB, free 910.0 MiB)
+26/11/30 08:59:33 INFO MemoryStore: Block broadcast_7_piece0 stored as bytes in memory (estimated size 36.2 KiB, free 910.0 MiB)
+26/11/30 08:59:33 INFO BlockManagerInfo: Added broadcast_7_piece0 in memory on 192.168.64.2:45767 (size: 36.2 KiB, free: 911.4 MiB)
+26/11/30 08:59:33 INFO SparkContext: Created broadcast 7 from rdd at LogisticRegression.scala:512
+26/11/30 08:59:33 INFO FileSourceScanExec: Planning scan with bin packing, max size: 134217728 bytes, open cost is considered as scanning 4194304 bytes.
+26/11/30 08:59:33 INFO SparkContext: Starting job: treeAggregate at Summarizer.scala:233
+26/11/30 08:59:33 INFO DAGScheduler: Registering RDD 22 (treeAggregate at Summarizer.scala:233) as input to shuffle 0
+26/11/30 08:59:33 INFO DAGScheduler: Got job 2 (treeAggregate at Summarizer.scala:233) with 3 output partitions
+26/11/30 08:59:33 INFO DAGScheduler: Final stage: ResultStage 3 (treeAggregate at Summarizer.scala:233)
+26/11/30 08:59:33 INFO DAGScheduler: Parents of final stage: List(ShuffleMapStage 2)
+26/11/30 08:59:33 INFO DAGScheduler: Missing parents: List(ShuffleMapStage 2)
+26/11/30 08:59:33 INFO DAGScheduler: Submitting ShuffleMapStage 2 (MapPartitionsRDD[22] at treeAggregate at Summarizer.scala:233), which has no missing parents
+26/11/30 08:59:33 INFO MemoryStore: Block broadcast_8 stored as values in memory (estimated size 88.9 KiB, free 909.9 MiB)
+26/11/30 08:59:33 INFO MemoryStore: Block broadcast_8_piece0 stored as bytes in memory (estimated size 36.2 KiB, free 909.8 MiB)
+26/11/30 08:59:33 INFO BlockManagerInfo: Added broadcast_8_piece0 in memory on 192.168.64.2:45767 (size: 36.2 KiB, free: 911.4 MiB)
+26/11/30 08:59:33 INFO SparkContext: Created broadcast 8 from broadcast at DAGScheduler.scala:1611
+26/11/30 08:59:33 INFO DAGScheduler: Submitting 9 missing tasks from ShuffleMapStage 2 (MapPartitionsRDD[22] at treeAggregate at Summarizer.scala:233) (first 15 tasks are for partitions Vector(0, 1, 2, 3, 4, 5, 6, 7, 8))
+26/11/30 08:59:33 INFO YarnScheduler: Adding task set 2.0 with 9 tasks resource profile 0
+26/11/30 08:59:33 INFO TaskSetManager: Starting task 0.0 in stage 2.0 (TID 2) (daeung0704, executor 1, partition 0, NODE_LOCAL, 9838 bytes) 
+26/11/30 08:59:33 INFO BlockManagerInfo: Added broadcast_8_piece0 in memory on daeung0704:36455 (size: 36.2 KiB, free: 3.0 GiB)
+26/11/30 08:59:33 INFO BlockManagerInfo: Added broadcast_6_piece0 in memory on daeung0704:36455 (size: 385.4 KiB, free: 3.0 GiB)
+26/11/30 08:59:34 INFO BlockManagerInfo: Added broadcast_7_piece0 in memory on daeung0704:36455 (size: 36.2 KiB, free: 3.0 GiB)
+26/11/30 08:59:37 INFO TaskSetManager: Starting task 1.0 in stage 2.0 (TID 3) (daeung0704, executor 1, partition 1, NODE_LOCAL, 9838 bytes) 
+26/11/30 08:59:37 INFO TaskSetManager: Finished task 0.0 in stage 2.0 (TID 2) in 4056 ms on daeung0704 (executor 1) (1/9)
+26/11/30 08:59:40 INFO TaskSetManager: Starting task 2.0 in stage 2.0 (TID 4) (daeung0704, executor 1, partition 2, NODE_LOCAL, 9838 bytes) 
+26/11/30 08:59:40 INFO TaskSetManager: Finished task 1.0 in stage 2.0 (TID 3) in 2325 ms on daeung0704 (executor 1) (2/9)
+26/11/30 08:59:42 INFO TaskSetManager: Starting task 3.0 in stage 2.0 (TID 5) (daeung0704, executor 1, partition 3, NODE_LOCAL, 9838 bytes) 
+26/11/30 08:59:42 INFO TaskSetManager: Finished task 2.0 in stage 2.0 (TID 4) in 2242 ms on daeung0704 (executor 1) (3/9)
+26/11/30 08:59:44 INFO TaskSetManager: Starting task 4.0 in stage 2.0 (TID 6) (daeung0704, executor 1, partition 4, NODE_LOCAL, 9838 bytes) 
+26/11/30 08:59:44 INFO TaskSetManager: Finished task 3.0 in stage 2.0 (TID 5) in 2216 ms on daeung0704 (executor 1) (4/9)
+26/11/30 08:59:46 INFO TaskSetManager: Starting task 5.0 in stage 2.0 (TID 7) (daeung0704, executor 1, partition 5, NODE_LOCAL, 9838 bytes) 
+26/11/30 08:59:46 INFO TaskSetManager: Finished task 4.0 in stage 2.0 (TID 6) in 2366 ms on daeung0704 (executor 1) (5/9)
+26/11/30 08:59:49 INFO TaskSetManager: Starting task 6.0 in stage 2.0 (TID 8) (daeung0704, executor 1, partition 6, NODE_LOCAL, 9838 bytes) 
+26/11/30 08:59:49 INFO TaskSetManager: Finished task 5.0 in stage 2.0 (TID 7) in 2520 ms on daeung0704 (executor 1) (6/9)
+26/11/30 08:59:51 INFO TaskSetManager: Starting task 7.0 in stage 2.0 (TID 9) (daeung0704, executor 1, partition 7, NODE_LOCAL, 9838 bytes) 
+26/11/30 08:59:51 INFO TaskSetManager: Finished task 6.0 in stage 2.0 (TID 8) in 2480 ms on daeung0704 (executor 1) (7/9)
+26/11/30 08:59:54 INFO TaskSetManager: Starting task 8.0 in stage 2.0 (TID 10) (daeung0704, executor 1, partition 8, NODE_LOCAL, 9838 bytes) 
+26/11/30 08:59:54 INFO TaskSetManager: Finished task 7.0 in stage 2.0 (TID 9) in 2414 ms on daeung0704 (executor 1) (8/9)
+26/11/30 08:59:56 INFO TaskSetManager: Finished task 8.0 in stage 2.0 (TID 10) in 2398 ms on daeung0704 (executor 1) (9/9)
+26/11/30 08:59:56 INFO YarnScheduler: Removed TaskSet 2.0, whose tasks have all completed, from pool 
+26/11/30 08:59:56 INFO DAGScheduler: ShuffleMapStage 2 (treeAggregate at Summarizer.scala:233) finished in 23.022 s
+26/11/30 08:59:56 INFO DAGScheduler: looking for newly runnable stages
+26/11/30 08:59:56 INFO DAGScheduler: running: Set()
+26/11/30 08:59:56 INFO DAGScheduler: waiting: Set(ResultStage 3)
+26/11/30 08:59:56 INFO DAGScheduler: failed: Set()
+26/11/30 08:59:56 INFO DAGScheduler: Submitting ResultStage 3 (MapPartitionsRDD[24] at treeAggregate at Summarizer.scala:233), which has no missing parents
+26/11/30 08:59:56 INFO MemoryStore: Block broadcast_9 stored as values in memory (estimated size 90.0 KiB, free 909.8 MiB)
+26/11/30 08:59:56 INFO MemoryStore: Block broadcast_9_piece0 stored as bytes in memory (estimated size 36.9 KiB, free 909.7 MiB)
+26/11/30 08:59:56 INFO BlockManagerInfo: Added broadcast_9_piece0 in memory on 192.168.64.2:45767 (size: 36.9 KiB, free: 911.3 MiB)
+26/11/30 08:59:56 INFO SparkContext: Created broadcast 9 from broadcast at DAGScheduler.scala:1611
+26/11/30 08:59:56 INFO DAGScheduler: Submitting 3 missing tasks from ResultStage 3 (MapPartitionsRDD[24] at treeAggregate at Summarizer.scala:233) (first 15 tasks are for partitions Vector(0, 1, 2))
+26/11/30 08:59:56 INFO YarnScheduler: Adding task set 3.0 with 3 tasks resource profile 0
+26/11/30 08:59:56 INFO TaskSetManager: Starting task 0.0 in stage 3.0 (TID 11) (daeung0704, executor 1, partition 0, NODE_LOCAL, 9017 bytes) 
+26/11/30 08:59:56 INFO BlockManagerInfo: Added broadcast_9_piece0 in memory on daeung0704:36455 (size: 36.9 KiB, free: 3.0 GiB)
+26/11/30 08:59:56 INFO MapOutputTrackerMasterEndpoint: Asked to send map output locations for shuffle 0 to 192.168.64.2:38400
+26/11/30 08:59:56 INFO TaskSetManager: Starting task 1.0 in stage 3.0 (TID 12) (daeung0704, executor 1, partition 1, NODE_LOCAL, 9017 bytes) 
+26/11/30 08:59:56 INFO TaskSetManager: Finished task 0.0 in stage 3.0 (TID 11) in 94 ms on daeung0704 (executor 1) (1/3)
+26/11/30 08:59:56 INFO TaskSetManager: Starting task 2.0 in stage 3.0 (TID 13) (daeung0704, executor 1, partition 2, NODE_LOCAL, 9017 bytes) 
+26/11/30 08:59:56 INFO TaskSetManager: Finished task 1.0 in stage 3.0 (TID 12) in 14 ms on daeung0704 (executor 1) (2/3)
+26/11/30 08:59:56 INFO TaskSetManager: Finished task 2.0 in stage 3.0 (TID 13) in 11 ms on daeung0704 (executor 1) (3/3)
+26/11/30 08:59:56 INFO YarnScheduler: Removed TaskSet 3.0, whose tasks have all completed, from pool 
+26/11/30 08:59:56 INFO DAGScheduler: ResultStage 3 (treeAggregate at Summarizer.scala:233) finished in 0.145 s
+26/11/30 08:59:56 INFO DAGScheduler: Job 2 is finished. Cancelling potential speculative or zombie tasks for this job
+26/11/30 08:59:56 INFO YarnScheduler: Killing all running tasks in stage 3: Stage finished
+26/11/30 08:59:56 INFO DAGScheduler: Job 2 finished: treeAggregate at Summarizer.scala:233, took 23.191980 s
+26/11/30 08:59:56 INFO Instrumentation: [d7f890ca] {""numClasses"":2}
+26/11/30 08:59:56 INFO Instrumentation: [d7f890ca] {""numFeatures"":2}
+26/11/30 08:59:56 INFO Instrumentation: [d7f890ca] {""numExamples"":16664399}
+26/11/30 08:59:56 INFO Instrumentation: [d7f890ca] {""lowestLabelWeight"":""819329.0""}
+26/11/30 08:59:56 INFO Instrumentation: [d7f890ca] {""highestLabelWeight"":""1.584507E7""}
+26/11/30 08:59:56 INFO Instrumentation: [d7f890ca] {""sumOfWeights"":1.6664399E7}
+26/11/30 08:59:56 INFO Instrumentation: [d7f890ca] {""actualBlockSizeInMB"":""1.0""}
+26/11/30 08:59:57 INFO BlockManagerInfo: Removed broadcast_8_piece0 on 192.168.64.2:45767 in memory (size: 36.2 KiB, free: 911.4 MiB)
+26/11/30 08:59:57 INFO BlockManagerInfo: Removed broadcast_8_piece0 on daeung0704:36455 in memory (size: 36.2 KiB, free: 3.0 GiB)
+26/11/30 08:59:57 INFO BlockManagerInfo: Removed broadcast_5_piece0 on daeung0704:36455 in memory (size: 7.6 KiB, free: 3.0 GiB)
+26/11/30 08:59:57 INFO BlockManagerInfo: Removed broadcast_5_piece0 on 192.168.64.2:45767 in memory (size: 7.6 KiB, free: 911.4 MiB)
+26/11/30 08:59:57 INFO BlockManagerInfo: Removed broadcast_1_piece0 on 192.168.64.2:45767 in memory (size: 7.6 KiB, free: 911.4 MiB)
+26/11/30 08:59:57 INFO BlockManagerInfo: Removed broadcast_1_piece0 on daeung0704:36455 in memory (size: 7.6 KiB, free: 3.0 GiB)
+26/11/30 08:59:57 INFO BlockManagerInfo: Removed broadcast_9_piece0 on daeung0704:36455 in memory (size: 36.9 KiB, free: 3.0 GiB)
+26/11/30 08:59:57 INFO BlockManagerInfo: Removed broadcast_9_piece0 on 192.168.64.2:45767 in memory (size: 36.9 KiB, free: 911.4 MiB)
+26/11/30 08:59:57 INFO MemoryStore: Block broadcast_10 stored as values in memory (estimated size 56.0 B, free 910.0 MiB)
+26/11/30 08:59:57 INFO MemoryStore: Block broadcast_10_piece0 stored as bytes in memory (estimated size 85.0 B, free 910.0 MiB)
+26/11/30 08:59:57 INFO BlockManagerInfo: Added broadcast_10_piece0 in memory on 192.168.64.2:45767 (size: 85.0 B, free: 911.4 MiB)
+26/11/30 08:59:57 INFO SparkContext: Created broadcast 10 from broadcast at LogisticRegression.scala:964
+26/11/30 08:59:57 INFO MemoryStore: Block broadcast_11 stored as values in memory (estimated size 56.0 B, free 910.0 MiB)
+26/11/30 08:59:57 INFO MemoryStore: Block broadcast_11_piece0 stored as bytes in memory (estimated size 85.0 B, free 910.0 MiB)
+26/11/30 08:59:57 INFO BlockManagerInfo: Added broadcast_11_piece0 in memory on 192.168.64.2:45767 (size: 85.0 B, free: 911.4 MiB)
+26/11/30 08:59:57 INFO SparkContext: Created broadcast 11 from broadcast at LogisticRegression.scala:965
+26/11/30 08:59:57 WARN InstanceBuilder: Failed to load implementation from:dev.ludovic.netlib.blas.JNIBLAS
+26/11/30 08:59:57 INFO MemoryStore: Block broadcast_12 stored as values in memory (estimated size 80.0 B, free 910.0 MiB)
+26/11/30 08:59:57 INFO MemoryStore: Block broadcast_12_piece0 stored as bytes in memory (estimated size 153.0 B, free 910.0 MiB)
+26/11/30 08:59:57 INFO BlockManagerInfo: Added broadcast_12_piece0 in memory on 192.168.64.2:45767 (size: 153.0 B, free: 911.4 MiB)
+26/11/30 08:59:57 INFO SparkContext: Created broadcast 12 from broadcast at RDDLossFunction.scala:57
+26/11/30 08:59:57 INFO SparkContext: Starting job: treeAggregate at RDDLossFunction.scala:61
+26/11/30 08:59:57 INFO DAGScheduler: Registering RDD 28 (treeAggregate at RDDLossFunction.scala:61) as input to shuffle 1
+26/11/30 08:59:57 INFO DAGScheduler: Got job 3 (treeAggregate at RDDLossFunction.scala:61) with 3 output partitions
+26/11/30 08:59:57 INFO DAGScheduler: Final stage: ResultStage 5 (treeAggregate at RDDLossFunction.scala:61)
+26/11/30 08:59:57 INFO DAGScheduler: Parents of final stage: List(ShuffleMapStage 4)
+26/11/30 08:59:57 INFO DAGScheduler: Missing parents: List(ShuffleMapStage 4)
+26/11/30 08:59:57 INFO DAGScheduler: Submitting ShuffleMapStage 4 (MapPartitionsRDD[28] at treeAggregate at RDDLossFunction.scala:61), which has no missing parents
+26/11/30 08:59:57 INFO MemoryStore: Block broadcast_13 stored as values in memory (estimated size 89.4 KiB, free 909.9 MiB)
+26/11/30 08:59:57 INFO MemoryStore: Block broadcast_13_piece0 stored as bytes in memory (estimated size 36.6 KiB, free 909.9 MiB)
+26/11/30 08:59:57 INFO BlockManagerInfo: Added broadcast_13_piece0 in memory on 192.168.64.2:45767 (size: 36.6 KiB, free: 911.4 MiB)
+26/11/30 08:59:57 INFO SparkContext: Created broadcast 13 from broadcast at DAGScheduler.scala:1611
+26/11/30 08:59:57 INFO DAGScheduler: Submitting 9 missing tasks from ShuffleMapStage 4 (MapPartitionsRDD[28] at treeAggregate at RDDLossFunction.scala:61) (first 15 tasks are for partitions Vector(0, 1, 2, 3, 4, 5, 6, 7, 8))
+26/11/30 08:59:57 INFO YarnScheduler: Adding task set 4.0 with 9 tasks resource profile 0
+26/11/30 08:59:57 INFO TaskSetManager: Starting task 0.0 in stage 4.0 (TID 14) (daeung0704, executor 1, partition 0, NODE_LOCAL, 9838 bytes) 
+26/11/30 08:59:57 INFO BlockManagerInfo: Added broadcast_13_piece0 in memory on daeung0704:36455 (size: 36.6 KiB, free: 3.0 GiB)
+26/11/30 08:59:58 INFO BlockManagerInfo: Added broadcast_10_piece0 in memory on daeung0704:36455 (size: 85.0 B, free: 3.0 GiB)
+26/11/30 09:00:01 INFO BlockManagerInfo: Added rdd_26_0 in memory on daeung0704:36455 (size: 42.4 MiB, free: 3.0 GiB)
+26/11/30 09:00:01 INFO BlockManagerInfo: Added broadcast_12_piece0 in memory on daeung0704:36455 (size: 153.0 B, free: 3.0 GiB)
+26/11/30 09:00:01 INFO BlockManagerInfo: Added broadcast_11_piece0 in memory on daeung0704:36455 (size: 85.0 B, free: 3.0 GiB)
+26/11/30 09:00:01 INFO TaskSetManager: Starting task 1.0 in stage 4.0 (TID 15) (daeung0704, executor 1, partition 1, NODE_LOCAL, 9838 bytes) 
+26/11/30 09:00:01 INFO TaskSetManager: Finished task 0.0 in stage 4.0 (TID 14) in 3180 ms on daeung0704 (executor 1) (1/9)
+26/11/30 09:00:04 INFO BlockManagerInfo: Added rdd_26_1 in memory on daeung0704:36455 (size: 42.4 MiB, free: 2.9 GiB)
+26/11/30 09:00:04 INFO TaskSetManager: Starting task 2.0 in stage 4.0 (TID 16) (daeung0704, executor 1, partition 2, NODE_LOCAL, 9838 bytes) 
+26/11/30 09:00:04 INFO TaskSetManager: Finished task 1.0 in stage 4.0 (TID 15) in 3133 ms on daeung0704 (executor 1) (2/9)
+26/11/30 09:00:07 INFO BlockManagerInfo: Added rdd_26_2 in memory on daeung0704:36455 (size: 42.4 MiB, free: 2.9 GiB)
+26/11/30 09:00:07 INFO TaskSetManager: Starting task 3.0 in stage 4.0 (TID 17) (daeung0704, executor 1, partition 3, NODE_LOCAL, 9838 bytes) 
+26/11/30 09:00:07 INFO TaskSetManager: Finished task 2.0 in stage 4.0 (TID 16) in 2918 ms on daeung0704 (executor 1) (3/9)
+26/11/30 09:00:10 INFO BlockManagerInfo: Added rdd_26_3 in memory on daeung0704:36455 (size: 42.4 MiB, free: 2.9 GiB)
+26/11/30 09:00:10 INFO TaskSetManager: Starting task 4.0 in stage 4.0 (TID 18) (daeung0704, executor 1, partition 4, NODE_LOCAL, 9838 bytes) 
+26/11/30 09:00:10 INFO TaskSetManager: Finished task 3.0 in stage 4.0 (TID 17) in 3437 ms on daeung0704 (executor 1) (4/9)
+26/11/30 09:00:13 INFO BlockManagerInfo: Added rdd_26_4 in memory on daeung0704:36455 (size: 42.4 MiB, free: 2.8 GiB)
+26/11/30 09:00:13 INFO TaskSetManager: Starting task 5.0 in stage 4.0 (TID 19) (daeung0704, executor 1, partition 5, NODE_LOCAL, 9838 bytes) 
+26/11/30 09:00:13 INFO TaskSetManager: Finished task 4.0 in stage 4.0 (TID 18) in 3015 ms on daeung0704 (executor 1) (5/9)
+26/11/30 09:00:16 INFO BlockManagerInfo: Added rdd_26_5 in memory on daeung0704:36455 (size: 42.4 MiB, free: 2.8 GiB)
+26/11/30 09:00:16 INFO TaskSetManager: Starting task 6.0 in stage 4.0 (TID 20) (daeung0704, executor 1, partition 6, NODE_LOCAL, 9838 bytes) 
+26/11/30 09:00:16 INFO TaskSetManager: Finished task 5.0 in stage 4.0 (TID 19) in 3219 ms on daeung0704 (executor 1) (6/9)
+26/11/30 09:00:20 INFO BlockManagerInfo: Added rdd_26_6 in memory on daeung0704:36455 (size: 42.4 MiB, free: 2.7 GiB)
+26/11/30 09:00:20 INFO TaskSetManager: Starting task 7.0 in stage 4.0 (TID 21) (daeung0704, executor 1, partition 7, NODE_LOCAL, 9838 bytes) 
+26/11/30 09:00:20 INFO TaskSetManager: Finished task 6.0 in stage 4.0 (TID 20) in 3404 ms on daeung0704 (executor 1) (7/9)
+26/11/30 09:00:23 INFO BlockManagerInfo: Added rdd_26_7 in memory on daeung0704:36455 (size: 42.4 MiB, free: 2.7 GiB)
+26/11/30 09:00:23 INFO TaskSetManager: Starting task 8.0 in stage 4.0 (TID 22) (daeung0704, executor 1, partition 8, NODE_LOCAL, 9838 bytes) 
+26/11/30 09:00:23 INFO TaskSetManager: Finished task 7.0 in stage 4.0 (TID 21) in 3040 ms on daeung0704 (executor 1) (8/9)
+26/11/30 09:00:27 INFO BlockManagerInfo: Added rdd_26_8 in memory on daeung0704:36455 (size: 42.1 MiB, free: 2.7 GiB)
+26/11/30 09:00:28 INFO TaskSetManager: Finished task 8.0 in stage 4.0 (TID 22) in 4762 ms on daeung0704 (executor 1) (9/9)
+26/11/30 09:00:28 INFO YarnScheduler: Removed TaskSet 4.0, whose tasks have all completed, from pool 
+26/11/30 09:00:28 INFO DAGScheduler: ShuffleMapStage 4 (treeAggregate at RDDLossFunction.scala:61) finished in 30.106 s
+26/11/30 09:00:28 INFO DAGScheduler: looking for newly runnable stages
+26/11/30 09:00:28 INFO DAGScheduler: running: Set()
+26/11/30 09:00:28 INFO DAGScheduler: waiting: Set(ResultStage 5)
+26/11/30 09:00:28 INFO DAGScheduler: failed: Set()
+26/11/30 09:00:28 INFO DAGScheduler: Submitting ResultStage 5 (MapPartitionsRDD[30] at treeAggregate at RDDLossFunction.scala:61), which has no missing parents
+26/11/30 09:00:28 INFO MemoryStore: Block broadcast_14 stored as values in memory (estimated size 90.6 KiB, free 909.8 MiB)
+26/11/30 09:00:28 INFO MemoryStore: Block broadcast_14_piece0 stored as bytes in memory (estimated size 37.2 KiB, free 909.8 MiB)
+26/11/30 09:00:28 INFO BlockManagerInfo: Added broadcast_14_piece0 in memory on 192.168.64.2:45767 (size: 37.2 KiB, free: 911.3 MiB)
+26/11/30 09:00:28 INFO SparkContext: Created broadcast 14 from broadcast at DAGScheduler.scala:1611
+26/11/30 09:00:28 INFO DAGScheduler: Submitting 3 missing tasks from ResultStage 5 (MapPartitionsRDD[30] at treeAggregate at RDDLossFunction.scala:61) (first 15 tasks are for partitions Vector(0, 1, 2))
+26/11/30 09:00:28 INFO YarnScheduler: Adding task set 5.0 with 3 tasks resource profile 0
+26/11/30 09:00:28 INFO TaskSetManager: Starting task 0.0 in stage 5.0 (TID 23) (daeung0704, executor 1, partition 0, NODE_LOCAL, 9017 bytes) 
+26/11/30 09:00:28 INFO BlockManagerInfo: Added broadcast_14_piece0 in memory on daeung0704:36455 (size: 37.2 KiB, free: 2.7 GiB)
+26/11/30 09:00:28 INFO MapOutputTrackerMasterEndpoint: Asked to send map output locations for shuffle 1 to 192.168.64.2:38400
+26/11/30 09:00:28 INFO TaskSetManager: Starting task 1.0 in stage 5.0 (TID 24) (daeung0704, executor 1, partition 1, NODE_LOCAL, 9017 bytes) 
+26/11/30 09:00:28 INFO TaskSetManager: Finished task 0.0 in stage 5.0 (TID 23) in 25 ms on daeung0704 (executor 1) (1/3)
+26/11/30 09:00:28 INFO TaskSetManager: Starting task 2.0 in stage 5.0 (TID 25) (daeung0704, executor 1, partition 2, NODE_LOCAL, 9017 bytes) 
+26/11/30 09:00:28 INFO TaskSetManager: Finished task 1.0 in stage 5.0 (TID 24) in 9 ms on daeung0704 (executor 1) (2/3)
+26/11/30 09:00:28 INFO TaskSetManager: Finished task 2.0 in stage 5.0 (TID 25) in 7 ms on daeung0704 (executor 1) (3/3)
+26/11/30 09:00:28 INFO YarnScheduler: Removed TaskSet 5.0, whose tasks have all completed, from pool 
+26/11/30 09:00:28 INFO DAGScheduler: ResultStage 5 (treeAggregate at RDDLossFunction.scala:61) finished in 0.056 s
+26/11/30 09:00:28 INFO DAGScheduler: Job 3 is finished. Cancelling potential speculative or zombie tasks for this job
+26/11/30 09:00:28 INFO YarnScheduler: Killing all running tasks in stage 5: Stage finished
+26/11/30 09:00:28 INFO DAGScheduler: Job 3 finished: treeAggregate at RDDLossFunction.scala:61, took 30.169820 s
+26/11/30 09:00:28 INFO TorrentBroadcast: Destroying Broadcast(12) (from destroy at RDDLossFunction.scala:68)
+26/11/30 09:00:28 INFO BlockManagerInfo: Removed broadcast_12_piece0 on 192.168.64.2:45767 in memory (size: 153.0 B, free: 911.3 MiB)
+26/11/30 09:00:28 INFO BlockManagerInfo: Removed broadcast_12_piece0 on daeung0704:36455 in memory (size: 153.0 B, free: 2.7 GiB)
+26/11/30 09:00:28 INFO MemoryStore: Block broadcast_15 stored as values in memory (estimated size 80.0 B, free 909.8 MiB)
+26/11/30 09:00:28 INFO MemoryStore: Block broadcast_15_piece0 stored as bytes in memory (estimated size 162.0 B, free 909.8 MiB)
+26/11/30 09:00:28 INFO BlockManagerInfo: Added broadcast_15_piece0 in memory on 192.168.64.2:45767 (size: 162.0 B, free: 911.3 MiB)
+26/11/30 09:00:28 INFO SparkContext: Created broadcast 15 from broadcast at RDDLossFunction.scala:57
+26/11/30 09:00:28 INFO SparkContext: Starting job: treeAggregate at RDDLossFunction.scala:61
+26/11/30 09:00:28 INFO DAGScheduler: Registering RDD 32 (treeAggregate at RDDLossFunction.scala:61) as input to shuffle 2
+26/11/30 09:00:28 INFO DAGScheduler: Got job 4 (treeAggregate at RDDLossFunction.scala:61) with 3 output partitions
+26/11/30 09:00:28 INFO DAGScheduler: Final stage: ResultStage 7 (treeAggregate at RDDLossFunction.scala:61)
+26/11/30 09:00:28 INFO DAGScheduler: Parents of final stage: List(ShuffleMapStage 6)
+26/11/30 09:00:28 INFO DAGScheduler: Missing parents: List(ShuffleMapStage 6)
+26/11/30 09:00:28 INFO DAGScheduler: Submitting ShuffleMapStage 6 (MapPartitionsRDD[32] at treeAggregate at RDDLossFunction.scala:61), which has no missing parents
+26/11/30 09:00:28 INFO MemoryStore: Block broadcast_16 stored as values in memory (estimated size 89.4 KiB, free 909.7 MiB)
+26/11/30 09:00:28 INFO MemoryStore: Block broadcast_16_piece0 stored as bytes in memory (estimated size 36.6 KiB, free 909.6 MiB)
+26/11/30 09:00:28 INFO BlockManagerInfo: Added broadcast_16_piece0 in memory on 192.168.64.2:45767 (size: 36.6 KiB, free: 911.3 MiB)
+26/11/30 09:00:28 INFO SparkContext: Created broadcast 16 from broadcast at DAGScheduler.scala:1611
+26/11/30 09:00:28 INFO DAGScheduler: Submitting 9 missing tasks from ShuffleMapStage 6 (MapPartitionsRDD[32] at treeAggregate at RDDLossFunction.scala:61) (first 15 tasks are for partitions Vector(0, 1, 2, 3, 4, 5, 6, 7, 8))
+26/11/30 09:00:28 INFO YarnScheduler: Adding task set 6.0 with 9 tasks resource profile 0
+26/11/30 09:00:28 INFO TaskSetManager: Starting task 0.0 in stage 6.0 (TID 26) (daeung0704, executor 1, partition 0, PROCESS_LOCAL, 9838 bytes) 
+26/11/30 09:00:28 INFO BlockManagerInfo: Added broadcast_16_piece0 in memory on daeung0704:36455 (size: 36.6 KiB, free: 2.7 GiB)
+26/11/30 09:00:28 INFO BlockManagerInfo: Added broadcast_15_piece0 in memory on daeung0704:36455 (size: 162.0 B, free: 2.7 GiB)
+26/11/30 09:00:28 INFO TaskSetManager: Starting task 1.0 in stage 6.0 (TID 27) (daeung0704, executor 1, partition 1, PROCESS_LOCAL, 9838 bytes) 
+26/11/30 09:00:28 INFO TaskSetManager: Finished task 0.0 in stage 6.0 (TID 26) in 133 ms on daeung0704 (executor 1) (1/9)
+26/11/30 09:00:28 INFO TaskSetManager: Starting task 2.0 in stage 6.0 (TID 28) (daeung0704, executor 1, partition 2, PROCESS_LOCAL, 9838 bytes) 
+26/11/30 09:00:28 INFO TaskSetManager: Finished task 1.0 in stage 6.0 (TID 27) in 107 ms on daeung0704 (executor 1) (2/9)
+26/11/30 09:00:28 INFO TaskSetManager: Starting task 3.0 in stage 6.0 (TID 29) (daeung0704, executor 1, partition 3, PROCESS_LOCAL, 9838 bytes) 
+26/11/30 09:00:28 INFO TaskSetManager: Finished task 2.0 in stage 6.0 (TID 28) in 106 ms on daeung0704 (executor 1) (3/9)
+26/11/30 09:00:28 INFO TaskSetManager: Starting task 4.0 in stage 6.0 (TID 30) (daeung0704, executor 1, partition 4, PROCESS_LOCAL, 9838 bytes) 
+26/11/30 09:00:28 INFO TaskSetManager: Finished task 3.0 in stage 6.0 (TID 29) in 104 ms on daeung0704 (executor 1) (4/9)
+26/11/30 09:00:28 INFO TaskSetManager: Starting task 5.0 in stage 6.0 (TID 31) (daeung0704, executor 1, partition 5, PROCESS_LOCAL, 9838 bytes) 
+26/11/30 09:00:28 INFO TaskSetManager: Finished task 4.0 in stage 6.0 (TID 30) in 115 ms on daeung0704 (executor 1) (5/9)
+26/11/30 09:00:28 INFO TaskSetManager: Starting task 6.0 in stage 6.0 (TID 32) (daeung0704, executor 1, partition 6, PROCESS_LOCAL, 9838 bytes) 
+26/11/30 09:00:28 INFO TaskSetManager: Finished task 5.0 in stage 6.0 (TID 31) in 109 ms on daeung0704 (executor 1) (6/9)
+26/11/30 09:00:29 INFO TaskSetManager: Starting task 7.0 in stage 6.0 (TID 33) (daeung0704, executor 1, partition 7, PROCESS_LOCAL, 9838 bytes) 
+26/11/30 09:00:29 INFO TaskSetManager: Finished task 6.0 in stage 6.0 (TID 32) in 99 ms on daeung0704 (executor 1) (7/9)
+26/11/30 09:00:29 INFO TaskSetManager: Starting task 8.0 in stage 6.0 (TID 34) (daeung0704, executor 1, partition 8, PROCESS_LOCAL, 9838 bytes) 
+26/11/30 09:00:29 INFO TaskSetManager: Finished task 7.0 in stage 6.0 (TID 33) in 101 ms on daeung0704 (executor 1) (8/9)
+26/11/30 09:00:29 INFO TaskSetManager: Finished task 8.0 in stage 6.0 (TID 34) in 95 ms on daeung0704 (executor 1) (9/9)
+26/11/30 09:00:29 INFO YarnScheduler: Removed TaskSet 6.0, whose tasks have all completed, from pool 
+26/11/30 09:00:29 INFO DAGScheduler: ShuffleMapStage 6 (treeAggregate at RDDLossFunction.scala:61) finished in 0.972 s
+26/11/30 09:00:29 INFO DAGScheduler: looking for newly runnable stages
+26/11/30 09:00:29 INFO DAGScheduler: running: Set()
+26/11/30 09:00:29 INFO DAGScheduler: waiting: Set(ResultStage 7)
+26/11/30 09:00:29 INFO DAGScheduler: failed: Set()
+26/11/30 09:00:29 INFO DAGScheduler: Submitting ResultStage 7 (MapPartitionsRDD[34] at treeAggregate at RDDLossFunction.scala:61), which has no missing parents
+26/11/30 09:00:29 INFO MemoryStore: Block broadcast_17 stored as values in memory (estimated size 90.6 KiB, free 909.6 MiB)
+26/11/30 09:00:29 INFO MemoryStore: Block broadcast_17_piece0 stored as bytes in memory (estimated size 37.2 KiB, free 909.5 MiB)
+26/11/30 09:00:29 INFO BlockManagerInfo: Added broadcast_17_piece0 in memory on 192.168.64.2:45767 (size: 37.2 KiB, free: 911.3 MiB)
+26/11/30 09:00:29 INFO SparkContext: Created broadcast 17 from broadcast at DAGScheduler.scala:1611
+26/11/30 09:00:29 INFO DAGScheduler: Submitting 3 missing tasks from ResultStage 7 (MapPartitionsRDD[34] at treeAggregate at RDDLossFunction.scala:61) (first 15 tasks are for partitions Vector(0, 1, 2))
+26/11/30 09:00:29 INFO YarnScheduler: Adding task set 7.0 with 3 tasks resource profile 0
+26/11/30 09:00:29 INFO TaskSetManager: Starting task 0.0 in stage 7.0 (TID 35) (daeung0704, executor 1, partition 0, NODE_LOCAL, 9017 bytes) 
+26/11/30 09:00:29 INFO BlockManagerInfo: Added broadcast_17_piece0 in memory on daeung0704:36455 (size: 37.2 KiB, free: 2.7 GiB)
+26/11/30 09:00:29 INFO MapOutputTrackerMasterEndpoint: Asked to send map output locations for shuffle 2 to 192.168.64.2:38400
+26/11/30 09:00:29 INFO TaskSetManager: Starting task 1.0 in stage 7.0 (TID 36) (daeung0704, executor 1, partition 1, NODE_LOCAL, 9017 bytes) 
+26/11/30 09:00:29 INFO TaskSetManager: Finished task 0.0 in stage 7.0 (TID 35) in 12 ms on daeung0704 (executor 1) (1/3)
+26/11/30 09:00:29 INFO TaskSetManager: Starting task 2.0 in stage 7.0 (TID 37) (daeung0704, executor 1, partition 2, NODE_LOCAL, 9017 bytes) 
+26/11/30 09:00:29 INFO TaskSetManager: Finished task 1.0 in stage 7.0 (TID 36) in 6 ms on daeung0704 (executor 1) (2/3)
+26/11/30 09:00:29 INFO TaskSetManager: Finished task 2.0 in stage 7.0 (TID 37) in 6 ms on daeung0704 (executor 1) (3/3)
+26/11/30 09:00:29 INFO YarnScheduler: Removed TaskSet 7.0, whose tasks have all completed, from pool 
+26/11/30 09:00:29 INFO DAGScheduler: ResultStage 7 (treeAggregate at RDDLossFunction.scala:61) finished in 0.027 s
+26/11/30 09:00:29 INFO DAGScheduler: Job 4 is finished. Cancelling potential speculative or zombie tasks for this job
+26/11/30 09:00:29 INFO YarnScheduler: Killing all running tasks in stage 7: Stage finished
+26/11/30 09:00:29 INFO DAGScheduler: Job 4 finished: treeAggregate at RDDLossFunction.scala:61, took 1.003511 s
+26/11/30 09:00:29 INFO TorrentBroadcast: Destroying Broadcast(15) (from destroy at RDDLossFunction.scala:68)
+26/11/30 09:00:29 INFO BlockManagerInfo: Removed broadcast_15_piece0 on 192.168.64.2:45767 in memory (size: 162.0 B, free: 911.3 MiB)
+26/11/30 09:00:29 INFO LBFGS: Step Size: 9.028
+26/11/30 09:00:29 INFO LBFGS: Val and Grad Norm: 0.117796 (rel: 0.399) 0.0419768
+26/11/30 09:00:29 INFO MemoryStore: Block broadcast_18 stored as values in memory (estimated size 80.0 B, free 909.5 MiB)
+26/11/30 09:00:29 INFO MemoryStore: Block broadcast_18_piece0 stored as bytes in memory (estimated size 162.0 B, free 909.5 MiB)
+26/11/30 09:00:29 INFO BlockManagerInfo: Added broadcast_18_piece0 in memory on 192.168.64.2:45767 (size: 162.0 B, free: 911.3 MiB)
+26/11/30 09:00:29 INFO SparkContext: Created broadcast 18 from broadcast at RDDLossFunction.scala:57
+26/11/30 09:00:29 INFO BlockManagerInfo: Removed broadcast_15_piece0 on daeung0704:36455 in memory (size: 162.0 B, free: 2.7 GiB)
+26/11/30 09:00:29 INFO SparkContext: Starting job: treeAggregate at RDDLossFunction.scala:61
+26/11/30 09:00:29 INFO DAGScheduler: Registering RDD 36 (treeAggregate at RDDLossFunction.scala:61) as input to shuffle 3
+26/11/30 09:00:29 INFO DAGScheduler: Got job 5 (treeAggregate at RDDLossFunction.scala:61) with 3 output partitions
+26/11/30 09:00:29 INFO DAGScheduler: Final stage: ResultStage 9 (treeAggregate at RDDLossFunction.scala:61)
+26/11/30 09:00:29 INFO DAGScheduler: Parents of final stage: List(ShuffleMapStage 8)
+26/11/30 09:00:29 INFO DAGScheduler: Missing parents: List(ShuffleMapStage 8)
+26/11/30 09:00:29 INFO DAGScheduler: Submitting ShuffleMapStage 8 (MapPartitionsRDD[36] at treeAggregate at RDDLossFunction.scala:61), which has no missing parents
+26/11/30 09:00:29 INFO MemoryStore: Block broadcast_19 stored as values in memory (estimated size 89.4 KiB, free 909.4 MiB)
+26/11/30 09:00:29 INFO MemoryStore: Block broadcast_19_piece0 stored as bytes in memory (estimated size 36.6 KiB, free 909.4 MiB)
+26/11/30 09:00:29 INFO BlockManagerInfo: Added broadcast_19_piece0 in memory on 192.168.64.2:45767 (size: 36.6 KiB, free: 911.2 MiB)
+26/11/30 09:00:29 INFO SparkContext: Created broadcast 19 from broadcast at DAGScheduler.scala:1611
+26/11/30 09:00:29 INFO DAGScheduler: Submitting 9 missing tasks from ShuffleMapStage 8 (MapPartitionsRDD[36] at treeAggregate at RDDLossFunction.scala:61) (first 15 tasks are for partitions Vector(0, 1, 2, 3, 4, 5, 6, 7, 8))
+26/11/30 09:00:29 INFO YarnScheduler: Adding task set 8.0 with 9 tasks resource profile 0
+26/11/30 09:00:29 INFO TaskSetManager: Starting task 0.0 in stage 8.0 (TID 38) (daeung0704, executor 1, partition 0, PROCESS_LOCAL, 9838 bytes) 
+26/11/30 09:00:29 INFO BlockManagerInfo: Added broadcast_19_piece0 in memory on daeung0704:36455 (size: 36.6 KiB, free: 2.7 GiB)
+26/11/30 09:00:29 INFO BlockManagerInfo: Added broadcast_18_piece0 in memory on daeung0704:36455 (size: 162.0 B, free: 2.7 GiB)
+26/11/30 09:00:29 INFO TaskSetManager: Starting task 1.0 in stage 8.0 (TID 39) (daeung0704, executor 1, partition 1, PROCESS_LOCAL, 9838 bytes) 
+26/11/30 09:00:29 INFO TaskSetManager: Finished task 0.0 in stage 8.0 (TID 38) in 101 ms on daeung0704 (executor 1) (1/9)
+26/11/30 09:00:29 INFO TaskSetManager: Starting task 2.0 in stage 8.0 (TID 40) (daeung0704, executor 1, partition 2, PROCESS_LOCAL, 9838 bytes) 
+26/11/30 09:00:29 INFO TaskSetManager: Finished task 1.0 in stage 8.0 (TID 39) in 96 ms on daeung0704 (executor 1) (2/9)
+26/11/30 09:00:29 INFO TaskSetManager: Starting task 3.0 in stage 8.0 (TID 41) (daeung0704, executor 1, partition 3, PROCESS_LOCAL, 9838 bytes) 
+26/11/30 09:00:29 INFO TaskSetManager: Finished task 2.0 in stage 8.0 (TID 40) in 98 ms on daeung0704 (executor 1) (3/9)
+26/11/30 09:00:29 INFO TaskSetManager: Starting task 4.0 in stage 8.0 (TID 42) (daeung0704, executor 1, partition 4, PROCESS_LOCAL, 9838 bytes) 
+26/11/30 09:00:29 INFO TaskSetManager: Finished task 3.0 in stage 8.0 (TID 41) in 96 ms on daeung0704 (executor 1) (4/9)
+26/11/30 09:00:29 INFO TaskSetManager: Starting task 5.0 in stage 8.0 (TID 43) (daeung0704, executor 1, partition 5, PROCESS_LOCAL, 9838 bytes) 
+26/11/30 09:00:29 INFO TaskSetManager: Finished task 4.0 in stage 8.0 (TID 42) in 96 ms on daeung0704 (executor 1) (5/9)
+26/11/30 09:00:29 INFO TaskSetManager: Starting task 6.0 in stage 8.0 (TID 44) (daeung0704, executor 1, partition 6, PROCESS_LOCAL, 9838 bytes) 
+26/11/30 09:00:29 INFO TaskSetManager: Finished task 5.0 in stage 8.0 (TID 43) in 96 ms on daeung0704 (executor 1) (6/9)
+26/11/30 09:00:29 INFO TaskSetManager: Starting task 7.0 in stage 8.0 (TID 45) (daeung0704, executor 1, partition 7, PROCESS_LOCAL, 9838 bytes) 
+26/11/30 09:00:29 INFO TaskSetManager: Finished task 6.0 in stage 8.0 (TID 44) in 97 ms on daeung0704 (executor 1) (7/9)
+26/11/30 09:00:30 INFO TaskSetManager: Starting task 8.0 in stage 8.0 (TID 46) (daeung0704, executor 1, partition 8, PROCESS_LOCAL, 9838 bytes) 
+26/11/30 09:00:30 INFO TaskSetManager: Finished task 7.0 in stage 8.0 (TID 45) in 96 ms on daeung0704 (executor 1) (8/9)
+26/11/30 09:00:30 INFO TaskSetManager: Finished task 8.0 in stage 8.0 (TID 46) in 102 ms on daeung0704 (executor 1) (9/9)
+26/11/30 09:00:30 INFO YarnScheduler: Removed TaskSet 8.0, whose tasks have all completed, from pool 
+26/11/30 09:00:30 INFO DAGScheduler: ShuffleMapStage 8 (treeAggregate at RDDLossFunction.scala:61) finished in 0.877 s
+26/11/30 09:00:30 INFO DAGScheduler: looking for newly runnable stages
+26/11/30 09:00:30 INFO DAGScheduler: running: Set()
+26/11/30 09:00:30 INFO DAGScheduler: waiting: Set(ResultStage 9)
+26/11/30 09:00:30 INFO DAGScheduler: failed: Set()
+26/11/30 09:00:30 INFO DAGScheduler: Submitting ResultStage 9 (MapPartitionsRDD[38] at treeAggregate at RDDLossFunction.scala:61), which has no missing parents
+26/11/30 09:00:30 INFO MemoryStore: Block broadcast_20 stored as values in memory (estimated size 90.6 KiB, free 909.3 MiB)
+26/11/30 09:00:30 INFO MemoryStore: Block broadcast_20_piece0 stored as bytes in memory (estimated size 37.2 KiB, free 909.3 MiB)
+26/11/30 09:00:30 INFO BlockManagerInfo: Added broadcast_20_piece0 in memory on 192.168.64.2:45767 (size: 37.2 KiB, free: 911.2 MiB)
+26/11/30 09:00:30 INFO SparkContext: Created broadcast 20 from broadcast at DAGScheduler.scala:1611
+26/11/30 09:00:30 INFO DAGScheduler: Submitting 3 missing tasks from ResultStage 9 (MapPartitionsRDD[38] at treeAggregate at RDDLossFunction.scala:61) (first 15 tasks are for partitions Vector(0, 1, 2))
+26/11/30 09:00:30 INFO YarnScheduler: Adding task set 9.0 with 3 tasks resource profile 0
+26/11/30 09:00:30 INFO TaskSetManager: Starting task 0.0 in stage 9.0 (TID 47) (daeung0704, executor 1, partition 0, NODE_LOCAL, 9017 bytes) 
+26/11/30 09:00:30 INFO BlockManagerInfo: Added broadcast_20_piece0 in memory on daeung0704:36455 (size: 37.2 KiB, free: 2.7 GiB)
+26/11/30 09:00:30 INFO MapOutputTrackerMasterEndpoint: Asked to send map output locations for shuffle 3 to 192.168.64.2:38400
+26/11/30 09:00:30 INFO TaskSetManager: Starting task 1.0 in stage 9.0 (TID 48) (daeung0704, executor 1, partition 1, NODE_LOCAL, 9017 bytes) 
+26/11/30 09:00:30 INFO TaskSetManager: Finished task 0.0 in stage 9.0 (TID 47) in 18 ms on daeung0704 (executor 1) (1/3)
+26/11/30 09:00:30 INFO TaskSetManager: Starting task 2.0 in stage 9.0 (TID 49) (daeung0704, executor 1, partition 2, NODE_LOCAL, 9017 bytes) 
+26/11/30 09:00:30 INFO TaskSetManager: Finished task 1.0 in stage 9.0 (TID 48) in 8 ms on daeung0704 (executor 1) (2/3)
+26/11/30 09:00:30 INFO TaskSetManager: Finished task 2.0 in stage 9.0 (TID 49) in 6 ms on daeung0704 (executor 1) (3/3)
+26/11/30 09:00:30 INFO YarnScheduler: Removed TaskSet 9.0, whose tasks have all completed, from pool 
+26/11/30 09:00:30 INFO DAGScheduler: ResultStage 9 (treeAggregate at RDDLossFunction.scala:61) finished in 0.036 s
+26/11/30 09:00:30 INFO DAGScheduler: Job 5 is finished. Cancelling potential speculative or zombie tasks for this job
+26/11/30 09:00:30 INFO YarnScheduler: Killing all running tasks in stage 9: Stage finished
+26/11/30 09:00:30 INFO DAGScheduler: Job 5 finished: treeAggregate at RDDLossFunction.scala:61, took 0.917512 s
+26/11/30 09:00:30 INFO TorrentBroadcast: Destroying Broadcast(18) (from destroy at RDDLossFunction.scala:68)
+26/11/30 09:00:30 INFO LBFGS: Step Size: 1.000
+26/11/30 09:00:30 INFO LBFGS: Val and Grad Norm: 0.0986208 (rel: 0.163) 0.0316250
+26/11/30 09:00:30 INFO BlockManagerInfo: Removed broadcast_18_piece0 on 192.168.64.2:45767 in memory (size: 162.0 B, free: 911.2 MiB)
+26/11/30 09:00:30 INFO MemoryStore: Block broadcast_21 stored as values in memory (estimated size 80.0 B, free 909.3 MiB)
+26/11/30 09:00:30 INFO BlockManagerInfo: Removed broadcast_18_piece0 on daeung0704:36455 in memory (size: 162.0 B, free: 2.7 GiB)
+26/11/30 09:00:30 INFO MemoryStore: Block broadcast_21_piece0 stored as bytes in memory (estimated size 162.0 B, free 909.3 MiB)
+26/11/30 09:00:30 INFO BlockManagerInfo: Added broadcast_21_piece0 in memory on 192.168.64.2:45767 (size: 162.0 B, free: 911.2 MiB)
+26/11/30 09:00:30 INFO SparkContext: Created broadcast 21 from broadcast at RDDLossFunction.scala:57
+26/11/30 09:00:30 INFO SparkContext: Starting job: treeAggregate at RDDLossFunction.scala:61
+26/11/30 09:00:30 INFO DAGScheduler: Registering RDD 40 (treeAggregate at RDDLossFunction.scala:61) as input to shuffle 4
+26/11/30 09:00:30 INFO DAGScheduler: Got job 6 (treeAggregate at RDDLossFunction.scala:61) with 3 output partitions
+26/11/30 09:00:30 INFO DAGScheduler: Final stage: ResultStage 11 (treeAggregate at RDDLossFunction.scala:61)
+26/11/30 09:00:30 INFO DAGScheduler: Parents of final stage: List(ShuffleMapStage 10)
+26/11/30 09:00:30 INFO DAGScheduler: Missing parents: List(ShuffleMapStage 10)
+26/11/30 09:00:30 INFO DAGScheduler: Submitting ShuffleMapStage 10 (MapPartitionsRDD[40] at treeAggregate at RDDLossFunction.scala:61), which has no missing parents
+26/11/30 09:00:30 INFO MemoryStore: Block broadcast_22 stored as values in memory (estimated size 89.4 KiB, free 909.2 MiB)
+26/11/30 09:00:30 INFO MemoryStore: Block broadcast_22_piece0 stored as bytes in memory (estimated size 36.6 KiB, free 909.1 MiB)
+26/11/30 09:00:30 INFO BlockManagerInfo: Added broadcast_22_piece0 in memory on 192.168.64.2:45767 (size: 36.6 KiB, free: 911.2 MiB)
+26/11/30 09:00:30 INFO SparkContext: Created broadcast 22 from broadcast at DAGScheduler.scala:1611
+26/11/30 09:00:30 INFO DAGScheduler: Submitting 9 missing tasks from ShuffleMapStage 10 (MapPartitionsRDD[40] at treeAggregate at RDDLossFunction.scala:61) (first 15 tasks are for partitions Vector(0, 1, 2, 3, 4, 5, 6, 7, 8))
+26/11/30 09:00:30 INFO YarnScheduler: Adding task set 10.0 with 9 tasks resource profile 0
+26/11/30 09:00:30 INFO TaskSetManager: Starting task 0.0 in stage 10.0 (TID 50) (daeung0704, executor 1, partition 0, PROCESS_LOCAL, 9838 bytes) 
+26/11/30 09:00:30 INFO BlockManagerInfo: Added broadcast_22_piece0 in memory on daeung0704:36455 (size: 36.6 KiB, free: 2.7 GiB)
+26/11/30 09:00:30 INFO BlockManagerInfo: Added broadcast_21_piece0 in memory on daeung0704:36455 (size: 162.0 B, free: 2.7 GiB)
+26/11/30 09:00:30 INFO TaskSetManager: Starting task 1.0 in stage 10.0 (TID 51) (daeung0704, executor 1, partition 1, PROCESS_LOCAL, 9838 bytes) 
+26/11/30 09:00:30 INFO TaskSetManager: Finished task 0.0 in stage 10.0 (TID 50) in 107 ms on daeung0704 (executor 1) (1/9)
+26/11/30 09:00:30 INFO TaskSetManager: Starting task 2.0 in stage 10.0 (TID 52) (daeung0704, executor 1, partition 2, PROCESS_LOCAL, 9838 bytes) 
+26/11/30 09:00:30 INFO TaskSetManager: Finished task 1.0 in stage 10.0 (TID 51) in 96 ms on daeung0704 (executor 1) (2/9)
+26/11/30 09:00:30 INFO TaskSetManager: Starting task 3.0 in stage 10.0 (TID 53) (daeung0704, executor 1, partition 3, PROCESS_LOCAL, 9838 bytes) 
+26/11/30 09:00:30 INFO TaskSetManager: Finished task 2.0 in stage 10.0 (TID 52) in 98 ms on daeung0704 (executor 1) (3/9)
+26/11/30 09:00:30 INFO TaskSetManager: Starting task 4.0 in stage 10.0 (TID 54) (daeung0704, executor 1, partition 4, PROCESS_LOCAL, 9838 bytes) 
+26/11/30 09:00:30 INFO TaskSetManager: Finished task 3.0 in stage 10.0 (TID 53) in 98 ms on daeung0704 (executor 1) (4/9)
+26/11/30 09:00:30 INFO TaskSetManager: Starting task 5.0 in stage 10.0 (TID 55) (daeung0704, executor 1, partition 5, PROCESS_LOCAL, 9838 bytes) 
+26/11/30 09:00:30 INFO TaskSetManager: Finished task 4.0 in stage 10.0 (TID 54) in 95 ms on daeung0704 (executor 1) (5/9)
+26/11/30 09:00:30 INFO TaskSetManager: Starting task 6.0 in stage 10.0 (TID 56) (daeung0704, executor 1, partition 6, PROCESS_LOCAL, 9838 bytes) 
+26/11/30 09:00:30 INFO TaskSetManager: Finished task 5.0 in stage 10.0 (TID 55) in 94 ms on daeung0704 (executor 1) (6/9)
+26/11/30 09:00:30 INFO TaskSetManager: Starting task 7.0 in stage 10.0 (TID 57) (daeung0704, executor 1, partition 7, PROCESS_LOCAL, 9838 bytes) 
+26/11/30 09:00:30 INFO TaskSetManager: Finished task 6.0 in stage 10.0 (TID 56) in 97 ms on daeung0704 (executor 1) (7/9)
+26/11/30 09:00:30 INFO TaskSetManager: Starting task 8.0 in stage 10.0 (TID 58) (daeung0704, executor 1, partition 8, PROCESS_LOCAL, 9838 bytes) 
+26/11/30 09:00:30 INFO TaskSetManager: Finished task 7.0 in stage 10.0 (TID 57) in 96 ms on daeung0704 (executor 1) (8/9)
+26/11/30 09:00:31 INFO TaskSetManager: Finished task 8.0 in stage 10.0 (TID 58) in 96 ms on daeung0704 (executor 1) (9/9)
+26/11/30 09:00:31 INFO YarnScheduler: Removed TaskSet 10.0, whose tasks have all completed, from pool 
+26/11/30 09:00:31 INFO DAGScheduler: ShuffleMapStage 10 (treeAggregate at RDDLossFunction.scala:61) finished in 0.880 s
+26/11/30 09:00:31 INFO DAGScheduler: looking for newly runnable stages
+26/11/30 09:00:31 INFO DAGScheduler: running: Set()
+26/11/30 09:00:31 INFO DAGScheduler: waiting: Set(ResultStage 11)
+26/11/30 09:00:31 INFO DAGScheduler: failed: Set()
+26/11/30 09:00:31 INFO DAGScheduler: Submitting ResultStage 11 (MapPartitionsRDD[42] at treeAggregate at RDDLossFunction.scala:61), which has no missing parents
+26/11/30 09:00:31 INFO MemoryStore: Block broadcast_23 stored as values in memory (estimated size 90.6 KiB, free 909.1 MiB)
+26/11/30 09:00:31 INFO MemoryStore: Block broadcast_23_piece0 stored as bytes in memory (estimated size 37.2 KiB, free 909.0 MiB)
+26/11/30 09:00:31 INFO BlockManagerInfo: Added broadcast_23_piece0 in memory on 192.168.64.2:45767 (size: 37.2 KiB, free: 911.1 MiB)
+26/11/30 09:00:31 INFO SparkContext: Created broadcast 23 from broadcast at DAGScheduler.scala:1611
+26/11/30 09:00:31 INFO DAGScheduler: Submitting 3 missing tasks from ResultStage 11 (MapPartitionsRDD[42] at treeAggregate at RDDLossFunction.scala:61) (first 15 tasks are for partitions Vector(0, 1, 2))
+26/11/30 09:00:31 INFO YarnScheduler: Adding task set 11.0 with 3 tasks resource profile 0
+26/11/30 09:00:31 INFO TaskSetManager: Starting task 0.0 in stage 11.0 (TID 59) (daeung0704, executor 1, partition 0, NODE_LOCAL, 9017 bytes) 
+26/11/30 09:00:31 INFO BlockManagerInfo: Added broadcast_23_piece0 in memory on daeung0704:36455 (size: 37.2 KiB, free: 2.7 GiB)
+26/11/30 09:00:31 INFO MapOutputTrackerMasterEndpoint: Asked to send map output locations for shuffle 4 to 192.168.64.2:38400
+26/11/30 09:00:31 INFO TaskSetManager: Starting task 1.0 in stage 11.0 (TID 60) (daeung0704, executor 1, partition 1, NODE_LOCAL, 9017 bytes) 
+26/11/30 09:00:31 INFO TaskSetManager: Finished task 0.0 in stage 11.0 (TID 59) in 12 ms on daeung0704 (executor 1) (1/3)
+26/11/30 09:00:31 INFO TaskSetManager: Starting task 2.0 in stage 11.0 (TID 61) (daeung0704, executor 1, partition 2, NODE_LOCAL, 9017 bytes) 
+26/11/30 09:00:31 INFO TaskSetManager: Finished task 1.0 in stage 11.0 (TID 60) in 6 ms on daeung0704 (executor 1) (2/3)
+26/11/30 09:00:31 INFO TaskSetManager: Finished task 2.0 in stage 11.0 (TID 61) in 5 ms on daeung0704 (executor 1) (3/3)
+26/11/30 09:00:31 INFO YarnScheduler: Removed TaskSet 11.0, whose tasks have all completed, from pool 
+26/11/30 09:00:31 INFO DAGScheduler: ResultStage 11 (treeAggregate at RDDLossFunction.scala:61) finished in 0.025 s
+26/11/30 09:00:31 INFO DAGScheduler: Job 6 is finished. Cancelling potential speculative or zombie tasks for this job
+26/11/30 09:00:31 INFO YarnScheduler: Killing all running tasks in stage 11: Stage finished
+26/11/30 09:00:31 INFO DAGScheduler: Job 6 finished: treeAggregate at RDDLossFunction.scala:61, took 0.908754 s
+26/11/30 09:00:31 INFO TorrentBroadcast: Destroying Broadcast(21) (from destroy at RDDLossFunction.scala:68)
+26/11/30 09:00:31 INFO LBFGS: Step Size: 1.000
+26/11/30 09:00:31 INFO LBFGS: Val and Grad Norm: 0.0833291 (rel: 0.155) 0.0152970
+26/11/30 09:00:31 INFO BlockManagerInfo: Removed broadcast_21_piece0 on 192.168.64.2:45767 in memory (size: 162.0 B, free: 911.1 MiB)
+26/11/30 09:00:31 INFO MemoryStore: Block broadcast_24 stored as values in memory (estimated size 80.0 B, free 909.0 MiB)
+26/11/30 09:00:31 INFO MemoryStore: Block broadcast_24_piece0 stored as bytes in memory (estimated size 162.0 B, free 909.0 MiB)
+26/11/30 09:00:31 INFO BlockManagerInfo: Added broadcast_24_piece0 in memory on 192.168.64.2:45767 (size: 162.0 B, free: 911.1 MiB)
+26/11/30 09:00:31 INFO SparkContext: Created broadcast 24 from broadcast at RDDLossFunction.scala:57
+26/11/30 09:00:31 INFO BlockManagerInfo: Removed broadcast_21_piece0 on daeung0704:36455 in memory (size: 162.0 B, free: 2.7 GiB)
+26/11/30 09:00:31 INFO SparkContext: Starting job: treeAggregate at RDDLossFunction.scala:61
+26/11/30 09:00:31 INFO DAGScheduler: Registering RDD 44 (treeAggregate at RDDLossFunction.scala:61) as input to shuffle 5
+26/11/30 09:00:31 INFO DAGScheduler: Got job 7 (treeAggregate at RDDLossFunction.scala:61) with 3 output partitions
+26/11/30 09:00:31 INFO DAGScheduler: Final stage: ResultStage 13 (treeAggregate at RDDLossFunction.scala:61)
+26/11/30 09:00:31 INFO DAGScheduler: Parents of final stage: List(ShuffleMapStage 12)
+26/11/30 09:00:31 INFO DAGScheduler: Missing parents: List(ShuffleMapStage 12)
+26/11/30 09:00:31 INFO DAGScheduler: Submitting ShuffleMapStage 12 (MapPartitionsRDD[44] at treeAggregate at RDDLossFunction.scala:61), which has no missing parents
+26/11/30 09:00:31 INFO MemoryStore: Block broadcast_25 stored as values in memory (estimated size 89.4 KiB, free 908.9 MiB)
+26/11/30 09:00:31 INFO MemoryStore: Block broadcast_25_piece0 stored as bytes in memory (estimated size 36.6 KiB, free 908.9 MiB)
+26/11/30 09:00:31 INFO BlockManagerInfo: Added broadcast_25_piece0 in memory on 192.168.64.2:45767 (size: 36.6 KiB, free: 911.1 MiB)
+26/11/30 09:00:31 INFO SparkContext: Created broadcast 25 from broadcast at DAGScheduler.scala:1611
+26/11/30 09:00:31 INFO DAGScheduler: Submitting 9 missing tasks from ShuffleMapStage 12 (MapPartitionsRDD[44] at treeAggregate at RDDLossFunction.scala:61) (first 15 tasks are for partitions Vector(0, 1, 2, 3, 4, 5, 6, 7, 8))
+26/11/30 09:00:31 INFO YarnScheduler: Adding task set 12.0 with 9 tasks resource profile 0
+26/11/30 09:00:31 INFO TaskSetManager: Starting task 0.0 in stage 12.0 (TID 62) (daeung0704, executor 1, partition 0, PROCESS_LOCAL, 9838 bytes) 
+26/11/30 09:00:31 INFO BlockManagerInfo: Added broadcast_25_piece0 in memory on daeung0704:36455 (size: 36.6 KiB, free: 2.7 GiB)
+26/11/30 09:00:31 INFO BlockManagerInfo: Added broadcast_24_piece0 in memory on daeung0704:36455 (size: 162.0 B, free: 2.7 GiB)
+26/11/30 09:00:31 INFO TaskSetManager: Starting task 1.0 in stage 12.0 (TID 63) (daeung0704, executor 1, partition 1, PROCESS_LOCAL, 9838 bytes) 
+26/11/30 09:00:31 INFO TaskSetManager: Finished task 0.0 in stage 12.0 (TID 62) in 105 ms on daeung0704 (executor 1) (1/9)
+26/11/30 09:00:31 INFO TaskSetManager: Starting task 2.0 in stage 12.0 (TID 64) (daeung0704, executor 1, partition 2, PROCESS_LOCAL, 9838 bytes) 
+26/11/30 09:00:31 INFO TaskSetManager: Finished task 1.0 in stage 12.0 (TID 63) in 98 ms on daeung0704 (executor 1) (2/9)
+26/11/30 09:00:31 INFO TaskSetManager: Starting task 3.0 in stage 12.0 (TID 65) (daeung0704, executor 1, partition 3, PROCESS_LOCAL, 9838 bytes) 
+26/11/30 09:00:31 INFO TaskSetManager: Finished task 2.0 in stage 12.0 (TID 64) in 97 ms on daeung0704 (executor 1) (3/9)
+26/11/30 09:00:31 INFO TaskSetManager: Starting task 4.0 in stage 12.0 (TID 66) (daeung0704, executor 1, partition 4, PROCESS_LOCAL, 9838 bytes) 
+26/11/30 09:00:31 INFO TaskSetManager: Finished task 3.0 in stage 12.0 (TID 65) in 96 ms on daeung0704 (executor 1) (4/9)
+26/11/30 09:00:31 INFO TaskSetManager: Starting task 5.0 in stage 12.0 (TID 67) (daeung0704, executor 1, partition 5, PROCESS_LOCAL, 9838 bytes) 
+26/11/30 09:00:31 INFO TaskSetManager: Finished task 4.0 in stage 12.0 (TID 66) in 95 ms on daeung0704 (executor 1) (5/9)
+26/11/30 09:00:31 INFO TaskSetManager: Starting task 6.0 in stage 12.0 (TID 68) (daeung0704, executor 1, partition 6, PROCESS_LOCAL, 9838 bytes) 
+26/11/30 09:00:31 INFO TaskSetManager: Finished task 5.0 in stage 12.0 (TID 67) in 95 ms on daeung0704 (executor 1) (6/9)
+26/11/30 09:00:31 INFO TaskSetManager: Starting task 7.0 in stage 12.0 (TID 69) (daeung0704, executor 1, partition 7, PROCESS_LOCAL, 9838 bytes) 
+26/11/30 09:00:31 INFO TaskSetManager: Finished task 6.0 in stage 12.0 (TID 68) in 94 ms on daeung0704 (executor 1) (7/9)
+26/11/30 09:00:31 INFO TaskSetManager: Starting task 8.0 in stage 12.0 (TID 70) (daeung0704, executor 1, partition 8, PROCESS_LOCAL, 9838 bytes) 
+26/11/30 09:00:31 INFO TaskSetManager: Finished task 7.0 in stage 12.0 (TID 69) in 104 ms on daeung0704 (executor 1) (8/9)
+26/11/30 09:00:32 INFO TaskSetManager: Finished task 8.0 in stage 12.0 (TID 70) in 97 ms on daeung0704 (executor 1) (9/9)
+26/11/30 09:00:32 INFO YarnScheduler: Removed TaskSet 12.0, whose tasks have all completed, from pool 
+26/11/30 09:00:32 INFO DAGScheduler: ShuffleMapStage 12 (treeAggregate at RDDLossFunction.scala:61) finished in 0.883 s
+26/11/30 09:00:32 INFO DAGScheduler: looking for newly runnable stages
+26/11/30 09:00:32 INFO DAGScheduler: running: Set()
+26/11/30 09:00:32 INFO DAGScheduler: waiting: Set(ResultStage 13)
+26/11/30 09:00:32 INFO DAGScheduler: failed: Set()
+26/11/30 09:00:32 INFO DAGScheduler: Submitting ResultStage 13 (MapPartitionsRDD[46] at treeAggregate at RDDLossFunction.scala:61), which has no missing parents
+26/11/30 09:00:32 INFO MemoryStore: Block broadcast_26 stored as values in memory (estimated size 90.6 KiB, free 908.8 MiB)
+26/11/30 09:00:32 INFO MemoryStore: Block broadcast_26_piece0 stored as bytes in memory (estimated size 37.2 KiB, free 908.8 MiB)
+26/11/30 09:00:32 INFO BlockManagerInfo: Added broadcast_26_piece0 in memory on 192.168.64.2:45767 (size: 37.2 KiB, free: 911.0 MiB)
+26/11/30 09:00:32 INFO SparkContext: Created broadcast 26 from broadcast at DAGScheduler.scala:1611
+26/11/30 09:00:32 INFO DAGScheduler: Submitting 3 missing tasks from ResultStage 13 (MapPartitionsRDD[46] at treeAggregate at RDDLossFunction.scala:61) (first 15 tasks are for partitions Vector(0, 1, 2))
+26/11/30 09:00:32 INFO YarnScheduler: Adding task set 13.0 with 3 tasks resource profile 0
+26/11/30 09:00:32 INFO TaskSetManager: Starting task 0.0 in stage 13.0 (TID 71) (daeung0704, executor 1, partition 0, NODE_LOCAL, 9017 bytes) 
+26/11/30 09:00:32 INFO BlockManagerInfo: Added broadcast_26_piece0 in memory on daeung0704:36455 (size: 37.2 KiB, free: 2.7 GiB)
+26/11/30 09:00:32 INFO MapOutputTrackerMasterEndpoint: Asked to send map output locations for shuffle 5 to 192.168.64.2:38400
+26/11/30 09:00:32 INFO TaskSetManager: Starting task 1.0 in stage 13.0 (TID 72) (daeung0704, executor 1, partition 1, NODE_LOCAL, 9017 bytes) 
+26/11/30 09:00:32 INFO TaskSetManager: Finished task 0.0 in stage 13.0 (TID 71) in 11 ms on daeung0704 (executor 1) (1/3)
+26/11/30 09:00:32 INFO TaskSetManager: Starting task 2.0 in stage 13.0 (TID 73) (daeung0704, executor 1, partition 2, NODE_LOCAL, 9017 bytes) 
+26/11/30 09:00:32 INFO TaskSetManager: Finished task 1.0 in stage 13.0 (TID 72) in 5 ms on daeung0704 (executor 1) (2/3)
+26/11/30 09:00:32 INFO TaskSetManager: Finished task 2.0 in stage 13.0 (TID 73) in 5 ms on daeung0704 (executor 1) (3/3)
+26/11/30 09:00:32 INFO YarnScheduler: Removed TaskSet 13.0, whose tasks have all completed, from pool 
+26/11/30 09:00:32 INFO DAGScheduler: ResultStage 13 (treeAggregate at RDDLossFunction.scala:61) finished in 0.023 s
+26/11/30 09:00:32 INFO DAGScheduler: Job 7 is finished. Cancelling potential speculative or zombie tasks for this job
+26/11/30 09:00:32 INFO YarnScheduler: Killing all running tasks in stage 13: Stage finished
+26/11/30 09:00:32 INFO DAGScheduler: Job 7 finished: treeAggregate at RDDLossFunction.scala:61, took 0.909731 s
+26/11/30 09:00:32 INFO TorrentBroadcast: Destroying Broadcast(24) (from destroy at RDDLossFunction.scala:68)
+26/11/30 09:00:32 INFO LBFGS: Step Size: 1.000
+26/11/30 09:00:32 INFO LBFGS: Val and Grad Norm: 0.0756840 (rel: 0.0917) 0.00674014
+26/11/30 09:00:32 INFO BlockManagerInfo: Removed broadcast_24_piece0 on 192.168.64.2:45767 in memory (size: 162.0 B, free: 911.0 MiB)
+26/11/30 09:00:32 INFO MemoryStore: Block broadcast_27 stored as values in memory (estimated size 80.0 B, free 908.8 MiB)
+26/11/30 09:00:32 INFO MemoryStore: Block broadcast_27_piece0 stored as bytes in memory (estimated size 162.0 B, free 908.8 MiB)
+26/11/30 09:00:32 INFO BlockManagerInfo: Added broadcast_27_piece0 in memory on 192.168.64.2:45767 (size: 162.0 B, free: 911.0 MiB)
+26/11/30 09:00:32 INFO SparkContext: Created broadcast 27 from broadcast at RDDLossFunction.scala:57
+26/11/30 09:00:32 INFO BlockManagerInfo: Removed broadcast_24_piece0 on daeung0704:36455 in memory (size: 162.0 B, free: 2.7 GiB)
+26/11/30 09:00:32 INFO SparkContext: Starting job: treeAggregate at RDDLossFunction.scala:61
+26/11/30 09:00:32 INFO DAGScheduler: Registering RDD 48 (treeAggregate at RDDLossFunction.scala:61) as input to shuffle 6
+26/11/30 09:00:32 INFO DAGScheduler: Got job 8 (treeAggregate at RDDLossFunction.scala:61) with 3 output partitions
+26/11/30 09:00:32 INFO DAGScheduler: Final stage: ResultStage 15 (treeAggregate at RDDLossFunction.scala:61)
+26/11/30 09:00:32 INFO DAGScheduler: Parents of final stage: List(ShuffleMapStage 14)
+26/11/30 09:00:32 INFO DAGScheduler: Missing parents: List(ShuffleMapStage 14)
+26/11/30 09:00:32 INFO DAGScheduler: Submitting ShuffleMapStage 14 (MapPartitionsRDD[48] at treeAggregate at RDDLossFunction.scala:61), which has no missing parents
+26/11/30 09:00:32 INFO MemoryStore: Block broadcast_28 stored as values in memory (estimated size 89.4 KiB, free 908.7 MiB)
+26/11/30 09:00:32 INFO MemoryStore: Block broadcast_28_piece0 stored as bytes in memory (estimated size 36.6 KiB, free 908.6 MiB)
+26/11/30 09:00:32 INFO BlockManagerInfo: Added broadcast_28_piece0 in memory on 192.168.64.2:45767 (size: 36.6 KiB, free: 911.0 MiB)
+26/11/30 09:00:32 INFO SparkContext: Created broadcast 28 from broadcast at DAGScheduler.scala:1611
+26/11/30 09:00:32 INFO DAGScheduler: Submitting 9 missing tasks from ShuffleMapStage 14 (MapPartitionsRDD[48] at treeAggregate at RDDLossFunction.scala:61) (first 15 tasks are for partitions Vector(0, 1, 2, 3, 4, 5, 6, 7, 8))
+26/11/30 09:00:32 INFO YarnScheduler: Adding task set 14.0 with 9 tasks resource profile 0
+26/11/30 09:00:32 INFO TaskSetManager: Starting task 0.0 in stage 14.0 (TID 74) (daeung0704, executor 1, partition 0, PROCESS_LOCAL, 9838 bytes) 
+26/11/30 09:00:32 INFO BlockManagerInfo: Added broadcast_28_piece0 in memory on daeung0704:36455 (size: 36.6 KiB, free: 2.7 GiB)
+26/11/30 09:00:32 INFO BlockManagerInfo: Added broadcast_27_piece0 in memory on daeung0704:36455 (size: 162.0 B, free: 2.7 GiB)
+26/11/30 09:00:32 INFO TaskSetManager: Starting task 1.0 in stage 14.0 (TID 75) (daeung0704, executor 1, partition 1, PROCESS_LOCAL, 9838 bytes) 
+26/11/30 09:00:32 INFO TaskSetManager: Finished task 0.0 in stage 14.0 (TID 74) in 102 ms on daeung0704 (executor 1) (1/9)
+26/11/30 09:00:32 INFO TaskSetManager: Starting task 2.0 in stage 14.0 (TID 76) (daeung0704, executor 1, partition 2, PROCESS_LOCAL, 9838 bytes) 
+26/11/30 09:00:32 INFO TaskSetManager: Finished task 1.0 in stage 14.0 (TID 75) in 96 ms on daeung0704 (executor 1) (2/9)
+26/11/30 09:00:32 INFO TaskSetManager: Starting task 3.0 in stage 14.0 (TID 77) (daeung0704, executor 1, partition 3, PROCESS_LOCAL, 9838 bytes) 
+26/11/30 09:00:32 INFO TaskSetManager: Finished task 2.0 in stage 14.0 (TID 76) in 95 ms on daeung0704 (executor 1) (3/9)
+26/11/30 09:00:32 INFO TaskSetManager: Starting task 4.0 in stage 14.0 (TID 78) (daeung0704, executor 1, partition 4, PROCESS_LOCAL, 9838 bytes) 
+26/11/30 09:00:32 INFO TaskSetManager: Finished task 3.0 in stage 14.0 (TID 77) in 101 ms on daeung0704 (executor 1) (4/9)
+26/11/30 09:00:32 INFO TaskSetManager: Starting task 5.0 in stage 14.0 (TID 79) (daeung0704, executor 1, partition 5, PROCESS_LOCAL, 9838 bytes) 
+26/11/30 09:00:32 INFO TaskSetManager: Finished task 4.0 in stage 14.0 (TID 78) in 97 ms on daeung0704 (executor 1) (5/9)
+26/11/30 09:00:32 INFO TaskSetManager: Starting task 6.0 in stage 14.0 (TID 80) (daeung0704, executor 1, partition 6, PROCESS_LOCAL, 9838 bytes) 
+26/11/30 09:00:32 INFO TaskSetManager: Finished task 5.0 in stage 14.0 (TID 79) in 97 ms on daeung0704 (executor 1) (6/9)
+26/11/30 09:00:32 INFO TaskSetManager: Starting task 7.0 in stage 14.0 (TID 81) (daeung0704, executor 1, partition 7, PROCESS_LOCAL, 9838 bytes) 
+26/11/30 09:00:32 INFO TaskSetManager: Finished task 6.0 in stage 14.0 (TID 80) in 99 ms on daeung0704 (executor 1) (7/9)
+26/11/30 09:00:32 INFO TaskSetManager: Starting task 8.0 in stage 14.0 (TID 82) (daeung0704, executor 1, partition 8, PROCESS_LOCAL, 9838 bytes) 
+26/11/30 09:00:32 INFO TaskSetManager: Finished task 7.0 in stage 14.0 (TID 81) in 101 ms on daeung0704 (executor 1) (8/9)
+26/11/30 09:00:32 INFO TaskSetManager: Finished task 8.0 in stage 14.0 (TID 82) in 100 ms on daeung0704 (executor 1) (9/9)
+26/11/30 09:00:32 INFO YarnScheduler: Removed TaskSet 14.0, whose tasks have all completed, from pool 
+26/11/30 09:00:32 INFO DAGScheduler: ShuffleMapStage 14 (treeAggregate at RDDLossFunction.scala:61) finished in 0.887 s
+26/11/30 09:00:32 INFO DAGScheduler: looking for newly runnable stages
+26/11/30 09:00:32 INFO DAGScheduler: running: Set()
+26/11/30 09:00:32 INFO DAGScheduler: waiting: Set(ResultStage 15)
+26/11/30 09:00:32 INFO DAGScheduler: failed: Set()
+26/11/30 09:00:32 INFO DAGScheduler: Submitting ResultStage 15 (MapPartitionsRDD[50] at treeAggregate at RDDLossFunction.scala:61), which has no missing parents
+26/11/30 09:00:32 INFO MemoryStore: Block broadcast_29 stored as values in memory (estimated size 90.6 KiB, free 908.6 MiB)
+26/11/30 09:00:32 INFO MemoryStore: Block broadcast_29_piece0 stored as bytes in memory (estimated size 37.2 KiB, free 908.5 MiB)
+26/11/30 09:00:32 INFO BlockManagerInfo: Added broadcast_29_piece0 in memory on 192.168.64.2:45767 (size: 37.2 KiB, free: 911.0 MiB)
+26/11/30 09:00:32 INFO SparkContext: Created broadcast 29 from broadcast at DAGScheduler.scala:1611
+26/11/30 09:00:32 INFO DAGScheduler: Submitting 3 missing tasks from ResultStage 15 (MapPartitionsRDD[50] at treeAggregate at RDDLossFunction.scala:61) (first 15 tasks are for partitions Vector(0, 1, 2))
+26/11/30 09:00:32 INFO YarnScheduler: Adding task set 15.0 with 3 tasks resource profile 0
+26/11/30 09:00:32 INFO TaskSetManager: Starting task 0.0 in stage 15.0 (TID 83) (daeung0704, executor 1, partition 0, NODE_LOCAL, 9017 bytes) 
+26/11/30 09:00:32 INFO BlockManagerInfo: Added broadcast_29_piece0 in memory on daeung0704:36455 (size: 37.2 KiB, free: 2.7 GiB)
+26/11/30 09:00:32 INFO MapOutputTrackerMasterEndpoint: Asked to send map output locations for shuffle 6 to 192.168.64.2:38400
+26/11/30 09:00:32 INFO TaskSetManager: Starting task 1.0 in stage 15.0 (TID 84) (daeung0704, executor 1, partition 1, NODE_LOCAL, 9017 bytes) 
+26/11/30 09:00:32 INFO TaskSetManager: Finished task 0.0 in stage 15.0 (TID 83) in 10 ms on daeung0704 (executor 1) (1/3)
+26/11/30 09:00:32 INFO TaskSetManager: Starting task 2.0 in stage 15.0 (TID 85) (daeung0704, executor 1, partition 2, NODE_LOCAL, 9017 bytes) 
+26/11/30 09:00:32 INFO TaskSetManager: Finished task 1.0 in stage 15.0 (TID 84) in 4 ms on daeung0704 (executor 1) (2/3)
+26/11/30 09:00:32 INFO TaskSetManager: Finished task 2.0 in stage 15.0 (TID 85) in 4 ms on daeung0704 (executor 1) (3/3)
+26/11/30 09:00:32 INFO YarnScheduler: Removed TaskSet 15.0, whose tasks have all completed, from pool 
+26/11/30 09:00:32 INFO DAGScheduler: ResultStage 15 (treeAggregate at RDDLossFunction.scala:61) finished in 0.024 s
+26/11/30 09:00:32 INFO DAGScheduler: Job 8 is finished. Cancelling potential speculative or zombie tasks for this job
+26/11/30 09:00:32 INFO YarnScheduler: Killing all running tasks in stage 15: Stage finished
+26/11/30 09:00:32 INFO DAGScheduler: Job 8 finished: treeAggregate at RDDLossFunction.scala:61, took 0.914707 s
+26/11/30 09:00:32 INFO TorrentBroadcast: Destroying Broadcast(27) (from destroy at RDDLossFunction.scala:68)
+26/11/30 09:00:32 INFO LBFGS: Step Size: 1.000
+26/11/30 09:00:32 INFO LBFGS: Val and Grad Norm: 0.0730444 (rel: 0.0349) 0.00539232
+26/11/30 09:00:32 INFO MemoryStore: Block broadcast_30 stored as values in memory (estimated size 80.0 B, free 908.5 MiB)
+26/11/30 09:00:32 INFO BlockManagerInfo: Removed broadcast_27_piece0 on 192.168.64.2:45767 in memory (size: 162.0 B, free: 911.0 MiB)
+26/11/30 09:00:32 INFO MemoryStore: Block broadcast_30_piece0 stored as bytes in memory (estimated size 162.0 B, free 908.5 MiB)
+26/11/30 09:00:32 INFO BlockManagerInfo: Removed broadcast_27_piece0 on daeung0704:36455 in memory (size: 162.0 B, free: 2.7 GiB)
+26/11/30 09:00:32 INFO BlockManagerInfo: Added broadcast_30_piece0 in memory on 192.168.64.2:45767 (size: 162.0 B, free: 911.0 MiB)
+26/11/30 09:00:32 INFO SparkContext: Created broadcast 30 from broadcast at RDDLossFunction.scala:57
+26/11/30 09:00:32 INFO SparkContext: Starting job: treeAggregate at RDDLossFunction.scala:61
+26/11/30 09:00:32 INFO DAGScheduler: Registering RDD 52 (treeAggregate at RDDLossFunction.scala:61) as input to shuffle 7
+26/11/30 09:00:32 INFO DAGScheduler: Got job 9 (treeAggregate at RDDLossFunction.scala:61) with 3 output partitions
+26/11/30 09:00:32 INFO DAGScheduler: Final stage: ResultStage 17 (treeAggregate at RDDLossFunction.scala:61)
+26/11/30 09:00:32 INFO DAGScheduler: Parents of final stage: List(ShuffleMapStage 16)
+26/11/30 09:00:32 INFO DAGScheduler: Missing parents: List(ShuffleMapStage 16)
+26/11/30 09:00:32 INFO DAGScheduler: Submitting ShuffleMapStage 16 (MapPartitionsRDD[52] at treeAggregate at RDDLossFunction.scala:61), which has no missing parents
+26/11/30 09:00:32 INFO MemoryStore: Block broadcast_31 stored as values in memory (estimated size 89.4 KiB, free 908.4 MiB)
+26/11/30 09:00:32 INFO MemoryStore: Block broadcast_31_piece0 stored as bytes in memory (estimated size 36.6 KiB, free 908.4 MiB)
+26/11/30 09:00:32 INFO BlockManagerInfo: Added broadcast_31_piece0 in memory on 192.168.64.2:45767 (size: 36.6 KiB, free: 910.9 MiB)
+26/11/30 09:00:32 INFO SparkContext: Created broadcast 31 from broadcast at DAGScheduler.scala:1611
+26/11/30 09:00:32 INFO DAGScheduler: Submitting 9 missing tasks from ShuffleMapStage 16 (MapPartitionsRDD[52] at treeAggregate at RDDLossFunction.scala:61) (first 15 tasks are for partitions Vector(0, 1, 2, 3, 4, 5, 6, 7, 8))
+26/11/30 09:00:32 INFO YarnScheduler: Adding task set 16.0 with 9 tasks resource profile 0
+26/11/30 09:00:32 INFO TaskSetManager: Starting task 0.0 in stage 16.0 (TID 86) (daeung0704, executor 1, partition 0, PROCESS_LOCAL, 9838 bytes) 
+26/11/30 09:00:32 INFO BlockManagerInfo: Added broadcast_31_piece0 in memory on daeung0704:36455 (size: 36.6 KiB, free: 2.7 GiB)
+26/11/30 09:00:33 INFO BlockManagerInfo: Added broadcast_30_piece0 in memory on daeung0704:36455 (size: 162.0 B, free: 2.7 GiB)
+26/11/30 09:00:33 INFO TaskSetManager: Starting task 1.0 in stage 16.0 (TID 87) (daeung0704, executor 1, partition 1, PROCESS_LOCAL, 9838 bytes) 
+26/11/30 09:00:33 INFO TaskSetManager: Finished task 0.0 in stage 16.0 (TID 86) in 104 ms on daeung0704 (executor 1) (1/9)
+26/11/30 09:00:33 INFO TaskSetManager: Starting task 2.0 in stage 16.0 (TID 88) (daeung0704, executor 1, partition 2, PROCESS_LOCAL, 9838 bytes) 
+26/11/30 09:00:33 INFO TaskSetManager: Finished task 1.0 in stage 16.0 (TID 87) in 105 ms on daeung0704 (executor 1) (2/9)
+26/11/30 09:00:33 INFO TaskSetManager: Starting task 3.0 in stage 16.0 (TID 89) (daeung0704, executor 1, partition 3, PROCESS_LOCAL, 9838 bytes) 
+26/11/30 09:00:33 INFO TaskSetManager: Finished task 2.0 in stage 16.0 (TID 88) in 104 ms on daeung0704 (executor 1) (3/9)
+26/11/30 09:00:33 INFO TaskSetManager: Starting task 4.0 in stage 16.0 (TID 90) (daeung0704, executor 1, partition 4, PROCESS_LOCAL, 9838 bytes) 
+26/11/30 09:00:33 INFO TaskSetManager: Finished task 3.0 in stage 16.0 (TID 89) in 102 ms on daeung0704 (executor 1) (4/9)
+26/11/30 09:00:33 INFO TaskSetManager: Starting task 5.0 in stage 16.0 (TID 91) (daeung0704, executor 1, partition 5, PROCESS_LOCAL, 9838 bytes) 
+26/11/30 09:00:33 INFO TaskSetManager: Finished task 4.0 in stage 16.0 (TID 90) in 103 ms on daeung0704 (executor 1) (5/9)
+26/11/30 09:00:33 INFO TaskSetManager: Starting task 6.0 in stage 16.0 (TID 92) (daeung0704, executor 1, partition 6, PROCESS_LOCAL, 9838 bytes) 
+26/11/30 09:00:33 INFO TaskSetManager: Finished task 5.0 in stage 16.0 (TID 91) in 102 ms on daeung0704 (executor 1) (6/9)
+26/11/30 09:00:33 INFO TaskSetManager: Starting task 7.0 in stage 16.0 (TID 93) (daeung0704, executor 1, partition 7, PROCESS_LOCAL, 9838 bytes) 
+26/11/30 09:00:33 INFO TaskSetManager: Finished task 6.0 in stage 16.0 (TID 92) in 103 ms on daeung0704 (executor 1) (7/9)
+26/11/30 09:00:33 INFO TaskSetManager: Starting task 8.0 in stage 16.0 (TID 94) (daeung0704, executor 1, partition 8, PROCESS_LOCAL, 9838 bytes) 
+26/11/30 09:00:33 INFO TaskSetManager: Finished task 7.0 in stage 16.0 (TID 93) in 104 ms on daeung0704 (executor 1) (8/9)
+26/11/30 09:00:33 INFO TaskSetManager: Finished task 8.0 in stage 16.0 (TID 94) in 103 ms on daeung0704 (executor 1) (9/9)
+26/11/30 09:00:33 INFO YarnScheduler: Removed TaskSet 16.0, whose tasks have all completed, from pool 
+26/11/30 09:00:33 INFO DAGScheduler: ShuffleMapStage 16 (treeAggregate at RDDLossFunction.scala:61) finished in 0.932 s
+26/11/30 09:00:33 INFO DAGScheduler: looking for newly runnable stages
+26/11/30 09:00:33 INFO DAGScheduler: running: Set()
+26/11/30 09:00:33 INFO DAGScheduler: waiting: Set(ResultStage 17)
+26/11/30 09:00:33 INFO DAGScheduler: failed: Set()
+26/11/30 09:00:33 INFO DAGScheduler: Submitting ResultStage 17 (MapPartitionsRDD[54] at treeAggregate at RDDLossFunction.scala:61), which has no missing parents
+26/11/30 09:00:33 INFO MemoryStore: Block broadcast_32 stored as values in memory (estimated size 90.6 KiB, free 908.3 MiB)
+26/11/30 09:00:33 INFO MemoryStore: Block broadcast_32_piece0 stored as bytes in memory (estimated size 37.2 KiB, free 908.3 MiB)
+26/11/30 09:00:33 INFO BlockManagerInfo: Added broadcast_32_piece0 in memory on 192.168.64.2:45767 (size: 37.2 KiB, free: 910.9 MiB)
+26/11/30 09:00:33 INFO SparkContext: Created broadcast 32 from broadcast at DAGScheduler.scala:1611
+26/11/30 09:00:33 INFO DAGScheduler: Submitting 3 missing tasks from ResultStage 17 (MapPartitionsRDD[54] at treeAggregate at RDDLossFunction.scala:61) (first 15 tasks are for partitions Vector(0, 1, 2))
+26/11/30 09:00:33 INFO YarnScheduler: Adding task set 17.0 with 3 tasks resource profile 0
+26/11/30 09:00:33 INFO TaskSetManager: Starting task 0.0 in stage 17.0 (TID 95) (daeung0704, executor 1, partition 0, NODE_LOCAL, 9017 bytes) 
+26/11/30 09:00:33 INFO BlockManagerInfo: Added broadcast_32_piece0 in memory on daeung0704:36455 (size: 37.2 KiB, free: 2.7 GiB)
+26/11/30 09:00:33 INFO MapOutputTrackerMasterEndpoint: Asked to send map output locations for shuffle 7 to 192.168.64.2:38400
+26/11/30 09:00:33 INFO TaskSetManager: Starting task 1.0 in stage 17.0 (TID 96) (daeung0704, executor 1, partition 1, NODE_LOCAL, 9017 bytes) 
+26/11/30 09:00:33 INFO TaskSetManager: Finished task 0.0 in stage 17.0 (TID 95) in 12 ms on daeung0704 (executor 1) (1/3)
+26/11/30 09:00:33 INFO TaskSetManager: Starting task 2.0 in stage 17.0 (TID 97) (daeung0704, executor 1, partition 2, NODE_LOCAL, 9017 bytes) 
+26/11/30 09:00:33 INFO TaskSetManager: Finished task 1.0 in stage 17.0 (TID 96) in 6 ms on daeung0704 (executor 1) (2/3)
+26/11/30 09:00:33 INFO TaskSetManager: Finished task 2.0 in stage 17.0 (TID 97) in 5 ms on daeung0704 (executor 1) (3/3)
+26/11/30 09:00:33 INFO YarnScheduler: Removed TaskSet 17.0, whose tasks have all completed, from pool 
+26/11/30 09:00:33 INFO DAGScheduler: ResultStage 17 (treeAggregate at RDDLossFunction.scala:61) finished in 0.027 s
+26/11/30 09:00:33 INFO DAGScheduler: Job 9 is finished. Cancelling potential speculative or zombie tasks for this job
+26/11/30 09:00:33 INFO YarnScheduler: Killing all running tasks in stage 17: Stage finished
+26/11/30 09:00:33 INFO DAGScheduler: Job 9 finished: treeAggregate at RDDLossFunction.scala:61, took 0.961980 s
+26/11/30 09:00:33 INFO TorrentBroadcast: Destroying Broadcast(30) (from destroy at RDDLossFunction.scala:68)
+26/11/30 09:00:33 INFO LBFGS: Step Size: 1.000
+26/11/30 09:00:33 INFO LBFGS: Val and Grad Norm: 0.0720726 (rel: 0.0133) 0.00341963
+26/11/30 09:00:33 INFO BlockManagerInfo: Removed broadcast_30_piece0 on 192.168.64.2:45767 in memory (size: 162.0 B, free: 910.9 MiB)
+26/11/30 09:00:33 INFO MemoryStore: Block broadcast_33 stored as values in memory (estimated size 80.0 B, free 908.3 MiB)
+26/11/30 09:00:33 INFO BlockManagerInfo: Removed broadcast_30_piece0 on daeung0704:36455 in memory (size: 162.0 B, free: 2.7 GiB)
+26/11/30 09:00:33 INFO MemoryStore: Block broadcast_33_piece0 stored as bytes in memory (estimated size 162.0 B, free 908.3 MiB)
+26/11/30 09:00:33 INFO BlockManagerInfo: Added broadcast_33_piece0 in memory on 192.168.64.2:45767 (size: 162.0 B, free: 910.9 MiB)
+26/11/30 09:00:33 INFO SparkContext: Created broadcast 33 from broadcast at RDDLossFunction.scala:57
+26/11/30 09:00:33 INFO SparkContext: Starting job: treeAggregate at RDDLossFunction.scala:61
+26/11/30 09:00:33 INFO DAGScheduler: Registering RDD 56 (treeAggregate at RDDLossFunction.scala:61) as input to shuffle 8
+26/11/30 09:00:33 INFO DAGScheduler: Got job 10 (treeAggregate at RDDLossFunction.scala:61) with 3 output partitions
+26/11/30 09:00:33 INFO DAGScheduler: Final stage: ResultStage 19 (treeAggregate at RDDLossFunction.scala:61)
+26/11/30 09:00:33 INFO DAGScheduler: Parents of final stage: List(ShuffleMapStage 18)
+26/11/30 09:00:33 INFO DAGScheduler: Missing parents: List(ShuffleMapStage 18)
+26/11/30 09:00:33 INFO DAGScheduler: Submitting ShuffleMapStage 18 (MapPartitionsRDD[56] at treeAggregate at RDDLossFunction.scala:61), which has no missing parents
+26/11/30 09:00:33 INFO MemoryStore: Block broadcast_34 stored as values in memory (estimated size 89.4 KiB, free 908.2 MiB)
+26/11/30 09:00:33 INFO MemoryStore: Block broadcast_34_piece0 stored as bytes in memory (estimated size 36.6 KiB, free 908.2 MiB)
+26/11/30 09:00:33 INFO BlockManagerInfo: Added broadcast_34_piece0 in memory on 192.168.64.2:45767 (size: 36.6 KiB, free: 910.9 MiB)
+26/11/30 09:00:33 INFO BlockManagerInfo: Removed broadcast_25_piece0 on daeung0704:36455 in memory (size: 36.6 KiB, free: 2.7 GiB)
+26/11/30 09:00:33 INFO SparkContext: Created broadcast 34 from broadcast at DAGScheduler.scala:1611
+26/11/30 09:00:33 INFO DAGScheduler: Submitting 9 missing tasks from ShuffleMapStage 18 (MapPartitionsRDD[56] at treeAggregate at RDDLossFunction.scala:61) (first 15 tasks are for partitions Vector(0, 1, 2, 3, 4, 5, 6, 7, 8))
+26/11/30 09:00:33 INFO YarnScheduler: Adding task set 18.0 with 9 tasks resource profile 0
+26/11/30 09:00:33 INFO TaskSetManager: Starting task 0.0 in stage 18.0 (TID 98) (daeung0704, executor 1, partition 0, PROCESS_LOCAL, 9838 bytes) 
+26/11/30 09:00:34 INFO BlockManagerInfo: Removed broadcast_25_piece0 on 192.168.64.2:45767 in memory (size: 36.6 KiB, free: 910.9 MiB)
+26/11/30 09:00:34 INFO BlockManagerInfo: Added broadcast_34_piece0 in memory on daeung0704:36455 (size: 36.6 KiB, free: 2.7 GiB)
+26/11/30 09:00:34 INFO BlockManagerInfo: Removed broadcast_20_piece0 on 192.168.64.2:45767 in memory (size: 37.2 KiB, free: 910.9 MiB)
+26/11/30 09:00:34 INFO BlockManagerInfo: Removed broadcast_20_piece0 on daeung0704:36455 in memory (size: 37.2 KiB, free: 2.7 GiB)
+26/11/30 09:00:34 INFO BlockManagerInfo: Added broadcast_33_piece0 in memory on daeung0704:36455 (size: 162.0 B, free: 2.7 GiB)
+26/11/30 09:00:34 INFO BlockManagerInfo: Removed broadcast_19_piece0 on 192.168.64.2:45767 in memory (size: 36.6 KiB, free: 911.0 MiB)
+26/11/30 09:00:34 INFO BlockManagerInfo: Removed broadcast_19_piece0 on daeung0704:36455 in memory (size: 36.6 KiB, free: 2.7 GiB)
+26/11/30 09:00:34 INFO BlockManagerInfo: Removed broadcast_16_piece0 on 192.168.64.2:45767 in memory (size: 36.6 KiB, free: 911.0 MiB)
+26/11/30 09:00:34 INFO BlockManagerInfo: Removed broadcast_16_piece0 on daeung0704:36455 in memory (size: 36.6 KiB, free: 2.7 GiB)
+26/11/30 09:00:34 INFO BlockManagerInfo: Removed broadcast_17_piece0 on 192.168.64.2:45767 in memory (size: 37.2 KiB, free: 911.0 MiB)
+26/11/30 09:00:34 INFO BlockManagerInfo: Removed broadcast_17_piece0 on daeung0704:36455 in memory (size: 37.2 KiB, free: 2.7 GiB)
+26/11/30 09:00:34 INFO BlockManagerInfo: Removed broadcast_31_piece0 on 192.168.64.2:45767 in memory (size: 36.6 KiB, free: 911.1 MiB)
+26/11/30 09:00:34 INFO BlockManagerInfo: Removed broadcast_31_piece0 on daeung0704:36455 in memory (size: 36.6 KiB, free: 2.7 GiB)
+26/11/30 09:00:34 INFO BlockManagerInfo: Removed broadcast_13_piece0 on 192.168.64.2:45767 in memory (size: 36.6 KiB, free: 911.1 MiB)
+26/11/30 09:00:34 INFO BlockManagerInfo: Removed broadcast_13_piece0 on daeung0704:36455 in memory (size: 36.6 KiB, free: 2.7 GiB)
+26/11/30 09:00:34 INFO BlockManagerInfo: Removed broadcast_29_piece0 on 192.168.64.2:45767 in memory (size: 37.2 KiB, free: 911.2 MiB)
+26/11/30 09:00:34 INFO BlockManagerInfo: Removed broadcast_29_piece0 on daeung0704:36455 in memory (size: 37.2 KiB, free: 2.7 GiB)
+26/11/30 09:00:34 INFO BlockManagerInfo: Removed broadcast_28_piece0 on 192.168.64.2:45767 in memory (size: 36.6 KiB, free: 911.2 MiB)
+26/11/30 09:00:34 INFO BlockManagerInfo: Removed broadcast_28_piece0 on daeung0704:36455 in memory (size: 36.6 KiB, free: 2.7 GiB)
+26/11/30 09:00:34 INFO BlockManagerInfo: Removed broadcast_14_piece0 on 192.168.64.2:45767 in memory (size: 37.2 KiB, free: 911.2 MiB)
+26/11/30 09:00:34 INFO BlockManagerInfo: Removed broadcast_14_piece0 on daeung0704:36455 in memory (size: 37.2 KiB, free: 2.7 GiB)
+26/11/30 09:00:34 INFO BlockManagerInfo: Removed broadcast_26_piece0 on 192.168.64.2:45767 in memory (size: 37.2 KiB, free: 911.3 MiB)
+26/11/30 09:00:34 INFO BlockManagerInfo: Removed broadcast_26_piece0 on daeung0704:36455 in memory (size: 37.2 KiB, free: 2.7 GiB)
+26/11/30 09:00:34 INFO BlockManagerInfo: Removed broadcast_23_piece0 on 192.168.64.2:45767 in memory (size: 37.2 KiB, free: 911.3 MiB)
+26/11/30 09:00:34 INFO BlockManagerInfo: Removed broadcast_23_piece0 on daeung0704:36455 in memory (size: 37.2 KiB, free: 2.7 GiB)
+26/11/30 09:00:34 INFO BlockManagerInfo: Removed broadcast_32_piece0 on 192.168.64.2:45767 in memory (size: 37.2 KiB, free: 911.3 MiB)
+26/11/30 09:00:34 INFO BlockManagerInfo: Removed broadcast_32_piece0 on daeung0704:36455 in memory (size: 37.2 KiB, free: 2.7 GiB)
+26/11/30 09:00:34 INFO BlockManagerInfo: Removed broadcast_22_piece0 on 192.168.64.2:45767 in memory (size: 36.6 KiB, free: 911.4 MiB)
+26/11/30 09:00:34 INFO BlockManagerInfo: Removed broadcast_22_piece0 on daeung0704:36455 in memory (size: 36.6 KiB, free: 2.7 GiB)
+26/11/30 09:00:34 INFO TaskSetManager: Starting task 1.0 in stage 18.0 (TID 99) (daeung0704, executor 1, partition 1, PROCESS_LOCAL, 9838 bytes) 
+26/11/30 09:00:34 INFO TaskSetManager: Finished task 0.0 in stage 18.0 (TID 98) in 128 ms on daeung0704 (executor 1) (1/9)
+26/11/30 09:00:34 INFO TaskSetManager: Starting task 2.0 in stage 18.0 (TID 100) (daeung0704, executor 1, partition 2, PROCESS_LOCAL, 9838 bytes) 
+26/11/30 09:00:34 INFO TaskSetManager: Finished task 1.0 in stage 18.0 (TID 99) in 101 ms on daeung0704 (executor 1) (2/9)
+26/11/30 09:00:34 INFO TaskSetManager: Starting task 3.0 in stage 18.0 (TID 101) (daeung0704, executor 1, partition 3, PROCESS_LOCAL, 9838 bytes) 
+26/11/30 09:00:34 INFO TaskSetManager: Finished task 2.0 in stage 18.0 (TID 100) in 162 ms on daeung0704 (executor 1) (3/9)
+26/11/30 09:00:34 INFO TaskSetManager: Starting task 4.0 in stage 18.0 (TID 102) (daeung0704, executor 1, partition 4, PROCESS_LOCAL, 9838 bytes) 
+26/11/30 09:00:34 INFO TaskSetManager: Finished task 3.0 in stage 18.0 (TID 101) in 184 ms on daeung0704 (executor 1) (4/9)
+26/11/30 09:00:34 INFO TaskSetManager: Starting task 5.0 in stage 18.0 (TID 103) (daeung0704, executor 1, partition 5, PROCESS_LOCAL, 9838 bytes) 
+26/11/30 09:00:34 INFO TaskSetManager: Finished task 4.0 in stage 18.0 (TID 102) in 146 ms on daeung0704 (executor 1) (5/9)
+26/11/30 09:00:34 INFO TaskSetManager: Starting task 6.0 in stage 18.0 (TID 104) (daeung0704, executor 1, partition 6, PROCESS_LOCAL, 9838 bytes) 
+26/11/30 09:00:34 INFO TaskSetManager: Finished task 5.0 in stage 18.0 (TID 103) in 107 ms on daeung0704 (executor 1) (6/9)
+26/11/30 09:00:34 INFO TaskSetManager: Starting task 7.0 in stage 18.0 (TID 105) (daeung0704, executor 1, partition 7, PROCESS_LOCAL, 9838 bytes) 
+26/11/30 09:00:34 INFO TaskSetManager: Finished task 6.0 in stage 18.0 (TID 104) in 117 ms on daeung0704 (executor 1) (7/9)
+26/11/30 09:00:35 INFO TaskSetManager: Starting task 8.0 in stage 18.0 (TID 106) (daeung0704, executor 1, partition 8, PROCESS_LOCAL, 9838 bytes) 
+26/11/30 09:00:35 INFO TaskSetManager: Finished task 7.0 in stage 18.0 (TID 105) in 150 ms on daeung0704 (executor 1) (8/9)
+26/11/30 09:00:35 INFO TaskSetManager: Finished task 8.0 in stage 18.0 (TID 106) in 123 ms on daeung0704 (executor 1) (9/9)
+26/11/30 09:00:35 INFO YarnScheduler: Removed TaskSet 18.0, whose tasks have all completed, from pool 
+26/11/30 09:00:35 INFO DAGScheduler: ShuffleMapStage 18 (treeAggregate at RDDLossFunction.scala:61) finished in 1.230 s
+26/11/30 09:00:35 INFO DAGScheduler: looking for newly runnable stages
+26/11/30 09:00:35 INFO DAGScheduler: running: Set()
+26/11/30 09:00:35 INFO DAGScheduler: waiting: Set(ResultStage 19)
+26/11/30 09:00:35 INFO DAGScheduler: failed: Set()
+26/11/30 09:00:35 INFO DAGScheduler: Submitting ResultStage 19 (MapPartitionsRDD[58] at treeAggregate at RDDLossFunction.scala:61), which has no missing parents
+26/11/30 09:00:35 INFO MemoryStore: Block broadcast_35 stored as values in memory (estimated size 90.6 KiB, free 909.8 MiB)
+26/11/30 09:00:35 INFO MemoryStore: Block broadcast_35_piece0 stored as bytes in memory (estimated size 37.2 KiB, free 909.8 MiB)
+26/11/30 09:00:35 INFO BlockManagerInfo: Added broadcast_35_piece0 in memory on 192.168.64.2:45767 (size: 37.2 KiB, free: 911.3 MiB)
+26/11/30 09:00:35 INFO SparkContext: Created broadcast 35 from broadcast at DAGScheduler.scala:1611
+26/11/30 09:00:35 INFO DAGScheduler: Submitting 3 missing tasks from ResultStage 19 (MapPartitionsRDD[58] at treeAggregate at RDDLossFunction.scala:61) (first 15 tasks are for partitions Vector(0, 1, 2))
+26/11/30 09:00:35 INFO YarnScheduler: Adding task set 19.0 with 3 tasks resource profile 0
+26/11/30 09:00:35 INFO TaskSetManager: Starting task 0.0 in stage 19.0 (TID 107) (daeung0704, executor 1, partition 0, NODE_LOCAL, 9017 bytes) 
+26/11/30 09:00:35 INFO BlockManagerInfo: Added broadcast_35_piece0 in memory on daeung0704:36455 (size: 37.2 KiB, free: 2.7 GiB)
+26/11/30 09:00:35 INFO MapOutputTrackerMasterEndpoint: Asked to send map output locations for shuffle 8 to 192.168.64.2:38400
+26/11/30 09:00:35 INFO TaskSetManager: Starting task 1.0 in stage 19.0 (TID 108) (daeung0704, executor 1, partition 1, NODE_LOCAL, 9017 bytes) 
+26/11/30 09:00:35 INFO TaskSetManager: Finished task 0.0 in stage 19.0 (TID 107) in 11 ms on daeung0704 (executor 1) (1/3)
+26/11/30 09:00:35 INFO TaskSetManager: Starting task 2.0 in stage 19.0 (TID 109) (daeung0704, executor 1, partition 2, NODE_LOCAL, 9017 bytes) 
+26/11/30 09:00:35 INFO TaskSetManager: Finished task 1.0 in stage 19.0 (TID 108) in 5 ms on daeung0704 (executor 1) (2/3)
+26/11/30 09:00:35 INFO TaskSetManager: Finished task 2.0 in stage 19.0 (TID 109) in 5 ms on daeung0704 (executor 1) (3/3)
+26/11/30 09:00:35 INFO YarnScheduler: Removed TaskSet 19.0, whose tasks have all completed, from pool 
+26/11/30 09:00:35 INFO DAGScheduler: ResultStage 19 (treeAggregate at RDDLossFunction.scala:61) finished in 0.028 s
+26/11/30 09:00:35 INFO DAGScheduler: Job 10 is finished. Cancelling potential speculative or zombie tasks for this job
+26/11/30 09:00:35 INFO YarnScheduler: Killing all running tasks in stage 19: Stage finished
+26/11/30 09:00:35 INFO DAGScheduler: Job 10 finished: treeAggregate at RDDLossFunction.scala:61, took 1.261209 s
+26/11/30 09:00:35 INFO TorrentBroadcast: Destroying Broadcast(33) (from destroy at RDDLossFunction.scala:68)
+26/11/30 09:00:35 INFO LBFGS: Step Size: 1.000
+26/11/30 09:00:35 INFO BlockManagerInfo: Removed broadcast_33_piece0 on 192.168.64.2:45767 in memory (size: 162.0 B, free: 911.3 MiB)
+26/11/30 09:00:35 INFO LBFGS: Val and Grad Norm: 0.0718961 (rel: 0.00245) 0.000329329
+26/11/30 09:00:35 INFO MemoryStore: Block broadcast_36 stored as values in memory (estimated size 80.0 B, free 909.8 MiB)
+26/11/30 09:00:35 INFO BlockManagerInfo: Removed broadcast_33_piece0 on daeung0704:36455 in memory (size: 162.0 B, free: 2.7 GiB)
+26/11/30 09:00:35 INFO MemoryStore: Block broadcast_36_piece0 stored as bytes in memory (estimated size 162.0 B, free 909.8 MiB)
+26/11/30 09:00:35 INFO BlockManagerInfo: Added broadcast_36_piece0 in memory on 192.168.64.2:45767 (size: 162.0 B, free: 911.3 MiB)
+26/11/30 09:00:35 INFO SparkContext: Created broadcast 36 from broadcast at RDDLossFunction.scala:57
+26/11/30 09:00:35 INFO SparkContext: Starting job: treeAggregate at RDDLossFunction.scala:61
+26/11/30 09:00:35 INFO DAGScheduler: Registering RDD 60 (treeAggregate at RDDLossFunction.scala:61) as input to shuffle 9
+26/11/30 09:00:35 INFO DAGScheduler: Got job 11 (treeAggregate at RDDLossFunction.scala:61) with 3 output partitions
+26/11/30 09:00:35 INFO DAGScheduler: Final stage: ResultStage 21 (treeAggregate at RDDLossFunction.scala:61)
+26/11/30 09:00:35 INFO DAGScheduler: Parents of final stage: List(ShuffleMapStage 20)
+26/11/30 09:00:35 INFO DAGScheduler: Missing parents: List(ShuffleMapStage 20)
+26/11/30 09:00:35 INFO DAGScheduler: Submitting ShuffleMapStage 20 (MapPartitionsRDD[60] at treeAggregate at RDDLossFunction.scala:61), which has no missing parents
+26/11/30 09:00:35 INFO MemoryStore: Block broadcast_37 stored as values in memory (estimated size 89.4 KiB, free 909.7 MiB)
+26/11/30 09:00:35 INFO MemoryStore: Block broadcast_37_piece0 stored as bytes in memory (estimated size 36.6 KiB, free 909.6 MiB)
+26/11/30 09:00:35 INFO BlockManagerInfo: Added broadcast_37_piece0 in memory on 192.168.64.2:45767 (size: 36.6 KiB, free: 911.3 MiB)
+26/11/30 09:00:35 INFO SparkContext: Created broadcast 37 from broadcast at DAGScheduler.scala:1611
+26/11/30 09:00:35 INFO DAGScheduler: Submitting 9 missing tasks from ShuffleMapStage 20 (MapPartitionsRDD[60] at treeAggregate at RDDLossFunction.scala:61) (first 15 tasks are for partitions Vector(0, 1, 2, 3, 4, 5, 6, 7, 8))
+26/11/30 09:00:35 INFO YarnScheduler: Adding task set 20.0 with 9 tasks resource profile 0
+26/11/30 09:00:35 INFO TaskSetManager: Starting task 0.0 in stage 20.0 (TID 110) (daeung0704, executor 1, partition 0, PROCESS_LOCAL, 9838 bytes) 
+26/11/30 09:00:35 INFO BlockManagerInfo: Added broadcast_37_piece0 in memory on daeung0704:36455 (size: 36.6 KiB, free: 2.7 GiB)
+26/11/30 09:00:35 INFO BlockManagerInfo: Added broadcast_36_piece0 in memory on daeung0704:36455 (size: 162.0 B, free: 2.7 GiB)
+26/11/30 09:00:35 INFO TaskSetManager: Starting task 1.0 in stage 20.0 (TID 111) (daeung0704, executor 1, partition 1, PROCESS_LOCAL, 9838 bytes) 
+26/11/30 09:00:35 INFO TaskSetManager: Finished task 0.0 in stage 20.0 (TID 110) in 130 ms on daeung0704 (executor 1) (1/9)
+26/11/30 09:00:35 INFO TaskSetManager: Starting task 2.0 in stage 20.0 (TID 112) (daeung0704, executor 1, partition 2, PROCESS_LOCAL, 9838 bytes) 
+26/11/30 09:00:35 INFO TaskSetManager: Finished task 1.0 in stage 20.0 (TID 111) in 144 ms on daeung0704 (executor 1) (2/9)
+26/11/30 09:00:35 INFO TaskSetManager: Starting task 3.0 in stage 20.0 (TID 113) (daeung0704, executor 1, partition 3, PROCESS_LOCAL, 9838 bytes) 
+26/11/30 09:00:35 INFO TaskSetManager: Finished task 2.0 in stage 20.0 (TID 112) in 99 ms on daeung0704 (executor 1) (3/9)
+26/11/30 09:00:35 INFO TaskSetManager: Starting task 4.0 in stage 20.0 (TID 114) (daeung0704, executor 1, partition 4, PROCESS_LOCAL, 9838 bytes) 
+26/11/30 09:00:35 INFO TaskSetManager: Finished task 3.0 in stage 20.0 (TID 113) in 99 ms on daeung0704 (executor 1) (4/9)
+26/11/30 09:00:35 INFO TaskSetManager: Starting task 5.0 in stage 20.0 (TID 115) (daeung0704, executor 1, partition 5, PROCESS_LOCAL, 9838 bytes) 
+26/11/30 09:00:35 INFO TaskSetManager: Finished task 4.0 in stage 20.0 (TID 114) in 99 ms on daeung0704 (executor 1) (5/9)
+26/11/30 09:00:35 INFO TaskSetManager: Starting task 6.0 in stage 20.0 (TID 116) (daeung0704, executor 1, partition 6, PROCESS_LOCAL, 9838 bytes) 
+26/11/30 09:00:35 INFO TaskSetManager: Finished task 5.0 in stage 20.0 (TID 115) in 98 ms on daeung0704 (executor 1) (6/9)
+26/11/30 09:00:36 INFO TaskSetManager: Starting task 7.0 in stage 20.0 (TID 117) (daeung0704, executor 1, partition 7, PROCESS_LOCAL, 9838 bytes) 
+26/11/30 09:00:36 INFO TaskSetManager: Finished task 6.0 in stage 20.0 (TID 116) in 108 ms on daeung0704 (executor 1) (7/9)
+26/11/30 09:00:36 INFO TaskSetManager: Starting task 8.0 in stage 20.0 (TID 118) (daeung0704, executor 1, partition 8, PROCESS_LOCAL, 9838 bytes) 
+26/11/30 09:00:36 INFO TaskSetManager: Finished task 7.0 in stage 20.0 (TID 117) in 107 ms on daeung0704 (executor 1) (8/9)
+26/11/30 09:00:36 INFO TaskSetManager: Finished task 8.0 in stage 20.0 (TID 118) in 95 ms on daeung0704 (executor 1) (9/9)
+26/11/30 09:00:36 INFO YarnScheduler: Removed TaskSet 20.0, whose tasks have all completed, from pool 
+26/11/30 09:00:36 INFO DAGScheduler: ShuffleMapStage 20 (treeAggregate at RDDLossFunction.scala:61) finished in 0.980 s
+26/11/30 09:00:36 INFO DAGScheduler: looking for newly runnable stages
+26/11/30 09:00:36 INFO DAGScheduler: running: Set()
+26/11/30 09:00:36 INFO DAGScheduler: waiting: Set(ResultStage 21)
+26/11/30 09:00:36 INFO DAGScheduler: failed: Set()
+26/11/30 09:00:36 INFO DAGScheduler: Submitting ResultStage 21 (MapPartitionsRDD[62] at treeAggregate at RDDLossFunction.scala:61), which has no missing parents
+26/11/30 09:00:36 INFO MemoryStore: Block broadcast_38 stored as values in memory (estimated size 90.6 KiB, free 909.6 MiB)
+26/11/30 09:00:36 INFO MemoryStore: Block broadcast_38_piece0 stored as bytes in memory (estimated size 37.2 KiB, free 909.5 MiB)
+26/11/30 09:00:36 INFO BlockManagerInfo: Added broadcast_38_piece0 in memory on 192.168.64.2:45767 (size: 37.2 KiB, free: 911.3 MiB)
+26/11/30 09:00:36 INFO SparkContext: Created broadcast 38 from broadcast at DAGScheduler.scala:1611
+26/11/30 09:00:36 INFO DAGScheduler: Submitting 3 missing tasks from ResultStage 21 (MapPartitionsRDD[62] at treeAggregate at RDDLossFunction.scala:61) (first 15 tasks are for partitions Vector(0, 1, 2))
+26/11/30 09:00:36 INFO YarnScheduler: Adding task set 21.0 with 3 tasks resource profile 0
+26/11/30 09:00:36 INFO TaskSetManager: Starting task 0.0 in stage 21.0 (TID 119) (daeung0704, executor 1, partition 0, NODE_LOCAL, 9017 bytes) 
+26/11/30 09:00:36 INFO BlockManagerInfo: Added broadcast_38_piece0 in memory on daeung0704:36455 (size: 37.2 KiB, free: 2.7 GiB)
+26/11/30 09:00:36 INFO MapOutputTrackerMasterEndpoint: Asked to send map output locations for shuffle 9 to 192.168.64.2:38400
+26/11/30 09:00:36 INFO TaskSetManager: Starting task 1.0 in stage 21.0 (TID 120) (daeung0704, executor 1, partition 1, NODE_LOCAL, 9017 bytes) 
+26/11/30 09:00:36 INFO TaskSetManager: Finished task 0.0 in stage 21.0 (TID 119) in 11 ms on daeung0704 (executor 1) (1/3)
+26/11/30 09:00:36 INFO TaskSetManager: Starting task 2.0 in stage 21.0 (TID 121) (daeung0704, executor 1, partition 2, NODE_LOCAL, 9017 bytes) 
+26/11/30 09:00:36 INFO TaskSetManager: Finished task 1.0 in stage 21.0 (TID 120) in 5 ms on daeung0704 (executor 1) (2/3)
+26/11/30 09:00:36 INFO TaskSetManager: Finished task 2.0 in stage 21.0 (TID 121) in 4 ms on daeung0704 (executor 1) (3/3)
+26/11/30 09:00:36 INFO YarnScheduler: Removed TaskSet 21.0, whose tasks have all completed, from pool 
+26/11/30 09:00:36 INFO DAGScheduler: ResultStage 21 (treeAggregate at RDDLossFunction.scala:61) finished in 0.025 s
+26/11/30 09:00:36 INFO DAGScheduler: Job 11 is finished. Cancelling potential speculative or zombie tasks for this job
+26/11/30 09:00:36 INFO YarnScheduler: Killing all running tasks in stage 21: Stage finished
+26/11/30 09:00:36 INFO DAGScheduler: Job 11 finished: treeAggregate at RDDLossFunction.scala:61, took 1.010052 s
+26/11/30 09:00:36 INFO TorrentBroadcast: Destroying Broadcast(36) (from destroy at RDDLossFunction.scala:68)
+26/11/30 09:00:36 INFO LBFGS: Step Size: 1.000
+26/11/30 09:00:36 INFO BlockManagerInfo: Removed broadcast_36_piece0 on 192.168.64.2:45767 in memory (size: 162.0 B, free: 911.3 MiB)
+26/11/30 09:00:36 INFO LBFGS: Val and Grad Norm: 0.0718928 (rel: 4.58e-05) 3.98038e-05
+26/11/30 09:00:36 INFO BlockManagerInfo: Removed broadcast_36_piece0 on daeung0704:36455 in memory (size: 162.0 B, free: 2.7 GiB)
+26/11/30 09:00:36 INFO MemoryStore: Block broadcast_39 stored as values in memory (estimated size 80.0 B, free 909.5 MiB)
+26/11/30 09:00:36 INFO MemoryStore: Block broadcast_39_piece0 stored as bytes in memory (estimated size 162.0 B, free 909.5 MiB)
+26/11/30 09:00:36 INFO BlockManagerInfo: Added broadcast_39_piece0 in memory on 192.168.64.2:45767 (size: 162.0 B, free: 911.3 MiB)
+26/11/30 09:00:36 INFO SparkContext: Created broadcast 39 from broadcast at RDDLossFunction.scala:57
+26/11/30 09:00:36 INFO SparkContext: Starting job: treeAggregate at RDDLossFunction.scala:61
+26/11/30 09:00:36 INFO DAGScheduler: Registering RDD 64 (treeAggregate at RDDLossFunction.scala:61) as input to shuffle 10
+26/11/30 09:00:36 INFO DAGScheduler: Got job 12 (treeAggregate at RDDLossFunction.scala:61) with 3 output partitions
+26/11/30 09:00:36 INFO DAGScheduler: Final stage: ResultStage 23 (treeAggregate at RDDLossFunction.scala:61)
+26/11/30 09:00:36 INFO DAGScheduler: Parents of final stage: List(ShuffleMapStage 22)
+26/11/30 09:00:36 INFO DAGScheduler: Missing parents: List(ShuffleMapStage 22)
+26/11/30 09:00:36 INFO DAGScheduler: Submitting ShuffleMapStage 22 (MapPartitionsRDD[64] at treeAggregate at RDDLossFunction.scala:61), which has no missing parents
+26/11/30 09:00:36 INFO MemoryStore: Block broadcast_40 stored as values in memory (estimated size 89.4 KiB, free 909.4 MiB)
+26/11/30 09:00:36 INFO MemoryStore: Block broadcast_40_piece0 stored as bytes in memory (estimated size 36.6 KiB, free 909.4 MiB)
+26/11/30 09:00:36 INFO BlockManagerInfo: Added broadcast_40_piece0 in memory on 192.168.64.2:45767 (size: 36.6 KiB, free: 911.2 MiB)
+26/11/30 09:00:36 INFO SparkContext: Created broadcast 40 from broadcast at DAGScheduler.scala:1611
+26/11/30 09:00:36 INFO DAGScheduler: Submitting 9 missing tasks from ShuffleMapStage 22 (MapPartitionsRDD[64] at treeAggregate at RDDLossFunction.scala:61) (first 15 tasks are for partitions Vector(0, 1, 2, 3, 4, 5, 6, 7, 8))
+26/11/30 09:00:36 INFO YarnScheduler: Adding task set 22.0 with 9 tasks resource profile 0
+26/11/30 09:00:36 INFO TaskSetManager: Starting task 0.0 in stage 22.0 (TID 122) (daeung0704, executor 1, partition 0, PROCESS_LOCAL, 9838 bytes) 
+26/11/30 09:00:36 INFO BlockManagerInfo: Added broadcast_40_piece0 in memory on daeung0704:36455 (size: 36.6 KiB, free: 2.7 GiB)
+26/11/30 09:00:36 INFO BlockManagerInfo: Added broadcast_39_piece0 in memory on daeung0704:36455 (size: 162.0 B, free: 2.7 GiB)
+26/11/30 09:00:36 INFO TaskSetManager: Starting task 1.0 in stage 22.0 (TID 123) (daeung0704, executor 1, partition 1, PROCESS_LOCAL, 9838 bytes) 
+26/11/30 09:00:36 INFO TaskSetManager: Finished task 0.0 in stage 22.0 (TID 122) in 118 ms on daeung0704 (executor 1) (1/9)
+26/11/30 09:00:36 INFO TaskSetManager: Starting task 2.0 in stage 22.0 (TID 124) (daeung0704, executor 1, partition 2, PROCESS_LOCAL, 9838 bytes) 
+26/11/30 09:00:36 INFO TaskSetManager: Finished task 1.0 in stage 22.0 (TID 123) in 101 ms on daeung0704 (executor 1) (2/9)
+26/11/30 09:00:36 INFO TaskSetManager: Starting task 3.0 in stage 22.0 (TID 125) (daeung0704, executor 1, partition 3, PROCESS_LOCAL, 9838 bytes) 
+26/11/30 09:00:36 INFO TaskSetManager: Finished task 2.0 in stage 22.0 (TID 124) in 95 ms on daeung0704 (executor 1) (3/9)
+26/11/30 09:00:36 INFO TaskSetManager: Starting task 4.0 in stage 22.0 (TID 126) (daeung0704, executor 1, partition 4, PROCESS_LOCAL, 9838 bytes) 
+26/11/30 09:00:36 INFO TaskSetManager: Finished task 3.0 in stage 22.0 (TID 125) in 95 ms on daeung0704 (executor 1) (4/9)
+26/11/30 09:00:36 INFO TaskSetManager: Starting task 5.0 in stage 22.0 (TID 127) (daeung0704, executor 1, partition 5, PROCESS_LOCAL, 9838 bytes) 
+26/11/30 09:00:36 INFO TaskSetManager: Finished task 4.0 in stage 22.0 (TID 126) in 97 ms on daeung0704 (executor 1) (5/9)
+26/11/30 09:00:36 INFO TaskSetManager: Starting task 6.0 in stage 22.0 (TID 128) (daeung0704, executor 1, partition 6, PROCESS_LOCAL, 9838 bytes) 
+26/11/30 09:00:36 INFO TaskSetManager: Finished task 5.0 in stage 22.0 (TID 127) in 100 ms on daeung0704 (executor 1) (6/9)
+26/11/30 09:00:36 INFO TaskSetManager: Starting task 7.0 in stage 22.0 (TID 129) (daeung0704, executor 1, partition 7, PROCESS_LOCAL, 9838 bytes) 
+26/11/30 09:00:36 INFO TaskSetManager: Finished task 6.0 in stage 22.0 (TID 128) in 98 ms on daeung0704 (executor 1) (7/9)
+26/11/30 09:00:37 INFO TaskSetManager: Starting task 8.0 in stage 22.0 (TID 130) (daeung0704, executor 1, partition 8, PROCESS_LOCAL, 9838 bytes) 
+26/11/30 09:00:37 INFO TaskSetManager: Finished task 7.0 in stage 22.0 (TID 129) in 110 ms on daeung0704 (executor 1) (8/9)
+26/11/30 09:00:37 INFO TaskSetManager: Finished task 8.0 in stage 22.0 (TID 130) in 113 ms on daeung0704 (executor 1) (9/9)
+26/11/30 09:00:37 INFO YarnScheduler: Removed TaskSet 22.0, whose tasks have all completed, from pool 
+26/11/30 09:00:37 INFO DAGScheduler: ShuffleMapStage 22 (treeAggregate at RDDLossFunction.scala:61) finished in 0.929 s
+26/11/30 09:00:37 INFO DAGScheduler: looking for newly runnable stages
+26/11/30 09:00:37 INFO DAGScheduler: running: Set()
+26/11/30 09:00:37 INFO DAGScheduler: waiting: Set(ResultStage 23)
+26/11/30 09:00:37 INFO DAGScheduler: failed: Set()
+26/11/30 09:00:37 INFO DAGScheduler: Submitting ResultStage 23 (MapPartitionsRDD[66] at treeAggregate at RDDLossFunction.scala:61), which has no missing parents
+26/11/30 09:00:37 INFO MemoryStore: Block broadcast_41 stored as values in memory (estimated size 90.6 KiB, free 909.3 MiB)
+26/11/30 09:00:37 INFO MemoryStore: Block broadcast_41_piece0 stored as bytes in memory (estimated size 37.2 KiB, free 909.3 MiB)
+26/11/30 09:00:37 INFO BlockManagerInfo: Added broadcast_41_piece0 in memory on 192.168.64.2:45767 (size: 37.2 KiB, free: 911.2 MiB)
+26/11/30 09:00:37 INFO SparkContext: Created broadcast 41 from broadcast at DAGScheduler.scala:1611
+26/11/30 09:00:37 INFO DAGScheduler: Submitting 3 missing tasks from ResultStage 23 (MapPartitionsRDD[66] at treeAggregate at RDDLossFunction.scala:61) (first 15 tasks are for partitions Vector(0, 1, 2))
+26/11/30 09:00:37 INFO YarnScheduler: Adding task set 23.0 with 3 tasks resource profile 0
+26/11/30 09:00:37 INFO TaskSetManager: Starting task 0.0 in stage 23.0 (TID 131) (daeung0704, executor 1, partition 0, NODE_LOCAL, 9017 bytes) 
+26/11/30 09:00:37 INFO BlockManagerInfo: Added broadcast_41_piece0 in memory on daeung0704:36455 (size: 37.2 KiB, free: 2.7 GiB)
+26/11/30 09:00:37 INFO MapOutputTrackerMasterEndpoint: Asked to send map output locations for shuffle 10 to 192.168.64.2:38400
+26/11/30 09:00:37 INFO TaskSetManager: Starting task 1.0 in stage 23.0 (TID 132) (daeung0704, executor 1, partition 1, NODE_LOCAL, 9017 bytes) 
+26/11/30 09:00:37 INFO TaskSetManager: Finished task 0.0 in stage 23.0 (TID 131) in 10 ms on daeung0704 (executor 1) (1/3)
+26/11/30 09:00:37 INFO TaskSetManager: Starting task 2.0 in stage 23.0 (TID 133) (daeung0704, executor 1, partition 2, NODE_LOCAL, 9017 bytes) 
+26/11/30 09:00:37 INFO TaskSetManager: Finished task 1.0 in stage 23.0 (TID 132) in 4 ms on daeung0704 (executor 1) (2/3)
+26/11/30 09:00:37 INFO TaskSetManager: Finished task 2.0 in stage 23.0 (TID 133) in 5 ms on daeung0704 (executor 1) (3/3)
+26/11/30 09:00:37 INFO YarnScheduler: Removed TaskSet 23.0, whose tasks have all completed, from pool 
+26/11/30 09:00:37 INFO DAGScheduler: ResultStage 23 (treeAggregate at RDDLossFunction.scala:61) finished in 0.023 s
+26/11/30 09:00:37 INFO DAGScheduler: Job 12 is finished. Cancelling potential speculative or zombie tasks for this job
+26/11/30 09:00:37 INFO YarnScheduler: Killing all running tasks in stage 23: Stage finished
+26/11/30 09:00:37 INFO DAGScheduler: Job 12 finished: treeAggregate at RDDLossFunction.scala:61, took 0.955234 s
+26/11/30 09:00:37 INFO TorrentBroadcast: Destroying Broadcast(39) (from destroy at RDDLossFunction.scala:68)
+26/11/30 09:00:37 INFO LBFGS: Step Size: 1.000
+26/11/30 09:00:37 INFO LBFGS: Val and Grad Norm: 0.0718926 (rel: 2.91e-06) 8.48874e-06
+26/11/30 09:00:37 INFO BlockManagerInfo: Removed broadcast_39_piece0 on 192.168.64.2:45767 in memory (size: 162.0 B, free: 911.2 MiB)
+26/11/30 09:00:37 INFO MemoryStore: Block broadcast_42 stored as values in memory (estimated size 80.0 B, free 909.3 MiB)
+26/11/30 09:00:37 INFO BlockManagerInfo: Removed broadcast_39_piece0 on daeung0704:36455 in memory (size: 162.0 B, free: 2.7 GiB)
+26/11/30 09:00:37 INFO MemoryStore: Block broadcast_42_piece0 stored as bytes in memory (estimated size 162.0 B, free 909.3 MiB)
+26/11/30 09:00:37 INFO BlockManagerInfo: Added broadcast_42_piece0 in memory on 192.168.64.2:45767 (size: 162.0 B, free: 911.2 MiB)
+26/11/30 09:00:37 INFO SparkContext: Created broadcast 42 from broadcast at RDDLossFunction.scala:57
+26/11/30 09:00:37 INFO SparkContext: Starting job: treeAggregate at RDDLossFunction.scala:61
+26/11/30 09:00:37 INFO DAGScheduler: Registering RDD 68 (treeAggregate at RDDLossFunction.scala:61) as input to shuffle 11
+26/11/30 09:00:37 INFO DAGScheduler: Got job 13 (treeAggregate at RDDLossFunction.scala:61) with 3 output partitions
+26/11/30 09:00:37 INFO DAGScheduler: Final stage: ResultStage 25 (treeAggregate at RDDLossFunction.scala:61)
+26/11/30 09:00:37 INFO DAGScheduler: Parents of final stage: List(ShuffleMapStage 24)
+26/11/30 09:00:37 INFO DAGScheduler: Missing parents: List(ShuffleMapStage 24)
+26/11/30 09:00:37 INFO DAGScheduler: Submitting ShuffleMapStage 24 (MapPartitionsRDD[68] at treeAggregate at RDDLossFunction.scala:61), which has no missing parents
+26/11/30 09:00:37 INFO MemoryStore: Block broadcast_43 stored as values in memory (estimated size 89.4 KiB, free 909.2 MiB)
+26/11/30 09:00:37 INFO MemoryStore: Block broadcast_43_piece0 stored as bytes in memory (estimated size 36.6 KiB, free 909.1 MiB)
+26/11/30 09:00:37 INFO BlockManagerInfo: Added broadcast_43_piece0 in memory on 192.168.64.2:45767 (size: 36.6 KiB, free: 911.2 MiB)
+26/11/30 09:00:37 INFO SparkContext: Created broadcast 43 from broadcast at DAGScheduler.scala:1611
+26/11/30 09:00:37 INFO DAGScheduler: Submitting 9 missing tasks from ShuffleMapStage 24 (MapPartitionsRDD[68] at treeAggregate at RDDLossFunction.scala:61) (first 15 tasks are for partitions Vector(0, 1, 2, 3, 4, 5, 6, 7, 8))
+26/11/30 09:00:37 INFO YarnScheduler: Adding task set 24.0 with 9 tasks resource profile 0
+26/11/30 09:00:37 INFO TaskSetManager: Starting task 0.0 in stage 24.0 (TID 134) (daeung0704, executor 1, partition 0, PROCESS_LOCAL, 9838 bytes) 
+26/11/30 09:00:37 INFO BlockManagerInfo: Added broadcast_43_piece0 in memory on daeung0704:36455 (size: 36.6 KiB, free: 2.7 GiB)
+26/11/30 09:00:37 INFO BlockManagerInfo: Added broadcast_42_piece0 in memory on daeung0704:36455 (size: 162.0 B, free: 2.7 GiB)
+26/11/30 09:00:37 INFO TaskSetManager: Starting task 1.0 in stage 24.0 (TID 135) (daeung0704, executor 1, partition 1, PROCESS_LOCAL, 9838 bytes) 
+26/11/30 09:00:37 INFO TaskSetManager: Finished task 0.0 in stage 24.0 (TID 134) in 120 ms on daeung0704 (executor 1) (1/9)
+26/11/30 09:00:37 INFO TaskSetManager: Starting task 2.0 in stage 24.0 (TID 136) (daeung0704, executor 1, partition 2, PROCESS_LOCAL, 9838 bytes) 
+26/11/30 09:00:37 INFO TaskSetManager: Finished task 1.0 in stage 24.0 (TID 135) in 100 ms on daeung0704 (executor 1) (2/9)
+26/11/30 09:00:37 INFO TaskSetManager: Starting task 3.0 in stage 24.0 (TID 137) (daeung0704, executor 1, partition 3, PROCESS_LOCAL, 9838 bytes) 
+26/11/30 09:00:37 INFO TaskSetManager: Finished task 2.0 in stage 24.0 (TID 136) in 105 ms on daeung0704 (executor 1) (3/9)
+26/11/30 09:00:37 INFO TaskSetManager: Starting task 4.0 in stage 24.0 (TID 138) (daeung0704, executor 1, partition 4, PROCESS_LOCAL, 9838 bytes) 
+26/11/30 09:00:37 INFO TaskSetManager: Finished task 3.0 in stage 24.0 (TID 137) in 104 ms on daeung0704 (executor 1) (4/9)
+26/11/30 09:00:37 INFO TaskSetManager: Starting task 5.0 in stage 24.0 (TID 139) (daeung0704, executor 1, partition 5, PROCESS_LOCAL, 9838 bytes) 
+26/11/30 09:00:37 INFO TaskSetManager: Finished task 4.0 in stage 24.0 (TID 138) in 104 ms on daeung0704 (executor 1) (5/9)
+26/11/30 09:00:37 INFO TaskSetManager: Starting task 6.0 in stage 24.0 (TID 140) (daeung0704, executor 1, partition 6, PROCESS_LOCAL, 9838 bytes) 
+26/11/30 09:00:37 INFO TaskSetManager: Finished task 5.0 in stage 24.0 (TID 139) in 104 ms on daeung0704 (executor 1) (6/9)
+26/11/30 09:00:37 INFO TaskSetManager: Starting task 7.0 in stage 24.0 (TID 141) (daeung0704, executor 1, partition 7, PROCESS_LOCAL, 9838 bytes) 
+26/11/30 09:00:37 INFO TaskSetManager: Finished task 6.0 in stage 24.0 (TID 140) in 106 ms on daeung0704 (executor 1) (7/9)
+26/11/30 09:00:38 INFO TaskSetManager: Starting task 8.0 in stage 24.0 (TID 142) (daeung0704, executor 1, partition 8, PROCESS_LOCAL, 9838 bytes) 
+26/11/30 09:00:38 INFO TaskSetManager: Finished task 7.0 in stage 24.0 (TID 141) in 112 ms on daeung0704 (executor 1) (8/9)
+26/11/30 09:00:38 INFO TaskSetManager: Finished task 8.0 in stage 24.0 (TID 142) in 105 ms on daeung0704 (executor 1) (9/9)
+26/11/30 09:00:38 INFO YarnScheduler: Removed TaskSet 24.0, whose tasks have all completed, from pool 
+26/11/30 09:00:38 INFO DAGScheduler: ShuffleMapStage 24 (treeAggregate at RDDLossFunction.scala:61) finished in 0.962 s
+26/11/30 09:00:38 INFO DAGScheduler: looking for newly runnable stages
+26/11/30 09:00:38 INFO DAGScheduler: running: Set()
+26/11/30 09:00:38 INFO DAGScheduler: waiting: Set(ResultStage 25)
+26/11/30 09:00:38 INFO DAGScheduler: failed: Set()
+26/11/30 09:00:38 INFO DAGScheduler: Submitting ResultStage 25 (MapPartitionsRDD[70] at treeAggregate at RDDLossFunction.scala:61), which has no missing parents
+26/11/30 09:00:38 INFO MemoryStore: Block broadcast_44 stored as values in memory (estimated size 90.6 KiB, free 909.1 MiB)
+26/11/30 09:00:38 INFO MemoryStore: Block broadcast_44_piece0 stored as bytes in memory (estimated size 37.2 KiB, free 909.0 MiB)
+26/11/30 09:00:38 INFO BlockManagerInfo: Added broadcast_44_piece0 in memory on 192.168.64.2:45767 (size: 37.2 KiB, free: 911.1 MiB)
+26/11/30 09:00:38 INFO SparkContext: Created broadcast 44 from broadcast at DAGScheduler.scala:1611
+26/11/30 09:00:38 INFO DAGScheduler: Submitting 3 missing tasks from ResultStage 25 (MapPartitionsRDD[70] at treeAggregate at RDDLossFunction.scala:61) (first 15 tasks are for partitions Vector(0, 1, 2))
+26/11/30 09:00:38 INFO YarnScheduler: Adding task set 25.0 with 3 tasks resource profile 0
+26/11/30 09:00:38 INFO TaskSetManager: Starting task 0.0 in stage 25.0 (TID 143) (daeung0704, executor 1, partition 0, NODE_LOCAL, 9017 bytes) 
+26/11/30 09:00:38 INFO BlockManagerInfo: Added broadcast_44_piece0 in memory on daeung0704:36455 (size: 37.2 KiB, free: 2.7 GiB)
+26/11/30 09:00:38 INFO MapOutputTrackerMasterEndpoint: Asked to send map output locations for shuffle 11 to 192.168.64.2:38400
+26/11/30 09:00:38 INFO TaskSetManager: Starting task 1.0 in stage 25.0 (TID 144) (daeung0704, executor 1, partition 1, NODE_LOCAL, 9017 bytes) 
+26/11/30 09:00:38 INFO TaskSetManager: Finished task 0.0 in stage 25.0 (TID 143) in 11 ms on daeung0704 (executor 1) (1/3)
+26/11/30 09:00:38 INFO TaskSetManager: Starting task 2.0 in stage 25.0 (TID 145) (daeung0704, executor 1, partition 2, NODE_LOCAL, 9017 bytes) 
+26/11/30 09:00:38 INFO TaskSetManager: Finished task 1.0 in stage 25.0 (TID 144) in 5 ms on daeung0704 (executor 1) (2/3)
+26/11/30 09:00:38 INFO TaskSetManager: Finished task 2.0 in stage 25.0 (TID 145) in 6 ms on daeung0704 (executor 1) (3/3)
+26/11/30 09:00:38 INFO YarnScheduler: Removed TaskSet 25.0, whose tasks have all completed, from pool 
+26/11/30 09:00:38 INFO DAGScheduler: ResultStage 25 (treeAggregate at RDDLossFunction.scala:61) finished in 0.025 s
+26/11/30 09:00:38 INFO DAGScheduler: Job 13 is finished. Cancelling potential speculative or zombie tasks for this job
+26/11/30 09:00:38 INFO YarnScheduler: Killing all running tasks in stage 25: Stage finished
+26/11/30 09:00:38 INFO DAGScheduler: Job 13 finished: treeAggregate at RDDLossFunction.scala:61, took 0.998680 s
+26/11/30 09:00:38 INFO TorrentBroadcast: Destroying Broadcast(42) (from destroy at RDDLossFunction.scala:68)
+26/11/30 09:00:38 INFO LBFGS: Step Size: 1.000
+26/11/30 09:00:38 INFO LBFGS: Val and Grad Norm: 0.0718926 (rel: 4.61e-08) 1.28125e-06
+26/11/30 09:00:38 INFO BlockManagerInfo: Removed broadcast_42_piece0 on 192.168.64.2:45767 in memory (size: 162.0 B, free: 911.1 MiB)
+26/11/30 09:00:38 INFO BlockManagerInfo: Removed broadcast_42_piece0 on daeung0704:36455 in memory (size: 162.0 B, free: 2.7 GiB)
+26/11/30 09:00:38 INFO MemoryStore: Block broadcast_45 stored as values in memory (estimated size 80.0 B, free 909.0 MiB)
+26/11/30 09:00:38 INFO MemoryStore: Block broadcast_45_piece0 stored as bytes in memory (estimated size 162.0 B, free 909.0 MiB)
+26/11/30 09:00:38 INFO BlockManagerInfo: Added broadcast_45_piece0 in memory on 192.168.64.2:45767 (size: 162.0 B, free: 911.1 MiB)
+26/11/30 09:00:38 INFO SparkContext: Created broadcast 45 from broadcast at RDDLossFunction.scala:57
+26/11/30 09:00:38 INFO SparkContext: Starting job: treeAggregate at RDDLossFunction.scala:61
+26/11/30 09:00:38 INFO DAGScheduler: Registering RDD 72 (treeAggregate at RDDLossFunction.scala:61) as input to shuffle 12
+26/11/30 09:00:38 INFO DAGScheduler: Got job 14 (treeAggregate at RDDLossFunction.scala:61) with 3 output partitions
+26/11/30 09:00:38 INFO DAGScheduler: Final stage: ResultStage 27 (treeAggregate at RDDLossFunction.scala:61)
+26/11/30 09:00:38 INFO DAGScheduler: Parents of final stage: List(ShuffleMapStage 26)
+26/11/30 09:00:38 INFO DAGScheduler: Missing parents: List(ShuffleMapStage 26)
+26/11/30 09:00:38 INFO DAGScheduler: Submitting ShuffleMapStage 26 (MapPartitionsRDD[72] at treeAggregate at RDDLossFunction.scala:61), which has no missing parents
+26/11/30 09:00:38 INFO MemoryStore: Block broadcast_46 stored as values in memory (estimated size 89.4 KiB, free 908.9 MiB)
+26/11/30 09:00:38 INFO MemoryStore: Block broadcast_46_piece0 stored as bytes in memory (estimated size 36.6 KiB, free 908.9 MiB)
+26/11/30 09:00:38 INFO BlockManagerInfo: Added broadcast_46_piece0 in memory on 192.168.64.2:45767 (size: 36.6 KiB, free: 911.1 MiB)
+26/11/30 09:00:38 INFO SparkContext: Created broadcast 46 from broadcast at DAGScheduler.scala:1611
+26/11/30 09:00:38 INFO DAGScheduler: Submitting 9 missing tasks from ShuffleMapStage 26 (MapPartitionsRDD[72] at treeAggregate at RDDLossFunction.scala:61) (first 15 tasks are for partitions Vector(0, 1, 2, 3, 4, 5, 6, 7, 8))
+26/11/30 09:00:38 INFO YarnScheduler: Adding task set 26.0 with 9 tasks resource profile 0
+26/11/30 09:00:38 INFO TaskSetManager: Starting task 0.0 in stage 26.0 (TID 146) (daeung0704, executor 1, partition 0, PROCESS_LOCAL, 9838 bytes) 
+26/11/30 09:00:38 INFO BlockManagerInfo: Added broadcast_46_piece0 in memory on daeung0704:36455 (size: 36.6 KiB, free: 2.7 GiB)
+26/11/30 09:00:38 INFO BlockManagerInfo: Added broadcast_45_piece0 in memory on daeung0704:36455 (size: 162.0 B, free: 2.7 GiB)
+26/11/30 09:00:38 INFO TaskSetManager: Starting task 1.0 in stage 26.0 (TID 147) (daeung0704, executor 1, partition 1, PROCESS_LOCAL, 9838 bytes) 
+26/11/30 09:00:38 INFO TaskSetManager: Finished task 0.0 in stage 26.0 (TID 146) in 107 ms on daeung0704 (executor 1) (1/9)
+26/11/30 09:00:38 INFO TaskSetManager: Starting task 2.0 in stage 26.0 (TID 148) (daeung0704, executor 1, partition 2, PROCESS_LOCAL, 9838 bytes) 
+26/11/30 09:00:38 INFO TaskSetManager: Finished task 1.0 in stage 26.0 (TID 147) in 109 ms on daeung0704 (executor 1) (2/9)
+26/11/30 09:00:38 INFO TaskSetManager: Starting task 3.0 in stage 26.0 (TID 149) (daeung0704, executor 1, partition 3, PROCESS_LOCAL, 9838 bytes) 
+26/11/30 09:00:38 INFO TaskSetManager: Finished task 2.0 in stage 26.0 (TID 148) in 121 ms on daeung0704 (executor 1) (3/9)
+26/11/30 09:00:38 INFO TaskSetManager: Starting task 4.0 in stage 26.0 (TID 150) (daeung0704, executor 1, partition 4, PROCESS_LOCAL, 9838 bytes) 
+26/11/30 09:00:38 INFO TaskSetManager: Finished task 3.0 in stage 26.0 (TID 149) in 121 ms on daeung0704 (executor 1) (4/9)
+26/11/30 09:00:38 INFO TaskSetManager: Starting task 5.0 in stage 26.0 (TID 151) (daeung0704, executor 1, partition 5, PROCESS_LOCAL, 9838 bytes) 
+26/11/30 09:00:38 INFO TaskSetManager: Finished task 4.0 in stage 26.0 (TID 150) in 108 ms on daeung0704 (executor 1) (5/9)
+26/11/30 09:00:38 INFO TaskSetManager: Starting task 6.0 in stage 26.0 (TID 152) (daeung0704, executor 1, partition 6, PROCESS_LOCAL, 9838 bytes) 
+26/11/30 09:00:38 INFO TaskSetManager: Finished task 5.0 in stage 26.0 (TID 151) in 98 ms on daeung0704 (executor 1) (6/9)
+26/11/30 09:00:39 INFO TaskSetManager: Starting task 7.0 in stage 26.0 (TID 153) (daeung0704, executor 1, partition 7, PROCESS_LOCAL, 9838 bytes) 
+26/11/30 09:00:39 INFO TaskSetManager: Finished task 6.0 in stage 26.0 (TID 152) in 97 ms on daeung0704 (executor 1) (7/9)
+26/11/30 09:00:39 INFO TaskSetManager: Starting task 8.0 in stage 26.0 (TID 154) (daeung0704, executor 1, partition 8, PROCESS_LOCAL, 9838 bytes) 
+26/11/30 09:00:39 INFO TaskSetManager: Finished task 7.0 in stage 26.0 (TID 153) in 96 ms on daeung0704 (executor 1) (8/9)
+26/11/30 09:00:39 INFO TaskSetManager: Finished task 8.0 in stage 26.0 (TID 154) in 94 ms on daeung0704 (executor 1) (9/9)
+26/11/30 09:00:39 INFO YarnScheduler: Removed TaskSet 26.0, whose tasks have all completed, from pool 
+26/11/30 09:00:39 INFO DAGScheduler: ShuffleMapStage 26 (treeAggregate at RDDLossFunction.scala:61) finished in 0.949 s
+26/11/30 09:00:39 INFO DAGScheduler: looking for newly runnable stages
+26/11/30 09:00:39 INFO DAGScheduler: running: Set()
+26/11/30 09:00:39 INFO DAGScheduler: waiting: Set(ResultStage 27)
+26/11/30 09:00:39 INFO DAGScheduler: failed: Set()
+26/11/30 09:00:39 INFO DAGScheduler: Submitting ResultStage 27 (MapPartitionsRDD[74] at treeAggregate at RDDLossFunction.scala:61), which has no missing parents
+26/11/30 09:00:39 INFO MemoryStore: Block broadcast_47 stored as values in memory (estimated size 90.6 KiB, free 908.8 MiB)
+26/11/30 09:00:39 INFO MemoryStore: Block broadcast_47_piece0 stored as bytes in memory (estimated size 37.2 KiB, free 908.8 MiB)
+26/11/30 09:00:39 INFO BlockManagerInfo: Added broadcast_47_piece0 in memory on 192.168.64.2:45767 (size: 37.2 KiB, free: 911.0 MiB)
+26/11/30 09:00:39 INFO SparkContext: Created broadcast 47 from broadcast at DAGScheduler.scala:1611
+26/11/30 09:00:39 INFO DAGScheduler: Submitting 3 missing tasks from ResultStage 27 (MapPartitionsRDD[74] at treeAggregate at RDDLossFunction.scala:61) (first 15 tasks are for partitions Vector(0, 1, 2))
+26/11/30 09:00:39 INFO YarnScheduler: Adding task set 27.0 with 3 tasks resource profile 0
+26/11/30 09:00:39 INFO TaskSetManager: Starting task 0.0 in stage 27.0 (TID 155) (daeung0704, executor 1, partition 0, NODE_LOCAL, 9017 bytes) 
+26/11/30 09:00:39 INFO BlockManagerInfo: Added broadcast_47_piece0 in memory on daeung0704:36455 (size: 37.2 KiB, free: 2.7 GiB)
+26/11/30 09:00:39 INFO MapOutputTrackerMasterEndpoint: Asked to send map output locations for shuffle 12 to 192.168.64.2:38400
+26/11/30 09:00:39 INFO TaskSetManager: Starting task 1.0 in stage 27.0 (TID 156) (daeung0704, executor 1, partition 1, NODE_LOCAL, 9017 bytes) 
+26/11/30 09:00:39 INFO TaskSetManager: Finished task 0.0 in stage 27.0 (TID 155) in 10 ms on daeung0704 (executor 1) (1/3)
+26/11/30 09:00:39 INFO TaskSetManager: Starting task 2.0 in stage 27.0 (TID 157) (daeung0704, executor 1, partition 2, NODE_LOCAL, 9017 bytes) 
+26/11/30 09:00:39 INFO TaskSetManager: Finished task 1.0 in stage 27.0 (TID 156) in 4 ms on daeung0704 (executor 1) (2/3)
+26/11/30 09:00:39 INFO TaskSetManager: Finished task 2.0 in stage 27.0 (TID 157) in 3 ms on daeung0704 (executor 1) (3/3)
+26/11/30 09:00:39 INFO YarnScheduler: Removed TaskSet 27.0, whose tasks have all completed, from pool 
+26/11/30 09:00:39 INFO DAGScheduler: ResultStage 27 (treeAggregate at RDDLossFunction.scala:61) finished in 0.022 s
+26/11/30 09:00:39 INFO DAGScheduler: Job 14 is finished. Cancelling potential speculative or zombie tasks for this job
+26/11/30 09:00:39 INFO YarnScheduler: Killing all running tasks in stage 27: Stage finished
+26/11/30 09:00:39 INFO DAGScheduler: Job 14 finished: treeAggregate at RDDLossFunction.scala:61, took 0.973943 s
+26/11/30 09:00:39 INFO TorrentBroadcast: Destroying Broadcast(45) (from destroy at RDDLossFunction.scala:68)
+26/11/30 09:00:39 INFO LBFGS: Step Size: 1.000
+26/11/30 09:00:39 INFO LBFGS: Val and Grad Norm: 0.0718926 (rel: 4.11e-10) 5.89983e-08
+26/11/30 09:00:39 INFO BlockManagerInfo: Removed broadcast_45_piece0 on 192.168.64.2:45767 in memory (size: 162.0 B, free: 911.0 MiB)
+26/11/30 09:00:39 INFO BlockManagerInfo: Removed broadcast_45_piece0 on daeung0704:36455 in memory (size: 162.0 B, free: 2.7 GiB)
+26/11/30 09:00:39 INFO LBFGS: Converged because gradient converged
+26/11/30 09:00:39 INFO MapPartitionsRDD: Removing RDD 26 from persistence list
+26/11/30 09:00:39 INFO BlockManager: Removing RDD 26
+26/11/30 09:00:39 INFO TorrentBroadcast: Destroying Broadcast(10) (from destroy at LogisticRegression.scala:1019)
+26/11/30 09:00:39 INFO TorrentBroadcast: Destroying Broadcast(11) (from destroy at LogisticRegression.scala:1020)
+26/11/30 09:00:39 INFO BlockManagerInfo: Removed broadcast_10_piece0 on 192.168.64.2:45767 in memory (size: 85.0 B, free: 911.0 MiB)
+26/11/30 09:00:39 INFO BlockManagerInfo: Removed broadcast_11_piece0 on 192.168.64.2:45767 in memory (size: 85.0 B, free: 911.0 MiB)
+26/11/30 09:00:39 INFO BlockManagerInfo: Removed broadcast_10_piece0 on daeung0704:36455 in memory (size: 85.0 B, free: 3.0 GiB)
+26/11/30 09:00:39 INFO BlockManagerInfo: Removed broadcast_11_piece0 on daeung0704:36455 in memory (size: 85.0 B, free: 3.0 GiB)
+26/11/30 09:00:39 INFO FileSourceStrategy: Pushed Filters: IsNotNull(senderID)
+26/11/30 09:00:39 INFO FileSourceStrategy: Post-Scan Filters: isnotnull(senderID#2)
+26/11/30 09:00:39 INFO FileSourceStrategy: Pushed Filters: IsNotNull(fa_customer_sk)
+26/11/30 09:00:39 INFO FileSourceStrategy: Post-Scan Filters: isnotnull(fa_customer_sk#14)
+26/11/30 09:00:39 INFO MemoryStore: Block broadcast_48 stored as values in memory (estimated size 356.9 KiB, free 908.4 MiB)
+26/11/30 09:00:39 INFO MemoryStore: Block broadcast_48_piece0 stored as bytes in memory (estimated size 36.2 KiB, free 908.4 MiB)
+26/11/30 09:00:39 INFO BlockManagerInfo: Added broadcast_48_piece0 in memory on 192.168.64.2:45767 (size: 36.2 KiB, free: 911.0 MiB)
+26/11/30 09:00:39 INFO SparkContext: Created broadcast 48 from $anonfun$withThreadLocalCaptured$1 at FutureTask.java:266
+26/11/30 09:00:39 INFO FileSourceScanExec: Planning scan with bin packing, max size: 4194304 bytes, open cost is considered as scanning 4194304 bytes.
+26/11/30 09:00:39 INFO SparkContext: Starting job: $anonfun$withThreadLocalCaptured$1 at FutureTask.java:266
+26/11/30 09:00:39 INFO DAGScheduler: Got job 15 ($anonfun$withThreadLocalCaptured$1 at FutureTask.java:266) with 1 output partitions
+26/11/30 09:00:39 INFO DAGScheduler: Final stage: ResultStage 28 ($anonfun$withThreadLocalCaptured$1 at FutureTask.java:266)
+26/11/30 09:00:39 INFO DAGScheduler: Parents of final stage: List()
+26/11/30 09:00:39 INFO DAGScheduler: Missing parents: List()
+26/11/30 09:00:39 INFO DAGScheduler: Submitting ResultStage 28 (MapPartitionsRDD[78] at $anonfun$withThreadLocalCaptured$1 at FutureTask.java:266), which has no missing parents
+26/11/30 09:00:39 INFO MemoryStore: Block broadcast_49 stored as values in memory (estimated size 15.5 KiB, free 908.4 MiB)
+26/11/30 09:00:39 INFO MemoryStore: Block broadcast_49_piece0 stored as bytes in memory (estimated size 7.6 KiB, free 908.4 MiB)
+26/11/30 09:00:39 INFO BlockManagerInfo: Added broadcast_49_piece0 in memory on 192.168.64.2:45767 (size: 7.6 KiB, free: 911.0 MiB)
+26/11/30 09:00:39 INFO SparkContext: Created broadcast 49 from broadcast at DAGScheduler.scala:1611
+26/11/30 09:00:39 INFO DAGScheduler: Submitting 1 missing tasks from ResultStage 28 (MapPartitionsRDD[78] at $anonfun$withThreadLocalCaptured$1 at FutureTask.java:266) (first 15 tasks are for partitions Vector(0))
+26/11/30 09:00:39 INFO YarnScheduler: Adding task set 28.0 with 1 tasks resource profile 0
+26/11/30 09:00:39 INFO TaskSetManager: Starting task 0.0 in stage 28.0 (TID 158) (daeung0704, executor 1, partition 0, NODE_LOCAL, 9844 bytes) 
+26/11/30 09:00:39 INFO BlockManagerInfo: Added broadcast_49_piece0 in memory on daeung0704:36455 (size: 7.6 KiB, free: 3.0 GiB)
+26/11/30 09:00:39 INFO BlockManagerInfo: Added broadcast_48_piece0 in memory on daeung0704:36455 (size: 36.2 KiB, free: 3.0 GiB)
+26/11/30 09:00:39 INFO TaskSetManager: Finished task 0.0 in stage 28.0 (TID 158) in 40 ms on daeung0704 (executor 1) (1/1)
+26/11/30 09:00:39 INFO YarnScheduler: Removed TaskSet 28.0, whose tasks have all completed, from pool 
+26/11/30 09:00:39 INFO DAGScheduler: ResultStage 28 ($anonfun$withThreadLocalCaptured$1 at FutureTask.java:266) finished in 0.043 s
+26/11/30 09:00:39 INFO DAGScheduler: Job 15 is finished. Cancelling potential speculative or zombie tasks for this job
+26/11/30 09:00:39 INFO YarnScheduler: Killing all running tasks in stage 28: Stage finished
+26/11/30 09:00:39 INFO DAGScheduler: Job 15 finished: $anonfun$withThreadLocalCaptured$1 at FutureTask.java:266, took 0.043658 s
+26/11/30 09:00:39 INFO MemoryStore: Block broadcast_50_piece0 stored as bytes in memory (estimated size 385.4 KiB, free 908.0 MiB)
+26/11/30 09:00:39 INFO BlockManagerInfo: Added broadcast_50_piece0 in memory on 192.168.64.2:45767 (size: 385.4 KiB, free: 910.6 MiB)
+26/11/30 09:00:39 INFO SparkContext: Created broadcast 50 from $anonfun$withThreadLocalCaptured$1 at FutureTask.java:266
+26/11/30 09:00:39 INFO FileSourceStrategy: Pushed Filters: IsNotNull(senderID)
+26/11/30 09:00:39 INFO FileSourceStrategy: Post-Scan Filters: isnotnull(senderID#2)
+26/11/30 09:00:39 INFO CodeGenerator: Code generated in 31.036342 ms
+26/11/30 09:00:39 INFO MemoryStore: Block broadcast_51 stored as values in memory (estimated size 356.9 KiB, free 907.6 MiB)
+26/11/30 09:00:39 INFO MemoryStore: Block broadcast_51_piece0 stored as bytes in memory (estimated size 36.2 KiB, free 907.6 MiB)
+26/11/30 09:00:39 INFO BlockManagerInfo: Added broadcast_51_piece0 in memory on 192.168.64.2:45767 (size: 36.2 KiB, free: 910.6 MiB)
+26/11/30 09:00:39 INFO SparkContext: Created broadcast 51 from rdd at ClassificationSummary.scala:58
+26/11/30 09:00:39 INFO FileSourceScanExec: Planning scan with bin packing, max size: 134217728 bytes, open cost is considered as scanning 4194304 bytes.
+26/11/30 09:00:39 INFO FileSourceStrategy: Pushed Filters: IsNotNull(senderID)
+26/11/30 09:00:39 INFO FileSourceStrategy: Post-Scan Filters: isnotnull(senderID#2)
+26/11/30 09:00:39 INFO FileSourceStrategy: Pushed Filters: IsNotNull(fa_customer_sk)
+26/11/30 09:00:39 INFO FileSourceStrategy: Post-Scan Filters: isnotnull(fa_customer_sk#14)
+26/11/30 09:00:39 INFO MemoryStore: Block broadcast_52 stored as values in memory (estimated size 356.9 KiB, free 907.3 MiB)
+26/11/30 09:00:39 INFO MemoryStore: Block broadcast_52_piece0 stored as bytes in memory (estimated size 36.2 KiB, free 907.2 MiB)
+26/11/30 09:00:39 INFO BlockManagerInfo: Added broadcast_52_piece0 in memory on 192.168.64.2:45767 (size: 36.2 KiB, free: 910.6 MiB)
+26/11/30 09:00:39 INFO SparkContext: Created broadcast 52 from $anonfun$withThreadLocalCaptured$1 at FutureTask.java:266
+26/11/30 09:00:39 INFO FileSourceScanExec: Planning scan with bin packing, max size: 4194304 bytes, open cost is considered as scanning 4194304 bytes.
+26/11/30 09:00:39 INFO SparkContext: Starting job: $anonfun$withThreadLocalCaptured$1 at FutureTask.java:266
+26/11/30 09:00:39 INFO DAGScheduler: Got job 16 ($anonfun$withThreadLocalCaptured$1 at FutureTask.java:266) with 1 output partitions
+26/11/30 09:00:39 INFO DAGScheduler: Final stage: ResultStage 29 ($anonfun$withThreadLocalCaptured$1 at FutureTask.java:266)
+26/11/30 09:00:39 INFO DAGScheduler: Parents of final stage: List()
+26/11/30 09:00:39 INFO DAGScheduler: Missing parents: List()
+26/11/30 09:00:39 INFO DAGScheduler: Submitting ResultStage 29 (MapPartitionsRDD[89] at $anonfun$withThreadLocalCaptured$1 at FutureTask.java:266), which has no missing parents
+26/11/30 09:00:39 INFO MemoryStore: Block broadcast_53 stored as values in memory (estimated size 15.5 KiB, free 907.2 MiB)
+26/11/30 09:00:39 INFO MemoryStore: Block broadcast_53_piece0 stored as bytes in memory (estimated size 7.6 KiB, free 907.2 MiB)
+26/11/30 09:00:39 INFO BlockManagerInfo: Added broadcast_53_piece0 in memory on 192.168.64.2:45767 (size: 7.6 KiB, free: 910.5 MiB)
+26/11/30 09:00:39 INFO SparkContext: Created broadcast 53 from broadcast at DAGScheduler.scala:1611
+26/11/30 09:00:39 INFO DAGScheduler: Submitting 1 missing tasks from ResultStage 29 (MapPartitionsRDD[89] at $anonfun$withThreadLocalCaptured$1 at FutureTask.java:266) (first 15 tasks are for partitions Vector(0))
+26/11/30 09:00:39 INFO YarnScheduler: Adding task set 29.0 with 1 tasks resource profile 0
+26/11/30 09:00:39 INFO TaskSetManager: Starting task 0.0 in stage 29.0 (TID 159) (daeung0704, executor 1, partition 0, NODE_LOCAL, 9844 bytes) 
+26/11/30 09:00:39 INFO BlockManagerInfo: Added broadcast_53_piece0 in memory on daeung0704:36455 (size: 7.6 KiB, free: 3.0 GiB)
+26/11/30 09:00:39 INFO BlockManagerInfo: Added broadcast_52_piece0 in memory on daeung0704:36455 (size: 36.2 KiB, free: 3.0 GiB)
+26/11/30 09:00:39 INFO TaskSetManager: Finished task 0.0 in stage 29.0 (TID 159) in 31 ms on daeung0704 (executor 1) (1/1)
+26/11/30 09:00:39 INFO YarnScheduler: Removed TaskSet 29.0, whose tasks have all completed, from pool 
+26/11/30 09:00:39 INFO DAGScheduler: ResultStage 29 ($anonfun$withThreadLocalCaptured$1 at FutureTask.java:266) finished in 0.033 s
+26/11/30 09:00:39 INFO DAGScheduler: Job 16 is finished. Cancelling potential speculative or zombie tasks for this job
+26/11/30 09:00:39 INFO YarnScheduler: Killing all running tasks in stage 29: Stage finished
+26/11/30 09:00:39 INFO DAGScheduler: Job 16 finished: $anonfun$withThreadLocalCaptured$1 at FutureTask.java:266, took 0.034532 s
+26/11/30 09:00:39 INFO MemoryStore: Block broadcast_54_piece0 stored as bytes in memory (estimated size 385.4 KiB, free 906.8 MiB)
+26/11/30 09:00:39 INFO BlockManagerInfo: Added broadcast_54_piece0 in memory on 192.168.64.2:45767 (size: 385.4 KiB, free: 910.2 MiB)
+26/11/30 09:00:39 INFO SparkContext: Created broadcast 54 from $anonfun$withThreadLocalCaptured$1 at FutureTask.java:266
+26/11/30 09:00:39 INFO FileSourceStrategy: Pushed Filters: IsNotNull(senderID)
+26/11/30 09:00:39 INFO FileSourceStrategy: Post-Scan Filters: isnotnull(senderID#2)
+26/11/30 09:00:39 INFO CodeGenerator: Code generated in 13.712382 ms
+26/11/30 09:00:39 INFO MemoryStore: Block broadcast_55 stored as values in memory (estimated size 356.9 KiB, free 906.5 MiB)
+26/11/30 09:00:39 INFO MemoryStore: Block broadcast_55_piece0 stored as bytes in memory (estimated size 36.2 KiB, free 906.4 MiB)
+26/11/30 09:00:39 INFO BlockManagerInfo: Added broadcast_55_piece0 in memory on 192.168.64.2:45767 (size: 36.2 KiB, free: 910.1 MiB)
+26/11/30 09:00:39 INFO SparkContext: Created broadcast 55 from rdd at ClassificationSummary.scala:191
+26/11/30 09:00:39 INFO FileSourceScanExec: Planning scan with bin packing, max size: 134217728 bytes, open cost is considered as scanning 4194304 bytes.
+(train time:	,PT1M8.043043455S)
+26/11/30 09:00:39 INFO deprecation: mapred.output.dir is deprecated. Instead, use mapreduce.output.fileoutputformat.outputdir
+26/11/30 09:00:39 INFO HadoopMapRedCommitProtocol: Using output committer class org.apache.hadoop.mapred.FileOutputCommitter
+26/11/30 09:00:39 INFO FileOutputCommitter: File Output Committer Algorithm version is 1
+26/11/30 09:00:39 INFO FileOutputCommitter: FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+26/11/30 09:00:39 INFO SparkContext: Starting job: runJob at SparkHadoopWriter.scala:83
+26/11/30 09:00:39 INFO DAGScheduler: Got job 17 (runJob at SparkHadoopWriter.scala:83) with 1 output partitions
+26/11/30 09:00:39 INFO DAGScheduler: Final stage: ResultStage 30 (runJob at SparkHadoopWriter.scala:83)
+26/11/30 09:00:39 INFO DAGScheduler: Parents of final stage: List()
+26/11/30 09:00:39 INFO DAGScheduler: Missing parents: List()
+26/11/30 09:00:39 INFO DAGScheduler: Submitting ResultStage 30 (MapPartitionsRDD[99] at saveAsTextFile at ReadWrite.scala:413), which has no missing parents
+26/11/30 09:00:39 INFO MemoryStore: Block broadcast_56 stored as values in memory (estimated size 102.0 KiB, free 906.3 MiB)
+26/11/30 09:00:39 INFO MemoryStore: Block broadcast_56_piece0 stored as bytes in memory (estimated size 37.3 KiB, free 906.3 MiB)
+26/11/30 09:00:39 INFO BlockManagerInfo: Added broadcast_56_piece0 in memory on 192.168.64.2:45767 (size: 37.3 KiB, free: 910.1 MiB)
+26/11/30 09:00:39 INFO SparkContext: Created broadcast 56 from broadcast at DAGScheduler.scala:1611
+26/11/30 09:00:39 INFO DAGScheduler: Submitting 1 missing tasks from ResultStage 30 (MapPartitionsRDD[99] at saveAsTextFile at ReadWrite.scala:413) (first 15 tasks are for partitions Vector(0))
+26/11/30 09:00:39 INFO YarnScheduler: Adding task set 30.0 with 1 tasks resource profile 0
+26/11/30 09:00:39 INFO TaskSetManager: Starting task 0.0 in stage 30.0 (TID 160) (daeung0704, executor 1, partition 0, PROCESS_LOCAL, 9795 bytes) 
+26/11/30 09:00:39 INFO BlockManagerInfo: Added broadcast_56_piece0 in memory on daeung0704:36455 (size: 37.3 KiB, free: 3.0 GiB)
+26/11/30 09:00:39 INFO TaskSetManager: Finished task 0.0 in stage 30.0 (TID 160) in 88 ms on daeung0704 (executor 1) (1/1)
+26/11/30 09:00:39 INFO YarnScheduler: Removed TaskSet 30.0, whose tasks have all completed, from pool 
+26/11/30 09:00:39 INFO DAGScheduler: ResultStage 30 (runJob at SparkHadoopWriter.scala:83) finished in 0.097 s
+26/11/30 09:00:39 INFO DAGScheduler: Job 17 is finished. Cancelling potential speculative or zombie tasks for this job
+26/11/30 09:00:39 INFO YarnScheduler: Killing all running tasks in stage 30: Stage finished
+26/11/30 09:00:39 INFO DAGScheduler: Job 17 finished: runJob at SparkHadoopWriter.scala:83, took 0.098355 s
+26/11/30 09:00:39 INFO SparkHadoopWriter: Start to commit write Job job_202611300900399042415702337562025_0099.
+26/11/30 09:00:39 INFO SparkHadoopWriter: Write Job job_202611300900399042415702337562025_0099 committed. Elapsed time: 14 ms.
+26/11/30 09:00:39 INFO CodeGenerator: Code generated in 13.687091 ms
+26/11/30 09:00:39 INFO DAGScheduler: Registering RDD 102 (parquet at LogisticRegression.scala:1316) as input to shuffle 13
+26/11/30 09:00:39 INFO DAGScheduler: Got map stage job 18 (parquet at LogisticRegression.scala:1316) with 1 output partitions
+26/11/30 09:00:39 INFO DAGScheduler: Final stage: ShuffleMapStage 31 (parquet at LogisticRegression.scala:1316)
+26/11/30 09:00:39 INFO DAGScheduler: Parents of final stage: List()
+26/11/30 09:00:39 INFO DAGScheduler: Missing parents: List()
+26/11/30 09:00:39 INFO DAGScheduler: Submitting ShuffleMapStage 31 (MapPartitionsRDD[102] at parquet at LogisticRegression.scala:1316), which has no missing parents
+26/11/30 09:00:39 INFO MemoryStore: Block broadcast_57 stored as values in memory (estimated size 9.3 KiB, free 906.3 MiB)
+26/11/30 09:00:39 INFO MemoryStore: Block broadcast_57_piece0 stored as bytes in memory (estimated size 5.0 KiB, free 906.3 MiB)
+26/11/30 09:00:39 INFO BlockManagerInfo: Added broadcast_57_piece0 in memory on 192.168.64.2:45767 (size: 5.0 KiB, free: 910.1 MiB)
+26/11/30 09:00:39 INFO SparkContext: Created broadcast 57 from broadcast at DAGScheduler.scala:1611
+26/11/30 09:00:39 INFO DAGScheduler: Submitting 1 missing tasks from ShuffleMapStage 31 (MapPartitionsRDD[102] at parquet at LogisticRegression.scala:1316) (first 15 tasks are for partitions Vector(0))
+26/11/30 09:00:39 INFO YarnScheduler: Adding task set 31.0 with 1 tasks resource profile 0
+26/11/30 09:00:39 INFO TaskSetManager: Starting task 0.0 in stage 31.0 (TID 161) (daeung0704, executor 1, partition 0, PROCESS_LOCAL, 9552 bytes) 
+26/11/30 09:00:39 INFO BlockManagerInfo: Added broadcast_57_piece0 in memory on daeung0704:36455 (size: 5.0 KiB, free: 3.0 GiB)
+26/11/30 09:00:39 INFO TaskSetManager: Finished task 0.0 in stage 31.0 (TID 161) in 47 ms on daeung0704 (executor 1) (1/1)
+26/11/30 09:00:39 INFO YarnScheduler: Removed TaskSet 31.0, whose tasks have all completed, from pool 
+26/11/30 09:00:39 INFO DAGScheduler: ShuffleMapStage 31 (parquet at LogisticRegression.scala:1316) finished in 0.060 s
+26/11/30 09:00:39 INFO DAGScheduler: looking for newly runnable stages
+26/11/30 09:00:39 INFO DAGScheduler: running: Set()
+26/11/30 09:00:39 INFO DAGScheduler: waiting: Set()
+26/11/30 09:00:39 INFO DAGScheduler: failed: Set()
+26/11/30 09:00:40 INFO BlockManagerInfo: Removed broadcast_44_piece0 on 192.168.64.2:45767 in memory (size: 37.2 KiB, free: 910.1 MiB)
+26/11/30 09:00:40 INFO BlockManagerInfo: Removed broadcast_44_piece0 on daeung0704:36455 in memory (size: 37.2 KiB, free: 3.0 GiB)
+26/11/30 09:00:40 INFO BlockManagerInfo: Removed broadcast_37_piece0 on 192.168.64.2:45767 in memory (size: 36.6 KiB, free: 910.2 MiB)
+26/11/30 09:00:40 INFO BlockManagerInfo: Removed broadcast_37_piece0 on daeung0704:36455 in memory (size: 36.6 KiB, free: 3.0 GiB)
+26/11/30 09:00:40 INFO BlockManagerInfo: Removed broadcast_56_piece0 on 192.168.64.2:45767 in memory (size: 37.3 KiB, free: 910.2 MiB)
+26/11/30 09:00:40 INFO BlockManagerInfo: Removed broadcast_56_piece0 on daeung0704:36455 in memory (size: 37.3 KiB, free: 3.0 GiB)
+26/11/30 09:00:40 INFO BlockManagerInfo: Removed broadcast_34_piece0 on 192.168.64.2:45767 in memory (size: 36.6 KiB, free: 910.2 MiB)
+26/11/30 09:00:40 INFO BlockManagerInfo: Removed broadcast_34_piece0 on daeung0704:36455 in memory (size: 36.6 KiB, free: 3.0 GiB)
+26/11/30 09:00:40 INFO BlockManagerInfo: Removed broadcast_40_piece0 on 192.168.64.2:45767 in memory (size: 36.6 KiB, free: 910.3 MiB)
+26/11/30 09:00:40 INFO BlockManagerInfo: Removed broadcast_40_piece0 on daeung0704:36455 in memory (size: 36.6 KiB, free: 3.0 GiB)
+26/11/30 09:00:40 INFO ParquetUtils: Using default output committer for Parquet: org.apache.parquet.hadoop.ParquetOutputCommitter
+26/11/30 09:00:40 INFO BlockManagerInfo: Removed broadcast_53_piece0 on 192.168.64.2:45767 in memory (size: 7.6 KiB, free: 910.3 MiB)
+26/11/30 09:00:40 INFO BlockManagerInfo: Removed broadcast_53_piece0 on daeung0704:36455 in memory (size: 7.6 KiB, free: 3.0 GiB)
+26/11/30 09:00:40 INFO BlockManagerInfo: Removed broadcast_43_piece0 on 192.168.64.2:45767 in memory (size: 36.6 KiB, free: 910.3 MiB)
+26/11/30 09:00:40 INFO BlockManagerInfo: Removed broadcast_43_piece0 on daeung0704:36455 in memory (size: 36.6 KiB, free: 3.0 GiB)
+26/11/30 09:00:40 INFO BlockManagerInfo: Removed broadcast_41_piece0 on 192.168.64.2:45767 in memory (size: 37.2 KiB, free: 910.4 MiB)
+26/11/30 09:00:40 INFO BlockManagerInfo: Removed broadcast_41_piece0 on daeung0704:36455 in memory (size: 37.2 KiB, free: 3.0 GiB)
+26/11/30 09:00:40 INFO BlockManagerInfo: Removed broadcast_35_piece0 on 192.168.64.2:45767 in memory (size: 37.2 KiB, free: 910.4 MiB)
+26/11/30 09:00:40 INFO BlockManagerInfo: Removed broadcast_35_piece0 on daeung0704:36455 in memory (size: 37.2 KiB, free: 3.0 GiB)
+26/11/30 09:00:40 INFO BlockManagerInfo: Removed broadcast_46_piece0 on 192.168.64.2:45767 in memory (size: 36.6 KiB, free: 910.4 MiB)
+26/11/30 09:00:40 INFO BlockManagerInfo: Removed broadcast_46_piece0 on daeung0704:36455 in memory (size: 36.6 KiB, free: 3.0 GiB)
+26/11/30 09:00:40 INFO BlockManagerInfo: Removed broadcast_47_piece0 on 192.168.64.2:45767 in memory (size: 37.2 KiB, free: 910.5 MiB)
+26/11/30 09:00:40 INFO BlockManagerInfo: Removed broadcast_47_piece0 on daeung0704:36455 in memory (size: 37.2 KiB, free: 3.0 GiB)
+26/11/30 09:00:40 INFO FileOutputCommitter: File Output Committer Algorithm version is 1
+26/11/30 09:00:40 INFO FileOutputCommitter: FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+26/11/30 09:00:40 INFO SQLHadoopMapReduceCommitProtocol: Using user defined output committer class org.apache.parquet.hadoop.ParquetOutputCommitter
+26/11/30 09:00:40 INFO FileOutputCommitter: File Output Committer Algorithm version is 1
+26/11/30 09:00:40 INFO FileOutputCommitter: FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+26/11/30 09:00:40 INFO SQLHadoopMapReduceCommitProtocol: Using output committer class org.apache.parquet.hadoop.ParquetOutputCommitter
+26/11/30 09:00:40 INFO BlockManager: Removing RDD 26
+26/11/30 09:00:40 INFO BlockManagerInfo: Removed broadcast_57_piece0 on 192.168.64.2:45767 in memory (size: 5.0 KiB, free: 910.5 MiB)
+26/11/30 09:00:40 INFO BlockManagerInfo: Removed broadcast_57_piece0 on daeung0704:36455 in memory (size: 5.0 KiB, free: 3.0 GiB)
+26/11/30 09:00:40 INFO BlockManagerInfo: Removed broadcast_49_piece0 on 192.168.64.2:45767 in memory (size: 7.6 KiB, free: 910.5 MiB)
+26/11/30 09:00:40 INFO BlockManagerInfo: Removed broadcast_49_piece0 on daeung0704:36455 in memory (size: 7.6 KiB, free: 3.0 GiB)
+26/11/30 09:00:40 INFO BlockManagerInfo: Removed broadcast_38_piece0 on 192.168.64.2:45767 in memory (size: 37.2 KiB, free: 910.5 MiB)
+26/11/30 09:00:40 INFO BlockManagerInfo: Removed broadcast_38_piece0 on daeung0704:36455 in memory (size: 37.2 KiB, free: 3.0 GiB)
+26/11/30 09:00:40 INFO SparkContext: Starting job: parquet at LogisticRegression.scala:1316
+26/11/30 09:00:40 INFO DAGScheduler: Got job 19 (parquet at LogisticRegression.scala:1316) with 1 output partitions
+26/11/30 09:00:40 INFO DAGScheduler: Final stage: ResultStage 33 (parquet at LogisticRegression.scala:1316)
+26/11/30 09:00:40 INFO DAGScheduler: Parents of final stage: List(ShuffleMapStage 32)
+26/11/30 09:00:40 INFO DAGScheduler: Missing parents: List()
+26/11/30 09:00:40 INFO DAGScheduler: Submitting ResultStage 33 (MapPartitionsRDD[104] at parquet at LogisticRegression.scala:1316), which has no missing parents
+26/11/30 09:00:40 INFO MemoryStore: Block broadcast_58 stored as values in memory (estimated size 219.5 KiB, free 907.5 MiB)
+26/11/30 09:00:40 INFO MemoryStore: Block broadcast_58_piece0 stored as bytes in memory (estimated size 79.5 KiB, free 907.4 MiB)
+26/11/30 09:00:40 INFO BlockManagerInfo: Added broadcast_58_piece0 in memory on 192.168.64.2:45767 (size: 79.5 KiB, free: 910.4 MiB)
+26/11/30 09:00:40 INFO SparkContext: Created broadcast 58 from broadcast at DAGScheduler.scala:1611
+26/11/30 09:00:40 INFO DAGScheduler: Submitting 1 missing tasks from ResultStage 33 (MapPartitionsRDD[104] at parquet at LogisticRegression.scala:1316) (first 15 tasks are for partitions Vector(0))
+26/11/30 09:00:40 INFO YarnScheduler: Adding task set 33.0 with 1 tasks resource profile 0
+26/11/30 09:00:40 INFO TaskSetManager: Starting task 0.0 in stage 33.0 (TID 162) (daeung0704, executor 1, partition 0, NODE_LOCAL, 9199 bytes) 
+26/11/30 09:00:40 INFO BlockManagerInfo: Added broadcast_58_piece0 in memory on daeung0704:36455 (size: 79.5 KiB, free: 3.0 GiB)
+26/11/30 09:00:40 INFO MapOutputTrackerMasterEndpoint: Asked to send map output locations for shuffle 13 to 192.168.64.2:38400
+26/11/30 09:00:40 INFO TaskSetManager: Finished task 0.0 in stage 33.0 (TID 162) in 486 ms on daeung0704 (executor 1) (1/1)
+26/11/30 09:00:40 INFO YarnScheduler: Removed TaskSet 33.0, whose tasks have all completed, from pool 
+26/11/30 09:00:40 INFO DAGScheduler: ResultStage 33 (parquet at LogisticRegression.scala:1316) finished in 0.504 s
+26/11/30 09:00:40 INFO DAGScheduler: Job 19 is finished. Cancelling potential speculative or zombie tasks for this job
+26/11/30 09:00:40 INFO YarnScheduler: Killing all running tasks in stage 33: Stage finished
+26/11/30 09:00:40 INFO DAGScheduler: Job 19 finished: parquet at LogisticRegression.scala:1316, took 0.507748 s
+26/11/30 09:00:40 INFO FileFormatWriter: Start to commit write Job 3fd01ac4-7787-4d29-88d2-82f8d65b0e08.
+26/11/30 09:00:40 INFO FileFormatWriter: Write Job 3fd01ac4-7787-4d29-88d2-82f8d65b0e08 committed. Elapsed time: 7 ms.
+26/11/30 09:00:40 INFO FileFormatWriter: Finished processing stats for write job 3fd01ac4-7787-4d29-88d2-82f8d65b0e08.
+26/11/30 09:00:40 INFO SparkContext: Invoking stop() from shutdown hook
+26/11/30 09:00:40 INFO SparkContext: SparkContext is stopping with exitCode 0.
+26/11/30 09:00:40 INFO SparkUI: Stopped Spark web UI at http://192.168.64.2:4040
+26/11/30 09:00:40 INFO YarnClientSchedulerBackend: Interrupting monitor thread
+26/11/30 09:00:40 INFO YarnClientSchedulerBackend: Shutting down all executors
+26/11/30 09:00:40 INFO YarnSchedulerBackend$YarnDriverEndpoint: Asking each executor to shut down
+26/11/30 09:00:40 INFO YarnClientSchedulerBackend: YARN client scheduler backend Stopped
+26/11/30 09:00:40 INFO MapOutputTrackerMasterEndpoint: MapOutputTrackerMasterEndpoint stopped!
+26/11/30 09:00:40 INFO MemoryStore: MemoryStore cleared
+26/11/30 09:00:40 INFO BlockManager: BlockManager stopped
+26/11/30 09:00:40 INFO BlockManagerMaster: BlockManagerMaster stopped
+26/11/30 09:00:40 INFO OutputCommitCoordinator$OutputCommitCoordinatorEndpoint: OutputCommitCoordinator stopped!
+26/11/30 09:00:40 INFO SparkContext: Successfully stopped SparkContext
+26/11/30 09:00:40 INFO ShutdownHookManager: Shutdown hook called
+26/11/30 09:00:40 INFO ShutdownHookManager: Deleting directory /tmp/spark-93483bf2-7134-4f8b-b77d-9d41b1799b00
+26/11/30 09:00:40 INFO ShutdownHookManager: Deleting directory /tmp/spark-52d10153-259b-47b1-a855-8a75232b7c09
+",,1796029159.1163752,1796029240.7905507,Phase.TRAINING_1

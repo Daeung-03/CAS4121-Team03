@@ -1,0 +1,26 @@
+{
+  "serving": [
+    {
+      "timer": "load time",
+      "seconds": 1.093510047
+    },
+    {
+      "timer": "pre-process time",
+      "seconds": 0.571616869
+    },
+    {
+      "timer": "serve time",
+      "seconds": 0.132074446
+    }
+  ],
+  "training": [
+    {
+      "timer": "load time",
+      "seconds": 0.917525061
+    },
+    {
+      "timer": "pre-process time",
+      "seconds": 0.460446589
+    }
+  ]
+}
