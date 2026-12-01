@@ -82,11 +82,16 @@ def epoch_curve(yarn_dir: Path):
     for f in sorted(yarn_dir.rglob("std*")):
         if f.name not in ("stdout", "stderr"):
             continue
+        # Keras redraws its progress bar with backspaces / carriage returns: drop "\b" and turn "\r" into new lines
         text = f.read_text(errors="replace").replace("\b", "").replace("\r", "\n")
+        # start of every epoch, e.g. "Epoch 3/25" (group 1 = epoch number, group 2 = total epochs)
         marks = list(re.finditer(r"Epoch (\d+)/(\d+)", text))
         curve = []
         for i, m in enumerate(marks):
             sec = text[m.end(): marks[i + 1].start() if i + 1 < len(marks) else None]
+            # completed-epoch line of the Keras progress bar (only the final one has "- <N>s" and no ETA), e.g.
+            #   "38/38 [==============================] - 155s 4s/step - loss: 79.3915 - val_loss: 68.3974"
+            # groups: steps done, steps per epoch, epoch seconds, time per step, loss, val_loss (optional)
             fin = re.findall(r"(\d+)/(\d+) \[=+\] - (\d+)s ([\d.]+m?s)/step - loss: ([\d.]+)(?: - val_loss: ([\d.]+))?", sec)
             if fin:
                 steps, total, secs, per, loss, vloss = fin[-1]
@@ -107,8 +112,6 @@ def main():
     ap.add_argument("--hdfs-data", required=True)
     ap.add_argument("--model-url", required=True)
     ap.add_argument("--holdout-raw", type=Path)
-    ap.add_argument("--extra-training-hashes", nargs="*", default=[],
-                    help="json files {wav: sha256} of other SFs' training sets for cross-SF overlap")
     a = ap.parse_args()
     res = {"workload": "uc02", "raw_dir": str(a.raw)}
     hashes, trans = {}, {}

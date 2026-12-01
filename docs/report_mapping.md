@@ -18,7 +18,7 @@ All paths are relative to the repository root.
 
 | Report | Content | Repository file |
 |---|---|---|
-| Figure 1 | Workload execution and timing collection | `benchmark/run_benchmark.py`, `Run.driver_phase()`, **lines 291–314** |
+| Figure 1 | Workload execution and timing collection | `benchmark/run_benchmark.py`, `Run.driver_phase()`, **lines 294–319** |
 | Figure 2 | Successful UC02 SF3 run (timing.csv) | `experiments/runs/uc02/sf3/kit-003/timing.csv` |
 | Figure 3 | UC02 stage execution times | `experiments/figures/uc02_execution_time.png` |
 | Figure 4 | UC10 stage execution times | `experiments/figures/uc10_execution_time.png` |

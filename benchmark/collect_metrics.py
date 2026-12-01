@@ -111,6 +111,10 @@ def parse_eventlog(path: Path):
     return app
 
 
+# Timers that the Kit workloads print to stdout, one per line, in two formats:
+#   UC02 (Python):  "load time:\t 3.94"                  -> plain seconds
+#   UC10 (Scala):   "(train time:\t,PT33.447560817S)"    -> java.time.Duration (ISO-8601 "PT<seconds>S")
+# group 1 = timer name, group 2 = optional "PT" prefix, group 3 = seconds. re.M: ^/$ match at every line.
 INTERNAL = re.compile(r"^\(?(load time|pre-process time|train time|serve time):\s*,?\s*(PT)?([\d.]+)S?\)?\s*$", re.M)
 
 

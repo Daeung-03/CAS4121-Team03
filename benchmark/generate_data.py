@@ -135,6 +135,8 @@ def main():
             wall = time.perf_counter() - t0
             ended = dt.datetime.now().astimezone()
             text = log_path.read_text(errors="replace")
+            # PDGF's own total generation time at the end of its log, e.g. "Overall time\t0H0M6S197ms"
+            # groups = hours, minutes, seconds, milliseconds -> converted to seconds (pdgf_overall_seconds)
             m = re.search(r"Overall time\s+(\d+)H(\d+)M(\d+)S(\d+)ms", text)
             pdgf_time = (int(m[1]) * 3600 + int(m[2]) * 60 + int(m[3]) + int(m[4]) / 1000) if m else None
             csv_hashes = {p.name: sha256(p) for p in sorted(out.glob("*.csv"))}

@@ -41,20 +41,15 @@ The project builds and evaluates an end-to-end big data system for two workloads
 
 ## System Architecture
 
-```text
- macOS host (Apple M4, 10 cores, 24 GiB)                     UTM VM: Ubuntu 22.04.5 ARM64 (5 vCPU, 15.6 GiB, no swap)
-┌──────────────────────────────────────────┐   rsync/SSH   ┌──────────────────────────────────────────────────────────┐
-│ Colima (vz + Rosetta) linux/amd64        │──────────────▶│ kit/output/m3/sf<N>/<uc>/  raw data                      │
-│  └ Java 8 container: TPCx-AI PDGF        │               │                                                          │
-│     generate_data.py, prepare_holdout.py │               │ HDFS  1 NameNode + 1 DataNode (replication 1)            │
-│ analysis/  aggregation + figures         │               │ YARN  1 ResourceManager + 1 NodeManager (8 GiB, 4 vcores)│
-└──────────────────────────────────────────┘               │ Spark 3.5.9 on YARN (client mode)                        │
-                                                           │                                                          │
-                                                           │ run_benchmark.py → Kit Driver / Kit templates:           │
-                                                           │  load → scoring_load → training → serving → scoring      │
-                                                           │  → holdout (UC02) → validate                             │
-                                                           └──────────────────────────────────────────────────────────┘
-```
+![System architecture: PDGF on the macOS host, HDFS / YARN / Spark and the TPCx-AI Driver in the Ubuntu ARM64 VM](docs/images/system_architecture.png)
+
+| Component | Configuration |
+|---|---|
+| Host | Apple M4 (10 cores, 24 GiB), macOS; Colima (vz + Rosetta) linux/amd64 Java 8 container for PDGF |
+| VM | UTM, Ubuntu 22.04.5 ARM64, 5 vCPU, 15.6 GiB, no swap |
+| HDFS | 1 NameNode + 1 DataNode, replication 1 |
+| YARN | 1 ResourceManager + 1 NodeManager (8 GiB, 4 vcores); Spark 3.5.9 in YARN client mode |
+| Transfer | Host → VM by rsync over SSH into `kit/output/m3/sf<N>/<uc>/` |
 
 **Data generation on the host.** The Kit's data generator, PDGF, loads a native library (JHDF5) that has no Linux ARM64 build. PDGF therefore runs on the host, in an amd64 Java 8 container. The Scoring data is also generated on the host in advance. The VM then runs the Kit's serving template and `scoring()` function on it.
 

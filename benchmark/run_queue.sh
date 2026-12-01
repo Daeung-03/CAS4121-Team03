@@ -10,7 +10,7 @@ queue="${1:?queue file}"
 mkdir -p "$project/experiments/logs"
 log="$project/experiments/logs/queue-$(basename "$queue" .txt).log"
 while IFS= read -r line || [[ -n "$line" ]]; do
-  [[ -z "${line// }" || "$line" =~ ^# ]] && continue
+  [[ -z "${line// }" || "$line" =~ ^# ]] && continue   # skip blank lines and comment lines (regex ^#: starts with "#")
   if [[ -e "$project/experiments/STOP_QUEUE" ]]; then echo "$(date -Is) STOP_QUEUE present, stopping" >> "$log"; break; fi
   echo "$(date -Is) BEGIN $line" >> "$log"
   # shellcheck disable=SC2086

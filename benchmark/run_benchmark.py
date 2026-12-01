@@ -217,6 +217,8 @@ class Run:
         ids = set()
         for f in self.logs.glob("*.log"):
             try:
+                # YARN application IDs printed by spark-submit, e.g. "application_1796014892364_0008";
+                # they identify which YARN logs / Spark event logs belong to this run
                 ids.update(re.findall(r"application_\d+_\d+", f.read_text(errors="replace")))
             except OSError:
                 pass
@@ -280,6 +282,7 @@ class Run:
                     os.killpg(p.pid, signal.SIGKILL)
                 except ProcessLookupError:
                     pass
+                # on timeout: kill every YARN application this stage started (IDs printed in its log)
                 for app in re.findall(r"application_\d+_\d+", (self.logs / log_name).read_text(errors="replace")):
                     subprocess.run(["yarn", "application", "-kill", app], env=self.env, stdout=f,
                                    stderr=subprocess.STDOUT)
@@ -309,6 +312,8 @@ class Run:
             except Exception as e:  # keep going; raw log is preserved
                 progress(f"could not parse driver csv: {e}")
         text = (self.logs / f"{stage}.log").read_text(errors="replace")
+        # the Kit Driver prints "SUCCESS" or "FAILURE" alone on a line after each action; it can print FAILURE
+        # and still exit 0, so a line consisting only of "FAILURE" marks the stage as failed
         if rc == 0 and re.search(r"^FAILURE\s*$", text, re.MULTILINE):
             rc = 1  # an action reported FAILURE even though the Driver process exited 0
         return t0, t1, rc, work, prep
